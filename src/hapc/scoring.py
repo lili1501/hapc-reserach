@@ -1,0 +1,119 @@
+"""History scoring: the core of HAPC, independent of any model library.
+
+Shapes: every score/attention array has the prefix-token axis LAST, e.g.
+(layers, kv_heads, n_tokens) for a real model or (n_tokens,) for a toy.
+
+Notation (matches the blueprint report)
+  a_n(i)   share of request n's attention on prefix token i (sums to 1 over i)
+  s_n(i)   history score after n requests
+  p(i)     prior score from a query-agnostic method (normalized to sum to 1)
+  alpha_n  weight on the prior: n0 / (n0 + n)
+
+Modes
+  "decay"  : s_n = lam * s_{n-1} + (1 - lam) * a_n, divided by (1 - lam^n) so it
+             stays on the same scale as a_n (bias correction; s_0 = 0).
+  "window" : s_n = mean of the last N requests' a        (SnapKV-last-N baseline)
+  "mean"   : s_n = mean of all requests' a               (no-decay ablation)
+"""
+
+from __future__ import annotations
+
+from collections import deque
+from typing import Optional
+
+import numpy as np
+
+
+def normalize(x: np.ndarray, eps: float = 1e-12) -> np.ndarray:
+    x = np.asarray(x, dtype=np.float64)
+    return x / (x.sum(axis=-1, keepdims=True) + eps)
+
+
+class HistoryScorer:
+    def __init__(
+        self,
+        mode: str = "decay",
+        lam: float = 0.9,
+        window: int = 8,
+        prior: Optional[np.ndarray] = None,
+        n0: float = 10.0,
+    ):
+        if mode not in {"decay", "window", "mean"}:
+            raise ValueError(mode)
+        if not 0.0 <= lam < 1.0:
+            raise ValueError("lam must be in [0, 1)")
+        self.mode, self.lam, self.window, self.n0 = mode, lam, window, n0
+        self.prior = None if prior is None else normalize(prior)
+        self.n = 0
+        self._s = None  # running decayed sum (decay mode)
+        self._sum = None  # running sum (mean mode)
+        self._recent = deque(maxlen=window)  # last N attentions (window mode)
+
+    def update(self, attn: np.ndarray) -> None:
+        a = normalize(attn)
+        self.n += 1
+        if self.mode == "decay":
+            self._s = (1 - self.lam) * a if self._s is None else self.lam * self._s + (1 - self.lam) * a
+        elif self.mode == "mean":
+            self._sum = a.copy() if self._sum is None else self._sum + a
+        else:
+            self._recent.append(a)
+
+    def history_score(self) -> Optional[np.ndarray]:
+        if self.n == 0:
+            return None
+        if self.mode == "decay":
+            return self._s / (1 - self.lam**self.n)
+        if self.mode == "mean":
+            return self._sum / self.n
+        return np.mean(np.stack(self._recent), axis=0)
+
+    def alpha(self) -> float:
+        if self.prior is None:
+            return 0.0
+        return self.n0 / (self.n0 + self.n)
+
+    def score(self) -> np.ndarray:
+        s = self.history_score()
+        if s is None:
+            if self.prior is None:
+                raise RuntimeError("no history and no prior: nothing to score")
+            return self.prior.copy()
+        if self.prior is None:
+            return s
+        a = self.alpha()
+        return a * self.prior + (1 - a) * s
+
+
+def protect(scores: np.ndarray, n_sink: int = 4, n_recent: int = 0) -> np.ndarray:
+    """Make the first n_sink and last n_recent tokens always win the top-k."""
+    s = np.array(scores, dtype=np.float64, copy=True)
+    big = s.max() + 1.0
+    if n_sink:
+        s[..., :n_sink] = big
+    if n_recent:
+        s[..., -n_recent:] = big
+    return s
+
+
+def keep_mask(scores: np.ndarray, keep_ratio: float, n_sink: int = 4, n_recent: int = 0) -> np.ndarray:
+    """Boolean mask of kept tokens: top keep_ratio fraction per row (e.g. per head)."""
+    if not 0.0 < keep_ratio <= 1.0:
+        raise ValueError("keep_ratio must be in (0, 1]")
+    s = protect(scores, n_sink, n_recent)
+    n = s.shape[-1]
+    k = max(1, int(round(keep_ratio * n)))
+    idx = np.argpartition(-s, k - 1, axis=-1)[..., :k]
+    mask = np.zeros_like(s, dtype=bool)
+    np.put_along_axis(mask, idx, True, axis=-1)
+    return mask
+
+
+def retained_mass(mask: np.ndarray, attn: np.ndarray) -> float:
+    """Share of a (future) request's attention that lands on kept tokens, averaged over rows.
+
+    Used two ways: as a cheap proxy for answer quality, and as the drift signal
+    (if it drops, the kept tokens no longer match what questions look at).
+    """
+    a = normalize(attn)
+    return float(np.mean(np.sum(a * mask, axis=-1)))

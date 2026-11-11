@@ -1,0 +1,25 @@
+# data downloaded by scripts/download_data.py (re-download instead of committing)
+data/raw/*
+!data/raw/.gitkeep
+
+# large or temporary outputs
+results/**/*.csv
+results/logs/
+*.pt
+*.safetensors
+
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+.DS_Store

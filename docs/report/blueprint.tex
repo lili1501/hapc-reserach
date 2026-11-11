@@ -1,0 +1,168 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.75in,top=0.65in,bottom=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\titleformat{\section}{\normalsize\bfseries}{\thesection.}{0.4em}{}
+\titleformat{\subsection}{\small\bfseries}{}{0em}{}
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+\titlespacing*{\subsection}{0pt}{3pt}{1pt}
+\renewcommand{\thesection}{\alph{section}}
+\setlist{nosep,leftmargin=1.2em,topsep=1pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+\begin{center}
+{\large\bfseries HAPC: History-Aware KV Cache Compression for Shared Prefixes}\\[2pt]
+Technical Blueprint \quad$\cdot$\quad Shesadree [Last Name] \quad$\cdot$\quad [Course] \quad$\cdot$\quad November 2026\\[1pt]
+{\small Repository: \url{https://github.com/<username>/hapc-kv-compression}}
+\end{center}
+
+\section{Problem Context and Project Summary}
+When many users ask questions about the same long document (a manual, a policy, a codebase), an LLM server keeps that document's key--value (KV) cache once and reuses it through prefix caching. The cache is large: for Llama-3.2-3B in bf16 it costs $2\times28\text{ layers}\times8\text{ KV heads}\times128\text{ dims}\times2$ bytes $\approx$ 115\,KB per token, about 750\,MB for one 6.5K-token Wikipedia article. KV compression keeps only part of it. Query-agnostic methods (KVzip~\cite{kvzip}, Expected Attention~\cite{expatt}) compress once without seeing any question; KVzip showed that reusing a cache compressed for the \emph{first} query works much worse on later queries. \textbf{HAPC} uses a signal both ignore: the attention of questions \emph{already asked} about the document. It keeps a decayed record of which tokens past questions attended to, blends it with a query-agnostic prior while history is short, and keeps the top tokens per head within a memory budget. The goal is the same answers with 10--20\% of the cache.
+
+\textbf{Contribution (hypothesis to test).} \emph{For documents that many users query, ranking KV entries by a decayed, prior-blended record of past questions' attention keeps the tokens new questions need better than query-agnostic compression (KVzip, Expected Attention) and better than reusing the last $N$ questions' attention, at 10--20\% budgets, once a modest number $N$ of questions has been seen, and most clearly when interest concentrates on parts of the document.} $N$, and whether the hypothesis holds, are outcomes of the study.
+
+\textbf{Changes in response to feedback.} Table~\ref{tab:rev} maps each comment to the revised plan.
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{0.27\linewidth}Y@{}}
+\toprule
+Feedback & Revised plan \\
+\midrule
+\textbf{Must:} closed-book memorization check & Week~1: every sampled question is asked with no document and with the full document (\texttt{scripts/closed\_book.py}). Results are reported on the \emph{context-dependent} subset (wrong closed-book, right open-book). If that subset is under 50\% of SQuAD questions, QuALITY and the synthetic set become the primary evaluation. \\
+\textbf{Must:} stronger history baseline & SnapKV-last-$N$~\cite{snapkv}: mean attention of the last $N$ questions, same top-$k$ and protections as HAPC. Plus ablations HAPC without decay and without prior, to show whether decay and blending matter (Sec.~e). \\
+Novelty vs.\ KVzip, Expected Attention, recent reuse & Three-part test in Sec.~e: same budgets, prompts and future questions; paired confidence intervals; gap closed toward an oracle. \\
+Oracle upper bound & Attention oracle: each future question compresses with its \emph{own} attention (not deployable). \\
+Shuffled vs.\ ordered streams & Three streams: ordered (SQuAD's natural paragraph order = drift), shuffled (no drift), skewed (popular sections). \\
+Drift detector cost; five-week scope & CPU tier and drift detector are stretch goals from the start; if built, the detector's extra attention pass is timed. \\
+Week-one check & Closed-book test + Expected Attention running end to end in KVPress (Sec.~f). \\
+\bottomrule
+\end{tabularx}
+\caption{How the plan addresses the feedback.}\label{tab:rev}
+\vspace{-6pt}
+\end{table}
+
+\section{Dataset}
+All data is public text, downloads from the authors' GitHub repositories (\texttt{scripts/download\_data.py}, about 55\,MB), and was loaded and checked in \texttt{notebooks/setup.ipynb}.
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{0.2\linewidth}p{0.3\linewidth}Y@{}}
+\toprule
+Dataset & Format and size (measured) & Role \\
+\midrule
+SQuAD v1.1~\cite{squad} (train+dev) & JSON; 490 Wikipedia articles, 98,169 extractive questions; median 169--197 questions and 4.3--5K words per article & Main workload. Paragraphs are joined into one shared document; each question keeps its paragraph index (used for drift and popularity). 357 articles fall in the 3K--12K word target. \\
+QuALITY v1.0.1~\cite{quality} (train+dev) & JSON lines; 265 articles, 4,609 four-option questions; median about 4,750 words, 17--18 questions per article & Long-document check with clean accuracy (chance 25\%; correct-option position is balanced). Short histories. Test split has hidden labels and is not used. \\
+Synthetic, RULER-style~\cite{ruler} & Generated text: filler with key--value facts grouped by topic & Exact answers, any length, unlimited questions; topic popularity shifts at a known point. Unlikely to be memorized. \\
+\bottomrule
+\end{tabularx}
+\vspace{-6pt}
+\end{table}
+
+\textbf{Preprocessing challenges.} (1)~\emph{Memorization}: SQuAD is Wikipedia, which Llama has likely seen; handled by the closed-book subset. (2)~\emph{Free-text answers}: the model's answer is graded by SQuAD exact match/F1 and a lenient ``contains a gold answer'' check; QuALITY answers are parsed as an option number. (3)~\emph{Merging}: QuALITY stores each writer's question set as a separate record; records are merged by article and the 1-based labels converted. (4)~\emph{Length}: word counts are converted to tokens with the Llama tokenizer on HiPerGator (about 1.3 tokens per word); documents outside 3K--12K words are filtered. (5)~\emph{Consistency}: every method uses the same chat template and greedy decoding through the KVPress pipeline. (6)~\emph{Leakage}: each stream is split in arrival order into history (scoring only) and future questions (evaluation only).
+
+\textbf{Ethics and privacy.} No personal data. SQuAD is CC BY-SA 4.0 (the small sample in the repository is shared under the same license); QuALITY articles carry Project Gutenberg, CC BY 4.0, or Open American National Corpus terms. The model is used under Meta's Llama~3.2 license, and all models and datasets comply with UF's policy on technology from countries of concern.
+
+\section{Planned Architecture}
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{../architecture.png}
+\vspace{-14pt}
+\caption{Data $\rightarrow$ model $\rightarrow$ inference $\rightarrow$ user interface, with offline evaluation.}\label{fig:arch}
+\vspace{-6pt}
+\end{figure}
+
+\textbf{Model and frameworks.} Llama-3.2-3B-Instruct~\cite{llama3}, a decoder-only transformer with grouped-query attention, in PyTorch and Hugging Face Transformers on one A100/B200 GPU on HiPerGator; Llama-3.1-8B is a final check if time allows. Baselines come from NVIDIA's KVPress~\cite{kvpress} (Apache~2.0). Nothing is trained; the work is in scoring and compressing the cache.
+
+\textbf{Method.} (1)~Prefill the document once and record the prior $p(i)$, Expected Attention's score for token $i$ (per layer and KV head, shifted to be non-negative and normalized). (2)~For each history question $n$, compute $a_n(i)$, the share of its attention on token $i$, averaged over the question's tokens and the query heads that share a KV head. Fast attention kernels do not return weights, so a hook recomputes softmax$(QK^\top)$ only for the short question segment. On a tiny random Llama, this matches the model's own eager attention (unit test). (3)~Score $s_n(i)=\lambda s_{n-1}(i)+(1-\lambda)a_n(i)$ with $s_0=0$, divided by $1-\lambda^n$ so it stays on the same scale as $a_n$ (a small change from the executive summary). Blend: $\text{score}_n(i)=\alpha_n p(i)+(1-\alpha_n)s_n(i)$, $\alpha_n=n_0/(n_0+n)$. (4)~Keep the top tokens per head (first 4 ``sink'' tokens always kept) through a KVPress press, then answer all future questions from that compressed cache. In the online setting, scores are refreshed every $K$ requests.
+
+\textbf{Compared methods.} Full cache (upper bound on quality); closed-book (lower bound); query-agnostic StreamingLLM~\cite{streamingllm}, Expected Attention, KVzip; first-query reuse (KVzip's failure case); SnapKV-last-$N$; attention oracle; HAPC and its ablations (no prior, no decay, $\lambda\in\{0.8,0.9,0.95\}$, $n_0\in\{5,10,20\}$). Grid: budgets 10/20/30\%, history $N\in\{0,5,20,50\}$, 20 future questions per document, three streams. KVzip itself adds 2--3$\times$ the prefill cost for its context reconstruction (per KVPress). Estimated cost: about 10 GPU-minutes per document per stream, roughly 20--30 GPU-hours in total; $\lambda$ and $n_0$ are first tuned on a cheap proxy (share of future questions' attention that lands on kept tokens) that needs no generation.
+
+\textbf{Interface role.} A Gradio app~\cite{gradio} calls the same pipeline to show, for one document, what the compressed cache keeps and how the answer changes. It is a window into the method, not part of the measured system.
+
+\section{User Interface Plan}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.86\linewidth]{../ui_wireframe.png}
+\vspace{-8pt}
+\caption{Wireframe of the live-demo tab (example values). A placeholder with the same layout runs today (\texttt{ui/app.py}) using mocked attention.}\label{fig:ui}
+\vspace{-6pt}
+\end{figure}
+
+\textbf{Inputs.} A shared document (sample SQuAD/QuALITY/synthetic documents or pasted text), a method (full cache, query-agnostic, SnapKV-last-$N$, HAPC), a memory budget slider, the number of past questions $N$ the system has seen (replayed from the dataset), and the user's own question.
+\textbf{Outputs.} The answer from the compressed cache next to the full-cache answer; KV memory before and after (MB and \%); the document with kept text highlighted (shade = share of layers and heads that keep it); the importance score along the document; the recent past questions. A second \emph{results explorer} tab plots accuracy vs.\ budget and vs.\ $N$ from the saved experiment results.
+\textbf{Why it helps.} It makes an invisible memory decision visible: a user can see that past questions pulled the budget toward certain sections, watch the answer degrade when a question targets dropped text, and see the cold-start shift from prior to history as $N$ grows.
+
+\section{Innovation and Anticipated Challenges}
+\textbf{What is new.} Query-agnostic methods must spread the budget over everything a question \emph{might} ask; HAPC learns from what questions \emph{do} ask, without retraining anything, and starts from a query-agnostic method rather than replacing it.
+
+\textbf{How the study shows that history adds something beyond KVzip, Expected Attention, and recent reuse.}
+(1)~\emph{Head-to-head}: at the same budget, prompts and future questions, HAPC must beat the best of KVzip and Expected Attention \emph{and} SnapKV-last-$N$, on the context-dependent subset, with 95\% paired bootstrap intervals over documents.
+(2)~\emph{Ablations}: the prior alone ranks tokens exactly as Expected Attention does; HAPC without prior isolates history; HAPC without decay and SnapKV-last-$N$ test whether decay and blending matter. If HAPC only ties SnapKV-last-$N$, the conclusion is ``history helps, simple averaging is enough,'' and it will be reported that way.
+(3)~\emph{Gap to the oracle}: the share of the gap between the best query-agnostic method and the attention oracle that HAPC closes, as a function of $N$.
+\emph{Stated in advance}: gains should be largest on skewed streams and smallest on shuffled SQuAD, where crowdworkers wrote questions for every paragraph so interest is nearly uniform; on ordered streams, history points at old paragraphs and the prior blend should limit the damage.
+
+\textbf{Key risks and mitigation.}
+\begin{itemize}
+\item \textbf{Memorization hides compression effects.} \emph{Mitigation:} closed-book check in Week~1, context-dependent subset as the main metric, QuALITY and synthetic data promoted if needed.
+\item \textbf{The gain over strong baselines is small or zero.} \emph{Mitigation:} pre-registered comparisons and conditions (above), aggressive budgets where methods differ most, and honest reporting of ties as findings.
+\item \textbf{Compute and engineering.} Every configuration re-prefills the document, and the code depends on KVPress internals. \emph{Mitigation:} pinned versions, plumbing tests on a tiny random model (already passing), proxy-based tuning before generation, and a cut order: 8B check and stretch goals first, the core comparison never.
+\end{itemize}
+
+\section{Implementation Timeline (Nov 11 $\rightarrow$ Dec 9)}
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{0.13\linewidth}p{0.38\linewidth}Y@{}}
+\toprule
+Week & Focus & Expected outcome \\
+\midrule
+Nov 11--17 & Repository and data (done); HiPerGator environment; \textbf{closed-book check} on SQuAD and QuALITY; \textbf{Expected Attention end to end} in KVPress & Memorization numbers, context-dependent subsets, first baseline accuracy and memory at 20\% \\
+Nov 18--24 & All baselines; attention collection; HAPC on shuffled and skewed SQuAD; UI connected to the real backend for one document & First table: HAPC vs.\ all baselines; working demo prototype \\
+Nov 25--Dec 1 & Ablations, oracle, ordered streams, QuALITY and synthetic; tuning $\lambda$, $n_0$ on the proxy (Thanksgiving week: lighter) & Main plots: accuracy vs.\ budget and vs.\ $N$, gap to oracle, overhead \\
+Dec 2--6 & Interface integration and refinement (live demo + results explorer); 8B check or stretch goals if time; demo & Interactive, stable UI; complete results \\
+Dec 7--9 & Final report and presentation & Completed project, presentation ready \\
+\bottomrule
+\end{tabularx}
+\vspace{-6pt}
+\end{table}
+
+\section{Responsible AI Reflection}
+\textbf{Fairness.} HAPC favors what most users ask about, so a user with a rare question may get a worse answer than under query-agnostic compression. I will report accuracy separately for questions on popular and unpopular sections in the skewed streams; the prior blend (and, if needed, a minimum share of the budget for every section) is the mitigation.
+\textbf{Privacy.} A deployed system would keep only aggregated per-token scores across users, never question text.
+\textbf{Transparency.} The interface shows exactly what is kept; results state that they come from a 3B model and may not transfer to larger ones, and negative results are reported.
+\textbf{Environment.} The aim is less GPU memory per user; the study itself is estimated at 20--30 GPU-hours, with cheap proxy screening to avoid wasted runs.
+
+\vspace{2pt}
+{\scriptsize
+\begin{multicols}{2}
+\renewcommand{\refname}{\small References}
+\begin{thebibliography}{99}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{kvzip} J.-H.~Kim et al. KVzip: Query-agnostic KV cache compression with context reconstruction. NeurIPS, 2025.
+\bibitem{expatt} A.~Devoto et al. Expected Attention: KV cache compression by estimating attention from future queries distribution. arXiv:2510.00636, 2025.
+\bibitem{squad} P.~Rajpurkar et al. SQuAD: 100,000+ questions for machine comprehension of text. EMNLP, 2016.
+\bibitem{quality} R.~Y.~Pang et al. QuALITY: Question answering with long input texts, yes! NAACL, 2022.
+\bibitem{ruler} C.-P.~Hsieh et al. RULER: What's the real context size of your long-context language models? arXiv:2404.06654, 2024.
+\bibitem{llama3} A.~Grattafiori et al. The Llama 3 herd of models. arXiv:2407.21783, 2024.
+\bibitem{kvpress} NVIDIA. KVPress: LLM KV cache compression made easy. \url{https://github.com/NVIDIA/kvpress}, v0.5.5.
+\bibitem{snapkv} Y.~Li et al. SnapKV: LLM knows what you are looking for before generation. NeurIPS, 2024.
+\bibitem{streamingllm} G.~Xiao et al. Efficient streaming language models with attention sinks. ICLR, 2024.
+\bibitem{gradio} A.~Abid et al. Gradio: Hassle-free sharing and testing of ML models in the wild. arXiv:1906.02569, 2019.
+\end{thebibliography}
+\end{multicols}}
+
+\end{document}
