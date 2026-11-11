@@ -9,11 +9,23 @@
 #SBATCH --time=04:00:00
 #SBATCH --output=results/logs/%x_%j.out
 
-set -euo pipefail
-mkdir -p results/logs
+set -eo pipefail          # no -u: conda's activate scripts use unset variables
+
+# keep the environment and all downloads in /blue, not $HOME
+export BLUE=/blue/eee6778/spriyadarshani
+export PYTHONNOUSERSITE=True
+export HF_HOME=$BLUE/cache/huggingface
+export PIP_CACHE_DIR=$BLUE/cache/pip
+export TORCH_HOME=$BLUE/cache/torch
+export XDG_CACHE_HOME=$BLUE/cache/xdg
+export TRITON_CACHE_DIR=$BLUE/cache/triton
+export MPLCONFIGDIR=$BLUE/cache/matplotlib
+
 module load conda
-conda activate hapc
-export HF_HOME=${HF_HOME:-/blue/$USER/hf_cache}   # keep model weights off the home quota
+conda activate $BLUE/conda/envs/hapc
+
+cd $BLUE/Final_Project_lili1501
+nvidia-smi                 # log which GPU the job got
 
 python scripts/download_data.py
 python scripts/closed_book.py --dataset squad   --n-docs 40 --n-questions 30
