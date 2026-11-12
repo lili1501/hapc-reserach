@@ -38,15 +38,27 @@ tests/       unit tests (numpy-only + tiny random-model plumbing tests)
 Python 3.13 removed, so `import kvpress` fails on 3.13.)
 
 ```bash
-git clone <your-repo-url> hapc-kv-compression
-cd hapc-kv-compression
-conda create -n hapc python=3.11 -y && conda activate hapc   # or a python3.11 venv
+git clone https://github.com/UF-EEE6778-Fall2026/Final_Project_lili1501.git
+cd Final_Project_lili1501
+module load conda                    # HiPerGator only; skip on a laptop
+conda create -n hapc -c conda-forge python=3.11 -y
+conda activate hapc                  # or use any Python 3.10-3.12 venv
 pip install -r requirements.txt
 ```
 
 For model runs you also need access to `meta-llama/Llama-3.2-3B-Instruct` on Hugging Face
 (accept Meta's license on the model page, then `huggingface-cli login`). Data and the notebook do **not**
 need this.
+
+**On HiPerGator**, keep the environment and all downloads out of the small home quota by pointing caches to
+your `/blue` folder before installing (add these lines to `~/.bashrc`):
+
+```bash
+export BLUE=/blue/<group>/<user>
+export CONDA_PKGS_DIRS=$BLUE/conda/pkgs CONDA_ENVS_DIRS=$BLUE/conda/envs
+export PIP_CACHE_DIR=$BLUE/cache/pip HF_HOME=$BLUE/cache/huggingface TORCH_HOME=$BLUE/cache/torch
+export PYTHONNOUSERSITE=True         # ignore packages in ~/.local
+```
 
 ## How to run
 
@@ -83,13 +95,13 @@ Details and licenses: [data/README.md](data/README.md).
 | Data loaders, question streams, synthetic workload | done, tested |
 | HAPC scorer, baselines' scoring, metrics | done, tested |
 | Attention collector and KVPress presses | done; checked on a tiny random Llama against eager attention |
-| Closed-book check, KVPress baseline scripts | written; first real run on HiPerGator in Week 1 |
+| Closed-book check, KVPress baseline scripts | written; first real run on HiPerGator Nov 11-17 |
 | Full experiment runner | written; plumbing-tested on the tiny model |
-| Gradio interface | placeholder runs with mocked attention ([screenshot](docs/ui_placeholder_screenshot.png)); Week 4: real backend |
+| Gradio interface | placeholder runs with mocked attention ([screenshot](docs/ui_placeholder_screenshot.png)); real backend by Dec 6 |
 
 Model-side code has only been run on a tiny randomly initialized model so far, so it is checked for
 correct shapes and attention math, not for answer quality.
 
 ## Author
 
-Shesadree Priyadarshani
+Shesadree Priyadarshani · pshesadree151@gmail.com · University of Florida
