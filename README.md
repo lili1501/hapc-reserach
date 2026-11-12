@@ -34,24 +34,39 @@ tests/       unit tests (numpy-only + tiny random-model plumbing tests)
 
 ## Installation
 
-**Python 3.10-3.12** is required. (KVPress 0.5.5 depends on `fire<0.7`, which imports the `pipes` module that
-Python 3.13 removed, so `import kvpress` fails on 3.13.)
+**Requirements:** Python **3.10-3.12** (KVPress 0.5.5 depends on `fire<0.7`, which imports the `pipes`
+module that Python 3.13 removed). A GPU is optional: the notebook, tests and UI run on a CPU; model
+experiments need an NVIDIA GPU.
 
 ```bash
 git clone https://github.com/UF-EEE6778-Fall2026/Final_Project_lili1501.git
 cd Final_Project_lili1501
-module load conda                    # HiPerGator only; skip on a laptop
+```
+
+**Option A: venv**
+
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate            # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+**Option B: conda**
+
+```bash
 conda create -n hapc -c conda-forge python=3.11 -y
-conda activate hapc                  # or use any Python 3.10-3.12 venv
+conda activate hapc
 pip install -r requirements.txt
 ```
 
 For model runs you also need access to `meta-llama/Llama-3.2-3B-Instruct` on Hugging Face
-(accept Meta's license on the model page, then `huggingface-cli login`). Data and the notebook do **not**
-need this.
+(accept Meta's license on the model page, then `huggingface-cli login`). Data, the notebook, tests and the
+UI placeholder do **not** need this.
 
-**On HiPerGator**, keep the environment and all downloads out of the small home quota by pointing caches to
-your `/blue` folder before installing (add these lines to `~/.bashrc`):
+### Optional: running on a cluster (e.g., UF HiPerGator)
+
+Load conda with `module load conda` before Option B. To keep the environment and downloads out of a small
+home quota, point caches to your project storage first (for example in `~/.bashrc`):
 
 ```bash
 export BLUE=/blue/<group>/<user>
@@ -59,6 +74,8 @@ export CONDA_PKGS_DIRS=$BLUE/conda/pkgs CONDA_ENVS_DIRS=$BLUE/conda/envs
 export PIP_CACHE_DIR=$BLUE/cache/pip HF_HOME=$BLUE/cache/huggingface TORCH_HOME=$BLUE/cache/torch
 export PYTHONNOUSERSITE=True         # ignore packages in ~/.local
 ```
+
+GPU jobs are submitted with `sbatch scripts/slurm/week1.sbatch` (edit the paths and partition at the top).
 
 ## How to run
 
@@ -70,7 +87,7 @@ pytest -q                                        # unit tests
 python ui/app.py                                 # interface placeholder at http://127.0.0.1:7860
 ```
 
-Week-1 checks (GPU, e.g. HiPerGator: `sbatch scripts/slurm/week1.sbatch`):
+Week-1 checks (need a GPU and Llama access):
 
 ```bash
 python scripts/closed_book.py --dataset squad --n-docs 40 --n-questions 30   # memorization check
