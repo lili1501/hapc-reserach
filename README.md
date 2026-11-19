@@ -15,25 +15,31 @@ N questions' attention (SnapKV-last-N), at tight budgets (10-20% kept)?*
 ## Repository layout
 
 ```
-data/        sample/ (small offline samples), raw/ (downloaded, git-ignored), README.md
-notebooks/   setup.ipynb                    environment check, data loading, exploration
-             tuning_and_evaluation.ipynb    tuning results, sensitivity, accuracy, intervals, overhead
-src/hapc/    data.py        SQuAD/QuALITY loaders, evidence spans, question streams, history/future split
-             workloads.py   document selection, tuning/evaluation split
-             synthetic.py   RULER-style synthetic workload with controlled drift
-             scoring.py     HAPC scorer (decay, prior transforms, linear/rank blend), SnapKV-last-N, top-k
-             attention.py   question -> document attention per layer and KV head (hook)
-             presses.py     KVPress presses: precomputed scores, prior capture
-             runner.py      prompts, baselines, oracles, the per-document experiment, timings
-             metrics.py     EM / F1 / multiple-choice accuracy
-             analysis.py    context-dependent filter, summaries, paired bootstrap, popular vs. rare
-scripts/     closed_book.py, run_baseline.py, run_proxy.py, select_params.py, run_experiment.py,
-             download_data.py; slurm/ job scripts for HiPerGator
-ui/          app.py: Gradio interface (real model with --model, mock mode otherwise)
-results/     experiment outputs (CSV/JSON), figures/, logs/
-docs/        architecture diagrams, UI wireframe and screenshots, report sources
-tests/       unit tests (numpy-only + tiny random-model plumbing tests)
+├── data/          sample data (raw downloads are git-ignored)
+├── notebooks/     setup and evaluation notebooks
+├── src/hapc/      method and experiment code
+├── scripts/       command-line runs and Slurm jobs
+├── ui/            Gradio interface
+├── results/       outputs, figures, logs
+├── docs/          diagrams, screenshots, report
+└── tests/         unit tests
 ```
+
+**Main source files (`src/hapc/`)**
+
+| File | What it does |
+|---|---|
+| `data.py`, `workloads.py` | Load SQuAD/QuALITY, build question orders, split tuning/evaluation |
+| `synthetic.py` | Synthetic documents with planted facts |
+| `attention.py` | Hook that records each question's attention |
+| `scoring.py` | HAPC scorer (decay + prior blend), SnapKV-last-N |
+| `presses.py` | KVPress presses that apply the scores |
+| `runner.py` | Runs all methods on one document |
+| `metrics.py`, `analysis.py` | Accuracy, bootstrap intervals, popular vs. rare |
+
+**Notebooks:** `setup.ipynb` checks the environment and data; `tuning_and_evaluation.ipynb` reproduces the tuning, sensitivity, accuracy, intervals and overhead results.
+
+**Scripts:** `closed_book.py`, `run_proxy.py`, `select_params.py` and `run_experiment.py` run each step; `scripts/slurm/` has the HiPerGator jobs.
 
 ## Installation
 
