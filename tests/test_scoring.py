@@ -79,3 +79,15 @@ def test_invalid_arguments():
         HistoryScorer("decay", lam=1.0)
     with pytest.raises(RuntimeError):
         HistoryScorer("decay").score()
+
+
+def test_rank_blend_and_prior_transforms_keep_order():
+    from hapc.scoring import rank01, transform_prior
+    raw = np.array([[-3.0, 0.5, 2.0, 10.0]])
+    for how in ("shift", "rank", "softmax"):
+        p = transform_prior(raw, how)
+        assert np.allclose(p.sum(-1), 1) and list(np.argsort(p[0])) == [0, 1, 2, 3]
+    assert np.allclose(rank01(raw), [[0, 1 / 3, 2 / 3, 1]])
+    sc = HistoryScorer("decay", prior=transform_prior(raw, "shift"), n0=1e9, blend="rank")
+    sc.update(np.array([[1.0, 0, 0, 0]]))
+    assert sc.score().argmax() == 3  # huge n0: prior still dominates under rank blending

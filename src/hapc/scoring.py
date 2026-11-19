@@ -9,6 +9,11 @@ Notation (matches the blueprint report)
   p(i)     prior score from a query-agnostic method (normalized to sum to 1)
   alpha_n  weight on the prior: n0 / (n0 + n)
 
+Blends (how prior and history are put on a common scale before mixing)
+  "linear" : both normalized to sum to 1 per row, then mixed (default)
+  "rank"   : both converted to ranks scaled to [0, 1] per row, then mixed
+             (insensitive to how peaked either distribution is)
+
 Modes
   "decay"  : s_n = lam * s_{n-1} + (1 - lam) * a_n, divided by (1 - lam^n) so it
              stays on the same scale as a_n (bias correction; s_0 = 0).
@@ -29,6 +34,32 @@ def normalize(x: np.ndarray, eps: float = 1e-12) -> np.ndarray:
     return x / (x.sum(axis=-1, keepdims=True) + eps)
 
 
+def rank01(x: np.ndarray) -> np.ndarray:
+    """Per-row ranks scaled to [0, 1] (largest value -> 1)."""
+    x = np.asarray(x, dtype=np.float64)
+    r = np.argsort(np.argsort(x, axis=-1), axis=-1).astype(np.float64)
+    return r / max(x.shape[-1] - 1, 1)
+
+
+def transform_prior(raw: np.ndarray, how: str = "shift") -> np.ndarray:
+    """Turn raw query-agnostic scores (any sign/scale) into a prior that sums to 1 per row.
+
+    shift   : subtract the row minimum, normalize            (default)
+    rank    : ranks, normalized                              (ignores the scale entirely)
+    softmax : softmax(raw / row std), normalized             (keeps relative gaps, bounded)
+    """
+    raw = np.asarray(raw, dtype=np.float64)
+    if how == "shift":
+        return normalize(raw - raw.min(axis=-1, keepdims=True))
+    if how == "rank":
+        return normalize(rank01(raw) + 1e-6)
+    if how == "softmax":
+        z = raw / (raw.std(axis=-1, keepdims=True) + 1e-12)
+        z = np.exp(z - z.max(axis=-1, keepdims=True))
+        return normalize(z)
+    raise ValueError(f"unknown prior transform: {how}")
+
+
 class HistoryScorer:
     def __init__(
         self,
@@ -37,9 +68,13 @@ class HistoryScorer:
         window: int = 8,
         prior: Optional[np.ndarray] = None,
         n0: float = 10.0,
+        blend: str = "linear",
     ):
         if mode not in {"decay", "window", "mean"}:
             raise ValueError(mode)
+        if blend not in {"linear", "rank"}:
+            raise ValueError(blend)
+        self.blend = blend
         if not 0.0 <= lam < 1.0:
             raise ValueError("lam must be in [0, 1)")
         self.mode, self.lam, self.window, self.n0 = mode, lam, window, n0
@@ -82,6 +117,8 @@ class HistoryScorer:
         if self.prior is None:
             return s
         a = self.alpha()
+        if self.blend == "rank":
+            return a * rank01(self.prior) + (1 - a) * rank01(s)
         return a * self.prior + (1 - a) * s
 
 

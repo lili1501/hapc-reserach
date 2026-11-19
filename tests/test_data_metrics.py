@@ -52,3 +52,10 @@ def test_metrics():
     assert 0 < f1("tower in Paris", ["Eiffel Tower"]) < 1
     assert contains_answer("It is the Eiffel Tower, built in 1889.", ["Eiffel Tower"]) == 1.0
     assert parse_choice("The answer is 3.") == 2 and parse_choice("none") is None
+
+
+def test_squad_evidence_spans_contain_the_answer():
+    doc = load_squad(SAMPLE / "squad_sample.json")[0]
+    for q in doc.questions:
+        seg = " ".join(doc.text[a:b] for a, b in q.evidence)
+        assert any(ans in seg for ans in q.answers)

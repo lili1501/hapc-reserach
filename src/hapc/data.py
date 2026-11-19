@@ -40,6 +40,7 @@ class Question:
     options: Optional[list[str]] = None  # QuALITY: four answer options
     gold: Optional[int] = None  # QuALITY: 0-based index of the correct option
     region: Optional[int] = None  # paragraph (SQuAD) or topic (synthetic) the question is about
+    evidence: list[tuple[int, int]] = field(default_factory=list)  # char spans in Document.text holding the answer
 
 
 @dataclass
@@ -87,8 +88,21 @@ def download_all(data_dir: str | Path = "data/raw", quality_splits=("train", "de
 # --------------------------------------------------------------------------- loaders
 
 
+def _sentence_span(text: str, start: int, end: int) -> tuple[int, int]:
+    """Character span of the sentence(s) in `text` covering [start, end)."""
+    left = max(text.rfind(p, 0, start) for p in (". ", "? ", "! ", "\n"))
+    left = 0 if left < 0 else left + 2 if text[left] != "\n" else left + 1
+    rights = [i for i in (text.find(p, end) for p in (". ", "? ", "! ", "\n")) if i >= 0]
+    right = min(rights) + 1 if rights else len(text)
+    return left, right
+
+
 def load_squad(path: str | Path, min_words: int = 0, max_words: int = 10**9) -> list[Document]:
-    """One Document per Wikipedia article; paragraphs joined with blank lines."""
+    """One Document per Wikipedia article; paragraphs joined with blank lines.
+
+    Each question keeps its paragraph index (region) and the character span of
+    the sentence(s) holding each gold answer (evidence), in the joined text.
+    """
     data = json.loads(Path(path).read_text())["data"]
     docs = []
     for a_idx, article in enumerate(data):
@@ -97,11 +111,18 @@ def load_squad(path: str | Path, min_words: int = 0, max_words: int = 10**9) -> 
         n_words = len(text.split())
         if not (min_words <= n_words <= max_words):
             continue
-        questions = [
-            Question(qid=qa["id"], text=qa["question"], answers=[a["text"] for a in qa["answers"]], region=p_idx)
-            for p_idx, p in enumerate(paras)
-            for qa in p["qas"]
-        ]
+        questions, offset = [], 0
+        for p_idx, p in enumerate(paras):
+            ctx = p["context"]
+            for qa in p["qas"]:
+                spans = set()
+                for a in qa["answers"]:
+                    s0 = a["answer_start"]
+                    l, r = _sentence_span(ctx, s0, s0 + len(a["text"]))
+                    spans.add((offset + l, offset + r))
+                questions.append(Question(qid=qa["id"], text=qa["question"], answers=[a["text"] for a in qa["answers"]],
+                                          region=p_idx, evidence=sorted(spans)))
+            offset += len(ctx) + 2
         title = article["title"].replace("_", " ")
         docs.append(Document(f"squad-{a_idx}", title, text, questions, "squad", n_regions=len(paras)))
     return docs

@@ -113,11 +113,13 @@ def test_capture_press_records_without_compressing(tiny):
 
 def test_run_document_end_to_end(tiny):
     stream = make_stream(DOC, "ordered")
-    rows = run_document(tiny, DOC, stream, n_future=4, checkpoints=(0, 1, 3), keep_ratios=(0.5,),
+    rows, meta = run_document(tiny, DOC, stream, n_future=4, checkpoints=(0, 1, 3), keep_ratios=(0.5,),
                         # KVzip keeps a different number of tokens per head via KVPress's "fake keys"
                         # patch, which needs realistic head sizes; it is checked on the real model instead.
                         agnostic_methods=("streaming_llm", "expected_attention"), max_new_tokens=3)
     methods = {r["method"] for r in rows}
-    assert methods == {"full_cache", "streaming_llm", "expected_attention", "first_query",
-                       "snapkv_last_n", "hapc", "hapc_no_prior", "hapc_no_decay", "attention_oracle"}
+    assert methods == {"closed_book", "full_cache", "streaming_llm", "expected_attention", "first_query",
+                       "snapkv_last_n", "hapc", "hapc_no_prior", "hapc_no_decay", "attention_oracle",
+                       "evidence_oracle"}
+    assert len(meta["history_regions"]) == len(stream) - 4 and meta["context_tokens"] > 0
     assert all(r["qid"] in {q.qid for q in stream[-4:]} for r in rows)  # only future questions are graded

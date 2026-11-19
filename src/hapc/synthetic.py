@@ -84,7 +84,10 @@ def make_synthetic_document(
         p = p_before if drift_at is None or i < drift_at * n_questions else p_after
         topic = int(nprng.choice(n_topics, p=p))
         key, value, _ = by_topic[topic][int(nprng.integers(len(by_topic[topic])))]
+        fact = f"The special code for {key} is {value}."
+        start = text.find(fact)
         questions.append(
-            Question(qid=f"syn{seed}-{i}", text=f"What is the special code for {key}?", answers=[value], region=topic)
+            Question(qid=f"syn{seed}-{i}", text=f"What is the special code for {key}?", answers=[value], region=topic,
+                     evidence=[(start, start + len(fact))])
         )
     return Document(f"synthetic-{seed}", f"Synthetic document {seed}", text, questions, "synthetic", n_regions=n_topics)
