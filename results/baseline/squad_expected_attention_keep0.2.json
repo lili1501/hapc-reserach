@@ -1,0 +1,10 @@
+{
+  "press": "expected_attention",
+  "keep": 0.2,
+  "n_questions": 100,
+  "full_correct": 0.86,
+  "comp_correct": 0.35,
+  "agree_with_full": 0.27,
+  "kv_mb_full": 664.1811456000001,
+  "kv_mb_compressed": 132.7398912
+}

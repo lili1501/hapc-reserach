@@ -1,0 +1,12 @@
+{
+  "dataset": "squad",
+  "model": "/orange/parisa.rashidi/llms/llama31_8b_instruct",
+  "n_questions": 10,
+  "closed_book_accuracy": 0.1,
+  "open_book_accuracy": 0.7,
+  "context_dependent_share": 0.6,
+  "closed_book_em": 0.0,
+  "open_book_em": 0.5,
+  "closed_book_f1": 0.0771062271062271,
+  "open_book_f1": 0.8521396250808015
+}

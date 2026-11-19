@@ -1,0 +1,122 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\begin{document}
+\footnotesize
+\begin{tikzpicture}[
+  >={Stealth[length=4pt,width=3pt]},
+  box/.style={draw, line width=0.45pt, align=center, inner sep=2.5pt, minimum height=0.6cm, fill=white},
+  op/.style={box, fill=gray!10},
+  grp/.style={draw=gray!65, dashed, line width=0.5pt, rounded corners=2pt, fill=gray!3},
+  lab/.style={font=\footnotesize\bfseries, anchor=south west, inner sep=1.5pt},
+  note/.style={font=\scriptsize, text=black!75, align=center, inner sep=1pt},
+  arr/.style={->, line width=0.5pt},
+]
+\colorlet{sA}{blue!40}\colorlet{sB}{orange!55}\colorlet{sC}{teal!40}\colorlet{sD}{magenta!35}\colorlet{sE}{yellow!60!orange!50}
+\colorlet{tc0}{black!65}\colorlet{tc1}{black!65}
+\colorlet{tc2}{sA}\colorlet{tc3}{sA}\colorlet{tc4}{sA}
+\colorlet{tc5}{sB}\colorlet{tc6}{sB}\colorlet{tc7}{sB}
+\colorlet{tc8}{sC}\colorlet{tc9}{sC}\colorlet{tc10}{sC}
+\colorlet{tc11}{sD}\colorlet{tc12}{sD}\colorlet{tc13}{sD}
+\colorlet{tc14}{sE}\colorlet{tc15}{sE}
+\def\cs{0.16}
+% grid of 4 rows x 16 tokens at (#1), all filled
+\newcommand{\fullgrid}[1]{%
+  \foreach \r in {0,...,3}{\foreach \i in {0,...,15}{%
+    \fill[tc\i] ($(#1)+(\i*\cs,\r*\cs)$) rectangle ++(\cs-0.02,\cs-0.02);}}%
+  \draw[line width=0.3pt] ($(#1)+(-0.01,-0.01)$) rectangle ++(16*\cs,4*\cs);}
+
+% ---------------- groups ----------------
+\draw[grp] (0,0.3) rectangle (2.5,5.5);       \node[lab] at (0,5.5) {(a) Data};
+\draw[grp] (2.8,0.3) rectangle (6.3,5.5);     \node[lab] at (2.8,5.5) {(b) Preprocessing};
+\draw[grp] (6.6,0.3) rectangle (15.2,5.5);    \node[lab] at (6.6,5.5) {(c) Model: Llama-3.2-3B with HAPC compression};
+\draw[grp] (15.5,0.3) rectangle (18.0,5.5);   \node[lab] at (15.5,5.5) {(d) Interface};
+
+% ---------------- (a) data ----------------
+\node[box, minimum width=2.05cm] at (1.25,4.6) {SQuAD v1.1};
+\node[box, minimum width=2.05cm] at (1.25,3.5) {QuALITY v1.0.1};
+\node[box, minimum width=2.05cm] (sy) at (1.25,2.3) {Synthetic\\(RULER-style)};
+\node[note] at (1.25,1.25) {long articles\\$+$ QA pairs};
+
+% ---------------- (b) preprocessing ----------------
+\node[op, minimum width=3.1cm] (join) at (4.55,4.75) {Join paragraphs $\rightarrow$ document $D$};
+\coordinate (ts) at (3.27,4.12);
+\foreach \i in {0,...,15}{\fill[tc\i] ($(ts)+(\i*\cs,0)$) rectangle ++(\cs-0.02,0.17);}
+\node[note, anchor=north] at ($(ts)+(8*\cs,-0.02)$) {paragraphs = sections};
+\node[op, minimum width=3.1cm] (stream) at (4.55,3.15) {Question order:\\skewed $|$ shuffled $|$ ordered};
+\node[op, minimum width=3.1cm] (split) at (4.55,2.12) {History $q_{1:N}$ $|$ future $q_{N+1:}$};
+\node[op, minimum width=3.1cm] (cb) at (4.55,1.05) {Closed-book filter:\\keep context-dependent $q$};
+\draw[arr] (4.55,3.84) -- (stream.north);
+\draw[arr] (stream) -- (split);
+\draw[arr] (split) -- (cb);
+
+% ---------------- (c) model ----------------
+% top row
+\node[box, minimum width=1.7cm] (prefill) at (7.6,4.6) {Prefill $D$\\once};
+\coordinate (kv) at (8.85,4.3);
+\fullgrid{kv}
+\node[note, anchor=south] at ($(kv)+(8*\cs,4*\cs+0.03)$) {KV cache $(\mathbf{K},\mathbf{V})$: heads $\times$ tokens};
+\node[note, anchor=north] at ($(kv)+(8*\cs,-0.04)$) {${\approx}$115\,KB per token};
+\draw[arr] (prefill.east) -- ($(kv)+(-0.06,2*\cs)$);
+\node[op, minimum width=2.0cm] (prior) at (12.75,4.6) {Expected Attention\\prior $p$};
+\draw[arr] ($(kv)+(16*\cs+0.04,2*\cs)$) -- (prior.west);
+
+% middle row
+\node[box, minimum width=1.7cm] (hook) at (7.6,2.9) {Attention hook\\on past $q_n$};
+\draw[arr] (prefill) -- node[note, right]{cache} (hook);
+\coordinate (hm) at (8.85,2.58);
+\foreach \r/\c in {2/6, 1/12, 0/6}{
+  \foreach \i in {0,...,15}{
+    \pgfmathsetmacro{\v}{(\i<2) ? 78 : 5+80*exp(-((\i-\c)^2)/1.6)}
+    \fill[black!\v] ($(hm)+(\i*\cs,\r*0.21)$) rectangle ++(\cs-0.02,0.17);}}
+\node[note, anchor=north] at ($(hm)+(8*\cs,-0.04)$) {rows $a_1,\dots,a_N$ (dark left: sinks)};
+\draw[arr] (hook.east) -- ($(hm)+(-0.32,0.295)$);
+\node[op, minimum width=2.0cm] (ema) at (12.75,2.9) {$s_n=\lambda\, s_{n-1}$\\$+\,(1-\lambda)\, a_n$};
+\draw[arr] ($(hm)+(16*\cs+0.04,0.295)$) -- (ema.west);
+\node[note] at (12.75,2.2) {$\alpha_n = n_0/(n_0+n)$};
+
+% blend
+\node[draw, circle, line width=0.45pt, inner sep=0pt, minimum size=0.38cm, fill=white] (plus) at (14.65,2.9) {$+$};
+\draw[arr] (ema.east) -- node[note, below=1pt]{$1{-}\alpha_n$} (plus.west);
+\draw[arr] (prior.east) -| node[note, pos=0.75, right]{$\alpha_n$} (plus.north);
+
+% bottom row
+\node[box, minimum width=2.0cm] (topk) at (12.75,1.2) {Top-$k$ per head\\$+$ 4 sink tokens};
+\draw[arr] (plus.south) |- (topk.east);
+\coordinate (cc) at (8.85,0.9);
+\foreach \r in {0,...,3}{\foreach \i in {0,...,15}{
+  \pgfmathtruncatemacro{\keep}{(\i<2) || (\i==5) || (\i==6) || (\i==12) || (\i==11 && \r>1) || (\i==7 && \r<2) || (\i==13 && \r==1) || (\i==3 && \r==3)}
+  \ifnum\keep=1 \fill[tc\i] ($(cc)+(\i*\cs,\r*\cs)$) rectangle ++(\cs-0.02,\cs-0.02);
+  \else \draw[black!22, line width=0.2pt] ($(cc)+(\i*\cs+0.01,\r*\cs+0.01)$) rectangle ++(\cs-0.04,\cs-0.04); \fi}}
+\draw[line width=0.3pt] ($(cc)+(-0.01,-0.01)$) rectangle ++(16*\cs,4*\cs);
+\node[note, anchor=north] at ($(cc)+(8*\cs,-0.04)$) {compressed cache (here 20\% kept)};
+\draw[arr] (topk.west) -- ($(cc)+(16*\cs+0.06,2*\cs)$);
+\node[box, minimum width=1.7cm] (dec) at (7.6,1.2) {Answer from\\small cache};
+\draw[arr] ($(cc)+(-0.04,2*\cs)$) -- (dec.east);
+\node[note] (qf) at (7.6,2.05) {new question $q_{N+1}$};
+\draw[arr] (qf.south) -- (dec.north);
+\draw[arr] (dec.south) -- (7.6,0.45) node[note, right]{$\hat{y}$};
+
+% ---------------- (d) interface ----------------
+\node[box, minimum width=2.2cm] (uin) at (16.75,4.5) {Input: document,\\method, budget,\\$N$, question};
+\node[op, minimum width=2.2cm] (ui) at (16.75,3.0) {Gradio app};
+\node[box, minimum width=2.2cm] (uout) at (16.75,1.4) {Output: answers\\(compressed, full),\\KV memory,\\kept-token map};
+\draw[arr] (uin) -- (ui);
+\draw[arr] (ui) -- (uout);
+
+% ---------------- stage arrows ----------------
+\draw[arr, line width=0.8pt] (2.5,3.0) -- (2.8,3.0);
+\draw[arr, line width=0.8pt] (6.3,3.0) -- (6.6,3.0);
+\draw[arr, line width=0.8pt] (15.2,3.0) -- (15.5,3.0);
+
+% ---------------- (e) evaluation ----------------
+\draw[grp] (0,-0.85) rectangle (18.0,-0.05);
+\node[anchor=west, align=left, inner sep=0pt] at (0.2,-0.45) {\textbf{(e) Offline evaluation.}\; Accuracy on context-dependent questions $\cdot$ paired bootstrap over documents $\cdot$ popular vs.\ rare sections $\cdot$ cost (memory, prefill, hook)\\
+  \phantom{\textbf{(e) Offline evaluation.}\;}Proxy tuning of $(\lambda, n_0,$ prior transform, blend$)$ on 8 tuning documents, frozen before evaluation};
+\draw[arr, dashed] (4.55,0.3) -- (4.55,-0.05);
+\draw[arr, dashed] (10.9,0.3) -- (10.9,-0.05);
+\end{tikzpicture}
+\end{document}

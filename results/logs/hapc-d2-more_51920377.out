@@ -1,0 +1,95 @@
+name, memory.total [MiB]
+NVIDIA B200, 183359 MiB
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+using tuned parameters from results/proxy_tune/selected_params.json: {'lam': 0.95, 'n0': 20.0, 'prior_transform': 'softmax', 'blend': 'linear', 'proxy_retained': 0.9167614529530207, 'keep': 0.2, 'n_configs': 90, 'spread_best_minus_worst': 0.025611797968546512}
+[11/30] Egypt: 520 rows, full 0.55, HAPC@0.1 0.05, 74 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[12/30] Gene: 520 rows, full 0.65, HAPC@0.1 0.12, 60 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[13/30] Muslim world: 520 rows, full 0.70, HAPC@0.1 0.25, 61 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[14/30] USB: 520 rows, full 0.40, HAPC@0.1 0.05, 74 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[15/30] Insect: 520 rows, full 0.80, HAPC@0.1 0.42, 67 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[16/30] Force: 520 rows, full 0.70, HAPC@0.1 0.30, 57 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[17/30] Humanism: 520 rows, full 0.45, HAPC@0.1 0.23, 60 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[18/30] Group (mathematics): 520 rows, full 0.70, HAPC@0.1 0.12, 55 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[19/30] Federal Bureau of Investigation: 520 rows, full 0.75, HAPC@0.1 0.35, 64 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[20/30] Age of Enlightenment: 520 rows, full 0.90, HAPC@0.1 0.50, 81 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[21/30] Professional wrestling: 520 rows, full 0.55, HAPC@0.1 0.05, 69 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[22/30] Political party: 520 rows, full 0.65, HAPC@0.1 0.12, 52 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[23/30] Estonia: 520 rows, full 0.90, HAPC@0.1 0.28, 67 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[24/30] Josip Broz Tito: 520 rows, full 0.75, HAPC@0.1 0.42, 64 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[25/30] Idealism: 520 rows, full 0.65, HAPC@0.1 0.25, 53 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[26/30] Green: 520 rows, full 0.95, HAPC@0.1 0.30, 59 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[27/30] Fresno, California: 520 rows, full 0.90, HAPC@0.1 0.23, 63 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[28/30] Plymouth: 520 rows, full 0.85, HAPC@0.1 0.10, 75 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[29/30] Normans: 520 rows, full 0.80, HAPC@0.1 0.20, 69 s
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+KVzipPress requires multiple forward passes for chunked context reconstruction, resulting in a computational overhead of 2–3 times the initial prefilling cost. This significantly increases the overall prefilling time compared to other compression methods, which is inherent to the KVzip algorithm design.
+[30/30] Steven Spielberg: 520 rows, full 0.70, HAPC@0.1 0.15, 69 s
+[1/30] Orthodox Judaism: 120 rows, full 0.90, HAPC@0.1 0.38, 12 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[2/30] Yuan dynasty: 120 rows, full 0.80, HAPC@0.1 0.20, 14 s
+[3/30] Alfred North Whitehead: 120 rows, full 0.55, HAPC@0.1 0.23, 12 s
+[4/30] Uranium: 120 rows, full 0.90, HAPC@0.1 0.30, 10 s
+[5/30] Miami: 120 rows, full 0.90, HAPC@0.1 0.28, 10 s
+[6/30] Vacuum: 120 rows, full 0.60, HAPC@0.1 0.10, 13 s
+[7/30] 51st state: 120 rows, full 0.45, HAPC@0.1 0.12, 14 s
+[8/30] Alps: 120 rows, full 0.85, HAPC@0.1 0.15, 13 s
+[9/30] Arsenal F.C.: 120 rows, full 0.70, HAPC@0.1 0.30, 11 s
+[10/30] Madrasa: 120 rows, full 0.55, HAPC@0.1 0.15, 12 s
+[11/30] Egypt: 120 rows, full 0.55, HAPC@0.1 0.10, 13 s
+[12/30] Gene: 120 rows, full 0.65, HAPC@0.1 0.15, 11 s
+[13/30] Muslim world: 120 rows, full 0.70, HAPC@0.1 0.35, 11 s
+[14/30] USB: 120 rows, full 0.40, HAPC@0.1 0.03, 13 s
+[15/30] Insect: 120 rows, full 0.80, HAPC@0.1 0.40, 12 s
+[16/30] Force: 120 rows, full 0.70, HAPC@0.1 0.33, 11 s
+[17/30] Humanism: 120 rows, full 0.45, HAPC@0.1 0.23, 12 s
+[18/30] Group (mathematics): 120 rows, full 0.70, HAPC@0.1 0.15, 11 s
+[19/30] Federal Bureau of Investigation: 120 rows, full 0.75, HAPC@0.1 0.38, 12 s
+[20/30] Age of Enlightenment: 120 rows, full 0.90, HAPC@0.1 0.50, 13 s
+[21/30] Professional wrestling: 120 rows, full 0.55, HAPC@0.1 0.10, 13 s
+[22/30] Political party: 120 rows, full 0.65, HAPC@0.1 0.07, 10 s
+[23/30] Estonia: 120 rows, full 0.90, HAPC@0.1 0.35, 12 s
+[24/30] Josip Broz Tito: 120 rows, full 0.75, HAPC@0.1 0.45, 11 s
+[25/30] Idealism: 120 rows, full 0.65, HAPC@0.1 0.25, 10 s
+[26/30] Green: 120 rows, full 0.95, HAPC@0.1 0.38, 11 s
+[27/30] Fresno, California: 120 rows, full 0.90, HAPC@0.1 0.15, 12 s
+[28/30] Plymouth: 120 rows, full 0.85, HAPC@0.1 0.10, 14 s
+[29/30] Normans: 120 rows, full 0.80, HAPC@0.1 0.17, 12 s
+[30/30] Steven Spielberg: 120 rows, full 0.70, HAPC@0.1 0.20, 12 s

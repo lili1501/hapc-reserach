@@ -1,0 +1,12 @@
+{
+  "dataset": "squad",
+  "model": "/blue/eee6778/spriyadarshani/models/Llama-3.2-3B-Instruct",
+  "n_questions": 1200,
+  "closed_book_accuracy": 0.12666666666666668,
+  "open_book_accuracy": 0.7091666666666666,
+  "context_dependent_share": 0.5925,
+  "closed_book_em": 0.07,
+  "open_book_em": 0.4866666666666667,
+  "closed_book_f1": 0.16875355771106545,
+  "open_book_f1": 0.6869828787113026
+}

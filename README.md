@@ -16,19 +16,22 @@ N questions' attention (SnapKV-last-N), at tight budgets (10-20% kept)?*
 
 ```
 data/        sample/ (small offline samples), raw/ (downloaded, git-ignored), README.md
-notebooks/   setup.ipynb: environment check, data loading, exploration, scorer check
-src/hapc/    data.py        SQuAD/QuALITY loaders, question streams, history/future split
+notebooks/   setup.ipynb                    environment check, data loading, exploration
+             tuning_and_evaluation.ipynb    tuning results, sensitivity, accuracy, intervals, overhead
+src/hapc/    data.py        SQuAD/QuALITY loaders, evidence spans, question streams, history/future split
+             workloads.py   document selection, tuning/evaluation split
              synthetic.py   RULER-style synthetic workload with controlled drift
-             scoring.py     HAPC history scorer (decay, prior blend), SnapKV-last-N, top-k
-             metrics.py     EM / F1 / multiple-choice accuracy
-             attention.py   question -> document attention per layer and KV head
+             scoring.py     HAPC scorer (decay, prior transforms, linear/rank blend), SnapKV-last-N, top-k
+             attention.py   question -> document attention per layer and KV head (hook)
              presses.py     KVPress presses: precomputed scores, prior capture
-             runner.py      prompts, baselines, and the full per-document experiment
-scripts/     download_data.py, closed_book.py (Week-1 check), run_baseline.py (Week-1 check)
-             slurm/week1.sbatch for HiPerGator
-ui/          app.py: Gradio interface placeholder (mock backend for now)
-results/     figures from the notebook; experiment outputs go here
-docs/        architecture and UI wireframe images, blueprint report source
+             runner.py      prompts, baselines, oracles, the per-document experiment, timings
+             metrics.py     EM / F1 / multiple-choice accuracy
+             analysis.py    context-dependent filter, summaries, paired bootstrap, popular vs. rare
+scripts/     closed_book.py, run_baseline.py, run_proxy.py, select_params.py, run_experiment.py,
+             download_data.py; slurm/ job scripts for HiPerGator
+ui/          app.py: Gradio interface (real model with --model, mock mode otherwise)
+results/     experiment outputs (CSV/JSON), figures/, logs/
+docs/        architecture diagrams, UI wireframe and screenshots, report sources
 tests/       unit tests (numpy-only + tiny random-model plumbing tests)
 ```
 
@@ -79,21 +82,45 @@ GPU jobs are submitted with `sbatch scripts/slurm/week1.sbatch` (edit the paths 
 
 ## How to run
 
+**Data, notebooks, tests (CPU is fine):**
+
 ```bash
 python scripts/download_data.py                  # SQuAD + QuALITY into data/raw (about 55 MB)
-jupyter notebook notebooks/setup.ipynb           # or run headless:
 jupyter nbconvert --to notebook --execute --inplace notebooks/setup.ipynb
-pytest -q                                        # unit tests
-python ui/app.py                                 # interface placeholder at http://127.0.0.1:7860
+pytest -q                                        # 20 unit tests
 ```
 
-Week-1 checks (need a GPU and Llama access):
+**Experiments (GPU).** Pass a local model folder or a Hugging Face name with `--model`.
 
 ```bash
-python scripts/closed_book.py --dataset squad --n-docs 40 --n-questions 30   # memorization check
-python scripts/closed_book.py --dataset quality --n-docs 40 --n-questions 20
-python scripts/run_baseline.py --press expected_attention --keep 0.2          # one KVPress baseline
+# 1) closed-book memorization check + one KVPress baseline
+python scripts/closed_book.py  --model $MODEL --dataset squad   --n-docs 40 --n-questions 30
+python scripts/run_baseline.py --model $MODEL --press expected_attention --keep 0.2
+# 2) "training": tune lambda, n0, prior transform and blend on TUNING documents (proxy metric, no generation)
+python scripts/run_proxy.py     --model $MODEL --dataset squad --split tune --n-docs 8 --out results/proxy_tune
+python scripts/select_params.py --proxy results/proxy_tune/proxy_rows.csv --keep 0.2
+# 3) main run with real answers on EVALUATION documents, using the frozen tuned parameters
+python scripts/run_experiment.py --model $MODEL --dataset squad --stream skewed --n-docs 10 \
+    --params results/proxy_tune/selected_params.json
+# 4) tables and figures
+jupyter nbconvert --to notebook --execute --inplace notebooks/tuning_and_evaluation.ipynb
 ```
+
+On HiPerGator the same steps are packaged as Slurm jobs (account `eee6778`, partition `hpg-b200`):
+`sbatch scripts/slurm/week1.sbatch`, `sbatch scripts/slurm/d2_main.sbatch`, `sbatch scripts/slurm/d2_proxy.sbatch`
+(shared setup in `scripts/slurm/env.sh`; logs in `results/logs/`).
+
+**Interface:**
+
+```bash
+python ui/app.py --model $MODEL     # real model (GPU); open http://127.0.0.1:7860
+python ui/app.py --model $MODEL --warm   # also reads every sample document at startup (fast first answers)
+python ui/app.py                    # mock mode without a model (labeled on screen)
+```
+
+![interface](docs/ui_hapc.png)
+
+Pick a document, a method, the memory budget and the number of past questions, then press **Ask** (empty question = next dataset question, shown with its gold answer). The screen shows KV memory saved, the question's attention on kept tokens, both answers with a gold check, and the document with kept text in green. `docs/ui_hapc_failure_example.png` shows a case where the compressed cache misses the answer.
 
 ## Datasets
 
@@ -105,20 +132,59 @@ python scripts/run_baseline.py --press expected_attention --keep 0.2          # 
 
 Details and licenses: [data/README.md](data/README.md).
 
-## Status
+## Current results
+
+Preliminary runs: Llama-3.2-3B-Instruct, one B200 GPU, 30 SQuAD evaluation documents per question order,
+20 future questions each, history methods after N = 20 past questions. Scored on context-dependent questions
+(wrong without the document, right with the full cache; about 60%). Figures: `results/figures/report_*.png`;
+all numbers: `results/figures/report_numbers.json`; details: `notebooks/tuning_and_evaluation.ipynb`.
+
+Accuracy at 20% of the cache kept:
+
+| Method | skewed | shuffled | ordered |
+|---|---|---|---|
+| First-query reuse | 0.281 | 0.248 | 0.232 |
+| SnapKV-last-N (last 8 questions) | 0.358 | 0.291 | 0.319 |
+| Expected Attention (HAPC's prior) | 0.377 | 0.339 | 0.241 |
+| **HAPC (tuned)** | **0.396** | **0.305** | **0.333** |
+| HAPC, prior kept on (rank blend) | 0.418 | - | - |
+| KVzip | 0.814 | 0.821 | 0.846 |
+
+* Closed-book check: SQuAD is 59% context-dependent (above the 50% rule), so it stays the main workload; QuALITY is 37%.
+* History helps when past questions predict the next ones: HAPC beats Expected Attention by +0.112 when the topic
+  drifts (ordered, 95% bootstrap interval [0.041, 0.184]); +0.025 on skewed (not significant); -0.025 on shuffled
+  (not significant). It beats SnapKV-last-N on skewed (+0.043 [0.003, 0.087]) and first-query reuse on every order.
+* KVzip is far ahead on every order (35-50 points). Next step: use KVzip as HAPC's prior.
+* Tuning on the proxy picked a softmax prior that switched the prior off (same answers as HAPC without prior).
+  With real answers, keeping the prior on was slightly better (+0.017, not significant) and helped rare sections.
+* Fairness (skewed, 20%): tuned HAPC answers 46% on popular sections (EA 35%) but 32% on rare ones (EA 41%);
+  with the prior on, rare sections rise to 38%.
+* Overhead: recording one question's attention takes ~34-35 ms, vs ~51-67 ms to answer a question; prefill ~0.26 s.
+* Compute: about 4.6 GPU-hours for this stage.
+
+## Status and known issues
 
 | Part | Status |
 |---|---|
-| Data loaders, question streams, synthetic workload | done, tested |
-| HAPC scorer, baselines' scoring, metrics | done, tested |
-| Attention collector and KVPress presses | done; checked on a tiny random Llama against eager attention |
-| Closed-book check, KVPress baseline scripts | written; first real run on HiPerGator Nov 11-17 |
-| Full experiment runner | written; plumbing-tested on the tiny model |
-| Gradio interface | placeholder runs with mocked attention ([screenshot](docs/ui_placeholder_screenshot.png)); real backend by Dec 6 |
+| Data loaders, streams, synthetic workload, evidence spans | done, tested |
+| Scorer (decay, prior transforms, linear/rank blend), SnapKV-last-N | done, tested |
+| Attention hook, KVPress presses | tested against eager attention on a tiny model; run on Llama-3.2-3B |
+| Closed-book check, proxy tuning, main experiment (3 orders, 30 documents), prior test, overhead | done |
+| Evaluation notebook (bootstrap intervals, popular vs. rare, overhead) | done |
+| Gradio interface | connected to the real model; mock mode without a GPU |
 
-Model-side code has only been run on a tiny randomly initialized model so far, so it is checked for
-correct shapes and attention math, not for answer quality.
+Known issues:
+
+* KVPress 0.5.5 fails to import on Python 3.13 (its `fire<0.7` dependency imports the removed `pipes` module): use 3.10-3.12.
+* History attention is collected while the full cache is still in memory (warm-up phase); after compression HAPC
+  only sees attention on kept tokens.
+* KVzip keeps a different number of tokens per head and is only exercised on real models, not in the tiny-model tests.
+* The interface offers only the sample documents and replays dataset questions as the history.
+* The longest sample documents are slow on their first question; start with `--warm` to read them at startup.
+* The proxy metric (share of future attention kept) barely separates methods because attention sinks get most of the
+  attention and are always kept; it chose a worse prior setting than real accuracy would. It needs to exclude sink
+  tokens, or tuning should use real accuracy on the tuning documents.
 
 ## Author
 
-Shesadree Priyadarshani · pshesadree151@gmail.com · University of Florida
+Shesadree Priyadarshani · [your email] · EEE6778, Fall 2026, University of Florida
