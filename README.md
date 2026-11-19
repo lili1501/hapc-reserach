@@ -10,6 +10,8 @@ The research question: *after N past questions on a document, does history-guide
 questions better than query-agnostic compression (KVzip, Expected Attention) and than simply reusing the last
 N questions' attention (SnapKV-last-N), at tight budgets (10-20% kept)?*
 
+**Preliminary report (IEEE format):** [docs/preliminary_report.pdf](docs/preliminary_report.pdf)
+
 ![architecture](docs/architecture.png)
 
 ## Repository layout
@@ -69,8 +71,8 @@ pip install -r requirements.txt
 ```
 
 For model runs you also need access to `meta-llama/Llama-3.2-3B-Instruct` on Hugging Face
-(accept Meta's license on the model page, then `huggingface-cli login`). Data, the notebook, tests and the
-UI placeholder do **not** need this.
+(accept Meta's license on the model page, then `hf auth login`). Data, the notebook, tests and the
+interface in mock mode do **not** need this.
 
 ### Optional: running on a cluster (e.g., UF HiPerGator)
 
@@ -84,7 +86,7 @@ export PIP_CACHE_DIR=$BLUE/cache/pip HF_HOME=$BLUE/cache/huggingface TORCH_HOME=
 export PYTHONNOUSERSITE=True         # ignore packages in ~/.local
 ```
 
-GPU jobs are submitted with `sbatch scripts/slurm/week1.sbatch` (edit the paths and partition at the top).
+GPU jobs are submitted with `sbatch scripts/slurm/<job>.sbatch` (edit the account, partition and paths at the top; see *How to run*).
 
 ## How to run
 
@@ -105,28 +107,37 @@ python scripts/run_baseline.py --model $MODEL --press expected_attention --keep 
 # 2) "training": tune lambda, n0, prior transform and blend on TUNING documents (proxy metric, no generation)
 python scripts/run_proxy.py     --model $MODEL --dataset squad --split tune --n-docs 8 --out results/proxy_tune
 python scripts/select_params.py --proxy results/proxy_tune/proxy_rows.csv --keep 0.2
-# 3) main run with real answers on EVALUATION documents, using the frozen tuned parameters
-python scripts/run_experiment.py --model $MODEL --dataset squad --stream skewed --n-docs 10 \
-    --params results/proxy_tune/selected_params.json
-# 4) tables and figures
+# 3) main runs with real answers on EVALUATION documents (30 per question order), frozen tuned parameters
+for S in skewed shuffled ordered; do
+  python scripts/run_experiment.py --model $MODEL --dataset squad --stream $S --n-docs 30 \
+      --checkpoints 0 20 --keeps 0.1 0.2 --params results/proxy_tune/selected_params.json
+done
+# 4) prior test: HAPC with the prior kept on (rank blend), same documents
+python scripts/run_experiment.py --model $MODEL --dataset squad --stream skewed --n-docs 30 \
+    --checkpoints 0 20 --keeps 0.1 0.2 --lam 0.95 --n0 20 --prior-transform softmax --blend rank \
+    --agnostic --history-methods hapc --no-oracles --out results/main_rankblend
+# 5) tables and figures
 jupyter nbconvert --to notebook --execute --inplace notebooks/tuning_and_evaluation.ipynb
+python scripts/make_report_figures.py --results results --out results/figures
 ```
 
 On HiPerGator the same steps are packaged as Slurm jobs (account `eee6778`, partition `hpg-b200`):
-`sbatch scripts/slurm/week1.sbatch`, `sbatch scripts/slurm/d2_main.sbatch`, `sbatch scripts/slurm/d2_proxy.sbatch`
-(shared setup in `scripts/slurm/env.sh`; logs in `results/logs/`).
+`week1.sbatch` (closed-book check and baseline), `d2_main.sbatch` (tuning and first main run),
+`d2_more_docs.sbatch` (30 documents and the prior test), `d2_streams.sbatch` (shuffled and ordered orders),
+`d2_proxy.sbatch` (proxy runs on evaluation, synthetic and QuALITY data). Shared setup is in
+`scripts/slurm/env.sh`; logs go to `results/logs/`. Results are saved per document, so resubmitted jobs resume.
 
 **Interface:**
 
 ```bash
-python ui/app.py --model $MODEL     # real model (GPU); open http://127.0.0.1:7860
+python ui/app.py --model $MODEL          # real model (GPU); open http://127.0.0.1:7860
 python ui/app.py --model $MODEL --warm   # also reads every sample document at startup (fast first answers)
-python ui/app.py                    # mock mode without a model (labeled on screen)
+python ui/app.py                         # mock mode without a model (labeled on screen)
 ```
 
 ![interface](docs/ui_hapc.png)
 
-Pick a document, a method, the memory budget and the number of past questions, then press **Ask** (empty question = next dataset question, shown with its gold answer). The screen shows KV memory saved, the question's attention on kept tokens, both answers with a gold check, and the document with kept text in green. `docs/ui_hapc_failure_example.png` shows a case where the compressed cache misses the answer.
+Pick a document, a method, the memory budget and the number of past questions, then press **Ask** (empty question = next dataset question, shown with its gold answer). The screen shows KV memory saved, the question's attention on kept tokens, both answers with a gold check (for multiple-choice questions, the options and the option each answer picked), and the document with kept text in green. `docs/ui_hapc_failure_example.png` shows a case where the compressed cache misses the answer.
 
 ## Datasets
 
@@ -181,6 +192,7 @@ Accuracy at 20% of the cache kept:
 
 Known issues:
 
+* Results so far: one 3B model, SQuAD only with generation, 10% and 20% budgets, N = 20.
 * KVPress 0.5.5 fails to import on Python 3.13 (its `fire<0.7` dependency imports the removed `pipes` module): use 3.10-3.12.
 * History attention is collected while the full cache is still in memory (warm-up phase); after compression HAPC
   only sees attention on kept tokens.
