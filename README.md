@@ -187,4 +187,4 @@ Known issues:
 
 ## Author
 
-Shesadree Priyadarshani · [your email] · EEE6778, Fall 2026, University of Florida
+Shesadree Priyadarshani · pshesadree151@gmail.com · EEE6778, Fall 2026, University of Florida
