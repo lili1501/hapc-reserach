@@ -1,0 +1,424 @@
+name, memory.total [MiB]
+NVIDIA B200, 183359 MiB
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.30, 8 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.33, 8 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.50, 8 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.47, 9 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.33, 9 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.35, 7 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.28, 9 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.33, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 8 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.47, 9 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.23, 7 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.17, 8 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.33, 6 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.50, 8 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.47, 9 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.42, 7 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.35, 9 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.28, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 9 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.25, 10 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.12, 9 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.40, 8 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.28, 9 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.45, 9 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.25, 8 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.40, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.25, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.33, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.20, 9 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.35, 9 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.35, 7 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.33, 7 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.50, 7 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.47, 10 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.38, 10 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.35, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.28, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.30, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 8 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.47, 8 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.25, 8 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.17, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.40, 7 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.50, 8 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.47, 9 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.45, 7 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.28, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.25, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.33, 9 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.28, 9 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.15, 8 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.42, 8 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.28, 8 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.45, 8 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.23, 7 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.38, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.28, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.35, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.20, 11 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.30, 10 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.38, 9 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.35, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.50, 8 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.45, 10 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.40, 10 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.38, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.28, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.33, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.47, 10 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.25, 9 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.17, 10 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.42, 8 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.55, 9 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.47, 11 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.45, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.30, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.25, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.35, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.25, 11 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.12, 10 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.45, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.28, 9 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.45, 9 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.23, 9 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.38, 10 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.28, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.33, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.23, 11 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.35, 10 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.38, 9 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.35, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.50, 8 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.50, 10 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.40, 11 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.35, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.30, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.33, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.47, 10 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.25, 9 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.17, 11 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.38, 8 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.55, 9 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.47, 9 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.42, 7 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.30, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.25, 10 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.35, 11 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.25, 11 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.15, 8 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.45, 7 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.30, 8 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.45, 7 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.23, 7 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.45, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.25, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.35, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.23, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.33, 9 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.30, 8 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.33, 7 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.50, 7 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.47, 8 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.33, 9 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.35, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.28, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.33, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 9 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.47, 9 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.23, 9 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.17, 10 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.33, 7 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.50, 8 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.47, 9 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.42, 7 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.33, 9 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.28, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 8 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.25, 9 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.12, 8 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.40, 8 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.28, 7 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.45, 8 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.25, 7 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.40, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.25, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.33, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.20, 9 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.35, 9 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.35, 7 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.30, 7 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.50, 7 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.45, 9 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.40, 8 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.40, 7 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.33, 9 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.30, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 8 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.47, 8 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.28, 7 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.15, 8 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.47, 7 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.53, 7 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.47, 9 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.47, 7 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.35, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.23, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.35, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.25, 10 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.12, 8 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.42, 8 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.33, 8 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.47, 8 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.28, 8 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.38, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.25, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.35, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.25, 9 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.33, 8 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.35, 7 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.33, 7 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.53, 7 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.45, 8 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.40, 9 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.42, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.30, 9 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.35, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 9 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.45, 8 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.23, 8 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.15, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.42, 7 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.57, 7 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.45, 9 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.50, 7 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.33, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.25, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.33, 8 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.20, 10 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.12, 8 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.42, 7 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.30, 8 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.47, 8 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.23, 8 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.40, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.23, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.33, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.25, 12 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.33, 10 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.38, 8 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.28, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.53, 8 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.50, 10 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.40, 11 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.38, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.33, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.35, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.28, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.50, 10 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.28, 9 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.17, 10 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.42, 8 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.53, 9 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.50, 11 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.42, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.30, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.25, 10 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.23, 10 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.12, 8 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.45, 8 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.30, 8 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.47, 7 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.30, 7 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.47, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.17, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.33, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.25, 9 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.38, 8 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.30, 7 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.33, 7 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.50, 7 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.47, 8 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.33, 9 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.35, 7 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.28, 9 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.33, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 9 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.47, 10 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.23, 7 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.17, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.33, 7 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.50, 8 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.47, 11 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.42, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.33, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.28, 10 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.30, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.25, 11 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.12, 10 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.40, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.28, 9 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.45, 9 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.25, 9 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.40, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.25, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.33, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.20, 11 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.35, 10 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.35, 9 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.33, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.55, 8 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.47, 10 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.42, 10 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.42, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.28, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.33, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.23, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.47, 10 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.28, 9 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.17, 10 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.47, 8 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.55, 9 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.50, 11 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.50, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.35, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.23, 10 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.28, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.20, 11 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.12, 8 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.42, 8 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.30, 8 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.47, 7 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.25, 7 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.35, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.25, 9 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.33, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.23, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.35, 8 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.35, 7 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.30, 7 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.50, 7 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.47, 8 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.42, 9 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.42, 7 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.30, 9 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.35, 8 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.23, 8 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.47, 9 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.28, 8 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.17, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.45, 8 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.55, 9 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.50, 11 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.50, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.33, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.25, 10 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.33, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.20, 11 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.15, 10 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.45, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.25, 9 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.47, 9 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.25, 9 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.35, 10 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.25, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.33, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.23, 11 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.33, 10 s
+[1/10] Airport: 80 rows, full 0.85, HAPC@0.2 0.35, 8 s
+[2/10] Freemasonry: 80 rows, full 0.75, HAPC@0.2 0.28, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.95, HAPC@0.2 0.53, 8 s
+[4/10] Somalis: 80 rows, full 0.70, HAPC@0.2 0.47, 10 s
+[5/10] Apollo: 80 rows, full 0.80, HAPC@0.2 0.45, 11 s
+[6/10] Bern: 80 rows, full 0.65, HAPC@0.2 0.42, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.28, 10 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.55, HAPC@0.2 0.35, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.25, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.90, HAPC@0.2 0.50, 10 s
+[1/10] Airport: 80 rows, full 0.90, HAPC@0.2 0.25, 9 s
+[2/10] Freemasonry: 80 rows, full 0.70, HAPC@0.2 0.20, 10 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 1.00, HAPC@0.2 0.45, 8 s
+[4/10] Somalis: 80 rows, full 0.95, HAPC@0.2 0.55, 9 s
+[5/10] Apollo: 80 rows, full 0.75, HAPC@0.2 0.50, 11 s
+[6/10] Bern: 80 rows, full 0.90, HAPC@0.2 0.50, 8 s
+[7/10] Antenna (radio): 80 rows, full 0.55, HAPC@0.2 0.33, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.45, HAPC@0.2 0.25, 10 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.23, 10 s
+[10/10] Oklahoma City: 80 rows, full 0.70, HAPC@0.2 0.20, 11 s
+[1/10] Airport: 80 rows, full 0.95, HAPC@0.2 0.10, 10 s
+[2/10] Freemasonry: 80 rows, full 0.60, HAPC@0.2 0.45, 9 s
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+[3/10] United States Army: 80 rows, full 0.90, HAPC@0.2 0.33, 9 s
+[4/10] Somalis: 80 rows, full 0.75, HAPC@0.2 0.47, 9 s
+[5/10] Apollo: 80 rows, full 0.65, HAPC@0.2 0.30, 9 s
+[6/10] Bern: 80 rows, full 0.80, HAPC@0.2 0.42, 9 s
+[7/10] Antenna (radio): 80 rows, full 0.40, HAPC@0.2 0.17, 11 s
+[8/10] Separation of church and state in the United States: 80 rows, full 0.65, HAPC@0.2 0.33, 9 s
+[9/10] Kievan Rus%27: 80 rows, full 0.60, HAPC@0.2 0.25, 11 s
+[10/10] Oklahoma City: 80 rows, full 0.75, HAPC@0.2 0.38, 10 s
+setting                      accuracy orders questions
+ea_rank_linear_n20              0.398      3       382
+ea_rank_linear_n50              0.398      3       382
+ea_shift_linear_n5              0.395      3       382
+ea_rank_n50                     0.395      3       382
+ea_shift_linear_n50             0.395      3       382
+ea_rank_n20                     0.393      3       382
+ea_rank_n5                      0.391      3       382
+ea_shift_linear_n20             0.375      3       382
+ea_rank_linear_n5               0.362      3       382
+ea_softmax_linear_n20           0.349      3       382
+ea_softmax_linear_n5            0.349      3       382
+ea_softmax_linear_n50           0.349      3       382
+
+selected: {
+  "lam": 0.95,
+  "n0": 20.0,
+  "prior_transform": "rank",
+  "blend": "linear",
+  "selected_by": "accuracy",
+  "setting": "ea_rank_linear_n20",
+  "accuracy": 0.3978,
+  "keep": 0.2,
+  "n_history": 20
+} 
+written to results/d3/tune_acc/selected_params.json
