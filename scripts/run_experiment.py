@@ -43,6 +43,11 @@ if __name__ == "__main__":
     ap.add_argument("--n0", type=float, default=10.0)
     ap.add_argument("--prior-transform", default="shift")
     ap.add_argument("--blend", default="linear")
+    ap.add_argument("--prior", choices=["expected_attention", "kvzip"], default="expected_attention",
+                    help="HAPC's starting guess (prior); default keeps the Deliverable 2 behaviour")
+    ap.add_argument("--allocation", choices=["uniform", "prior"], default="uniform",
+                    help="uniform = same share per head (default); prior = per-head budgets from the prior's "
+                         "global ranking, as KVzip does")
     ap.add_argument("--no-oracles", action="store_true")
     ap.add_argument("--max-new-tokens", type=int, default=16)
     ap.add_argument("--data-dir", default="data/raw")
@@ -53,6 +58,10 @@ if __name__ == "__main__":
     if args.params and Path(args.params).exists():
         p = json.loads(Path(args.params).read_text())
         args.lam, args.n0, args.prior_transform, args.blend = p["lam"], p["n0"], p["prior_transform"], p["blend"]
+        if "prior" in p and "--prior" not in sys.argv:
+            args.prior = p["prior"]
+        if "allocation" in p and "--allocation" not in sys.argv:
+            args.allocation = p["allocation"]
         print(f"using tuned parameters from {args.params}: {p}")
 
     out = Path(args.out) / f"{args.dataset}_{args.stream}"
@@ -76,7 +85,8 @@ if __name__ == "__main__":
             keep_ratios=tuple(args.keeps), history_methods=tuple(args.history_methods),
             agnostic_methods=tuple(args.agnostic), oracle=not args.no_oracles,
             evidence_oracle=not args.no_oracles, lam=args.lam, n0=args.n0, blend=args.blend,
-            prior_transform=args.prior_transform, max_new_tokens=args.max_new_tokens)
+            prior_transform=args.prior_transform, max_new_tokens=args.max_new_tokens, prior=args.prior,
+            allocation=args.allocation)
         for r in rows:
             r["stream"] = args.stream
         pd.DataFrame(rows).to_csv(rows_path, mode="a", header=not rows_path.exists(), index=False)

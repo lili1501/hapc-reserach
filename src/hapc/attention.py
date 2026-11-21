@@ -20,7 +20,9 @@ from kvpress.utils import get_prerope_query_states
 
 
 @contextmanager
-def _attention_hooks(model, context_len: int, store: dict):
+def _attention_hooks(model, context_len: int, store: dict, last_n: int | None = None):
+    """last_n: average only over the last `last_n` tokens of the segment (e.g. the answer tokens); None = all."""
+
     def hook(module: nn.Module, args, kwargs, output):
         hidden = kwargs["hidden_states"]  # (b, q, d): question tokens only
         cache = kwargs["past_key_values"]
@@ -40,7 +42,9 @@ def _attention_hooks(model, context_len: int, store: dict):
         mask = torch.full((q_len, k_len), float("-inf"), device=logits.device)
         mask = torch.triu(mask, diagonal=k_len - q_len + 1)
         attn = torch.softmax(logits.float() + mask, dim=-1)[..., :context_len]  # (b, h, q, ctx)
-        attn = attn.mean(dim=2)  # average over question tokens
+        if last_n is not None and 0 < last_n < q_len:
+            attn = attn[:, :, -last_n:]
+        attn = attn.mean(dim=2)  # average over the selected tokens
         attn = attn.view(b, n_kv, groups, context_len).mean(dim=2)  # average within each KV group
         attn = attn / attn.sum(dim=-1, keepdim=True).clamp_min(1e-12)
         store[module.layer_idx] = attn[0].detach().cpu()
@@ -74,5 +78,25 @@ def question_attention(model, cache, question_ids: torch.Tensor, context_len: in
     position_ids = torch.arange(context_len, context_len + question_ids.shape[1], device=model.device).unsqueeze(0)
     with _attention_hooks(model, context_len, store):
         model.model(input_ids=question_ids.to(model.device), past_key_values=cache, position_ids=position_ids)
+    crop_cache(cache, context_len)
+    return torch.stack([store[i] for i in sorted(store)])
+
+
+@torch.no_grad()
+def answer_attention(model, cache, question_ids: torch.Tensor, answer_ids: torch.Tensor, context_len: int,
+                     answer_only: bool = True) -> torch.Tensor:
+    """Attention of a past request's ANSWER tokens (or question + answer) on the context.
+
+    The question and the model's own answer are run as one segment over the full context cache; with
+    answer_only=True only the answer tokens are averaged, which points at the evidence the answer used.
+    Returns (layers, kv_heads, context_len); each row sums to 1. The cache is restored afterwards.
+    """
+    assert cache.get_seq_length() == context_len, "cache must hold exactly the context"
+    ids = torch.cat([question_ids, answer_ids.to(question_ids.device)], dim=1)
+    store: dict[int, torch.Tensor] = {}
+    position_ids = torch.arange(context_len, context_len + ids.shape[1], device=model.device).unsqueeze(0)
+    n = answer_ids.shape[1] if answer_only else None
+    with _attention_hooks(model, context_len, store, last_n=n):
+        model.model(input_ids=ids.to(model.device), past_key_values=cache, position_ids=position_ids)
     crop_cache(cache, context_len)
     return torch.stack([store[i] for i in sorted(store)])

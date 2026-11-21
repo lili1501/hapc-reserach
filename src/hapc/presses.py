@@ -5,6 +5,10 @@ PrecomputedScorePress : compresses the context with scores computed outside the
     just looks up the score row for the current layer; KVPress keeps the top-k.
 CapturePress : runs another scorer press (e.g. Expected Attention) during
     prefill only to record its scores, without compressing. Used for the prior.
+MaskPress : applies a precomputed per-head keep-mask with UNEVEN budgets per head
+    (e.g. KVzip's global allocation), using KVPress's head-wise masking (masked_key_indices).
+KVzipCapturePress : runs KVzip's context-reconstruction scoring and records its
+    scores (layers, kv_heads, context_len) without compressing. Used for the KVzip prior.
 """
 
 from __future__ import annotations
@@ -16,6 +20,7 @@ import torch
 from torch import nn
 
 from kvpress.presses.base_press import BasePress
+from kvpress.presses.kvzip_press import KVzipPress
 from kvpress.presses.scorer_press import ScorerPress
 
 
@@ -53,3 +58,41 @@ class CapturePress(BasePress):
 
     def stacked(self) -> torch.Tensor:
         return torch.stack([self.captured[i] for i in sorted(self.captured)])
+
+
+@dataclass
+class KVzipCapturePress(KVzipPress):
+    """KVzip scoring only: keep a copy of KVzip's per-token scores and skip its compression.
+
+    compression_ratio must be > 0 so that KVzip runs its scoring passes; the value itself is unused.
+    KVzip trims its reconstruction tokens from the cache, so the cache ends up uncompressed.
+    """
+
+    compression_ratio: float = 0.5
+    captured: Optional[torch.Tensor] = None
+
+    def compress_post(self, model):
+        # score_val: (layers, batch=1, kv_heads, context_len); context tokens before the chat prefix stay 0
+        self.captured = self.score_val[:, 0].detach().float().cpu().clone()
+
+
+@dataclass
+class MaskPress(BasePress):
+    """keep_mask: bool tensor (layers, kv_heads, context_len); False entries are masked out for the question and answer.
+
+    Uses the same head-wise masking as KVPress's AdaKV/KVzip presses, so heads may keep different numbers of tokens.
+    """
+
+    keep_mask: Optional[torch.Tensor] = None
+
+    def compress(self, module, hidden_states, keys, values, attentions, kwargs):
+        if self.keep_mask is None:
+            raise ValueError("MaskPress needs keep_mask")
+        m = self.keep_mask[module.layer_idx]
+        if tuple(m.shape) != tuple(keys.shape[1:3]):
+            raise ValueError(f"mask shape {tuple(m.shape)} does not match cache {tuple(keys.shape[1:3])}")
+        drop = (~m.bool()).nonzero(as_tuple=False).cpu()
+        bsz = keys.shape[0]
+        module.masked_key_indices = (torch.arange(bsz).repeat_interleave(len(drop)),
+                                     drop[:, 0].repeat(bsz), drop[:, 1].repeat(bsz))
+        return keys, values

@@ -154,3 +154,28 @@ def retained_mass(mask: np.ndarray, attn: np.ndarray) -> float:
     """
     a = normalize(attn)
     return float(np.mean(np.sum(a * mask, axis=-1)))
+
+
+def prior_budgets(prior_raw: np.ndarray, keep: float, n_sink: int = 4) -> np.ndarray:
+    """How many tokens each (layer, head) keeps when the budget is shared GLOBALLY by the prior's scores.
+
+    Mirrors KVzip's allocation (kvpress KVzipPress.compress_post, layerwise=False): sinks get the top score,
+    then the int(numel * (1 - keep)) lowest-scoring (layer, head, token) entries are dropped across the whole cache.
+    Returns an int array (layers, kv_heads).
+    """
+    s = protect(prior_raw, n_sink)
+    flat = s.reshape(-1)
+    n_drop = int(flat.size * (1.0 - keep))
+    keep_flat = np.ones(flat.size, dtype=bool)
+    if n_drop > 0:
+        keep_flat[np.argpartition(flat, n_drop - 1)[:n_drop]] = False
+    return keep_flat.reshape(s.shape).sum(axis=-1)
+
+
+def mask_with_budgets(scores: np.ndarray, budgets: np.ndarray, n_sink: int = 4) -> np.ndarray:
+    """Boolean keep-mask (layers, kv_heads, ctx): in each head keep its budget of highest-scoring tokens."""
+    s = protect(scores, n_sink)
+    order = np.argsort(-s, axis=-1, kind="stable")
+    ranks = np.empty_like(order)
+    np.put_along_axis(ranks, order, np.arange(s.shape[-1])[None, None, :].repeat(s.shape[0], 0).repeat(s.shape[1], 1), axis=-1)
+    return ranks < budgets[..., None]

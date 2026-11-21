@@ -12,7 +12,7 @@ from tokenizers import Tokenizer, models, pre_tokenizers  # noqa: E402
 from transformers import DynamicCache, LlamaConfig, LlamaForCausalLM, PreTrainedTokenizerFast, pipeline  # noqa: E402
 
 import kvpress  # noqa: E402,F401
-from hapc.attention import question_attention  # noqa: E402
+from hapc.attention import answer_attention, question_attention  # noqa: E402
 from hapc.data import make_stream  # noqa: E402
 from hapc.presses import CapturePress, PrecomputedScorePress  # noqa: E402
 from hapc.runner import format_context, format_question, run_document  # noqa: E402
@@ -76,6 +76,41 @@ def test_question_attention_matches_eager_attention(tiny):
         ref = att[0, :, n:, :n].mean(1).view(2, 2, n).mean(1)
         ref = ref / ref.sum(-1, keepdim=True)
         assert torch.allclose(ours[layer], ref, atol=1e-4), f"layer {layer} mismatch"
+
+
+def test_answer_attention_matches_eager_answer_tokens(tiny):
+    model = tiny.model
+    ctx, qids = _encode(tiny, DOC.questions[0])
+    aids = qids[:, -3:].clone()  # any 3 tokens stand in for a generated answer
+    n = ctx.shape[1]
+    cache = DynamicCache()
+    with torch.no_grad():
+        model.model(input_ids=ctx, past_key_values=cache)
+    ours = answer_attention(model, cache, qids, aids, n, answer_only=True)
+    allq = answer_attention(model, cache, qids, aids, n, answer_only=False)
+    assert cache.get_seq_length() == n
+    model.config._attn_implementation = "eager"
+    try:
+        with torch.no_grad():
+            out = model(input_ids=torch.cat([ctx, qids, aids], 1), output_attentions=True)
+    finally:
+        model.config._attn_implementation = "sdpa"
+    for layer, att in enumerate(out.attentions):
+        ref = att[0, :, -3:, :n].mean(1).view(2, 2, n).mean(1)          # answer tokens only
+        ref = ref / ref.sum(-1, keepdim=True)
+        assert torch.allclose(ours[layer], ref, atol=1e-4), f"layer {layer} answer-only mismatch"
+        ref2 = att[0, :, n:, :n].mean(1).view(2, 2, n).mean(1)          # question + answer tokens
+        ref2 = ref2 / ref2.sum(-1, keepdim=True)
+        assert torch.allclose(allq[layer], ref2, atol=1e-4), f"layer {layer} q+a mismatch"
+
+
+def test_run_document_with_answer_signal(tiny):
+    stream = make_stream(DOC, "ordered")
+    rows, meta = run_document(tiny, DOC, stream, n_future=2, checkpoints=(0, 2), keep_ratios=(0.5,),
+                              history_methods=("hapc", "hapc_ans", "hapc_qa"), agnostic_methods=(),
+                              oracle=False, evidence_oracle=False, max_new_tokens=3)
+    assert {"hapc", "hapc_ans", "hapc_qa"} <= {r["method"] for r in rows}
+    assert len(meta["history_answers"]) == 2
 
 
 def test_precomputed_press_keeps_top_tokens(tiny):

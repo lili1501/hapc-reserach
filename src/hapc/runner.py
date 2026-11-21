@@ -23,11 +23,12 @@ from transformers import DynamicCache, pipeline
 import kvpress  # noqa: F401  (registers the "kv-press-text-generation" pipeline)
 from kvpress import ExpectedAttentionPress, KVzipPress, SnapKVPress, StreamingLLMPress
 
-from .attention import question_attention
+from .attention import answer_attention, question_attention
 from .data import Document, Question
 from .metrics import contains_answer, exact_match, f1, parse_choice
-from .presses import CapturePress, PrecomputedScorePress
-from .scoring import HistoryScorer, keep_mask, protect, retained_mass, transform_prior
+from .presses import CapturePress, KVzipCapturePress, MaskPress, PrecomputedScorePress
+from .scoring import (HistoryScorer, keep_mask, mask_with_budgets, prior_budgets, protect, retained_mass,
+                      transform_prior)
 
 CONTEXT_HEADER = "Read the following document and answer questions about it.\n\n"
 
@@ -106,11 +107,13 @@ class DocState:
     context: str
     context_ids: torch.Tensor
     cache: DynamicCache  # full, uncompressed context cache
-    prior_raw: np.ndarray  # (layers, kv_heads, ctx) raw Expected Attention scores
+    prior_raw: np.ndarray  # (layers, kv_heads, ctx) raw prior scores (Expected Attention or KVzip)
     prior: np.ndarray  # transformed prior (sums to 1 per row)
     token_offsets: list = field(default_factory=list)  # char span of each context token in the templated string
     doc_start: int = 0  # char index of Document.text inside the templated string
     prefill_seconds: float = 0.0
+    prior_name: str = "expected_attention"
+    prior_seconds: float = 0.0  # extra time to compute the prior (KVzip only)
 
 
 def _templated_context(pipe, context: str) -> str:
@@ -124,9 +127,28 @@ def _templated_context(pipe, context: str) -> str:
     return full.split(sep)[0]
 
 
+PRIORS = ("expected_attention", "kvzip")
+
+
 @torch.no_grad()
-def prepare_document(pipe, doc: Document, prior_transform: str = "shift") -> DocState:
-    """Prefill the context once (uncompressed) and record the Expected Attention prior."""
+def kvzip_scores(pipe, context_ids) -> tuple[np.ndarray, float]:
+    """KVzip's query-agnostic scores (layers, kv_heads, context_len) from a separate, throw-away prefill."""
+    press = KVzipCapturePress()
+    _sync()
+    t0 = time.perf_counter()
+    with press(pipe.model):
+        pipe.model.model(input_ids=context_ids, past_key_values=DynamicCache())
+    _sync()
+    if press.captured is None:
+        raise RuntimeError("KVzip did not produce scores")
+    return press.captured.numpy(), time.perf_counter() - t0
+
+
+@torch.no_grad()
+def prepare_document(pipe, doc: Document, prior_transform: str = "shift", prior: str = "expected_attention") -> DocState:
+    """Prefill the context once (uncompressed) and record the prior (Expected Attention by default, or KVzip)."""
+    if prior not in PRIORS:
+        raise ValueError(f"unknown prior {prior!r}; choose from {PRIORS}")
     context = format_context(doc)
     enc = pipe.preprocess(context, [""], answer_prefix="", max_context_length=10**9)
     context_ids = enc["context_ids"].to(pipe.model.device)
@@ -139,6 +161,11 @@ def prepare_document(pipe, doc: Document, prior_transform: str = "shift") -> Doc
     _sync()
     prefill = time.perf_counter() - t0
     raw = cap.stacked().numpy()
+    prior_seconds = 0.0
+    if prior == "kvzip":
+        raw, prior_seconds = kvzip_scores(pipe, context_ids)
+        if raw.shape != cap.stacked().shape:
+            raise RuntimeError(f"KVzip scores {raw.shape} do not match the cache {tuple(cap.stacked().shape)}")
 
     templated = _templated_context(pipe, context)
     offsets, doc_start = [], 0
@@ -149,7 +176,8 @@ def prepare_document(pipe, doc: Document, prior_transform: str = "shift") -> Doc
             doc_start = templated.find(context) + len(CONTEXT_HEADER)
     except (NotImplementedError, ValueError):
         pass  # slow tokenizers have no offsets; the evidence oracle is then skipped
-    return DocState(context, context_ids, cache, raw, transform_prior(raw, prior_transform), offsets, doc_start, prefill)
+    return DocState(context, context_ids, cache, raw, transform_prior(raw, prior_transform), offsets, doc_start,
+                    prefill, prior, prior_seconds)
 
 
 @torch.no_grad()
@@ -162,6 +190,33 @@ def attention_of(pipe, state: DocState, q: Question, timed: bool = False):
     a = question_attention(pipe.model, state.cache, ids, state.context_ids.shape[1]).numpy()
     _sync()
     return (a, time.perf_counter() - t0) if timed else a
+
+
+def answer_attention_of(pipe, state: DocState, q: Question, answer_text: str, answer_only: bool = True,
+                        timed: bool = False):
+    """Attention of the model's own answer to a past question (falls back to the question if the answer is empty)."""
+    ans_ids = pipe.tokenizer(answer_text.strip(), add_special_tokens=False, return_tensors="pt")["input_ids"]
+    if ans_ids.shape[1] == 0:
+        return attention_of(pipe, state, q, timed)
+    q_ids = pipe.preprocess(state.context, [format_question(q)], answer_prefix="", max_context_length=10**9)[
+        "questions_ids"
+    ][0]
+    _sync()
+    t0 = time.perf_counter()
+    a = answer_attention(pipe.model, state.cache, q_ids, ans_ids, state.context_ids.shape[1], answer_only).numpy()
+    _sync()
+    return (a, time.perf_counter() - t0) if timed else a
+
+
+# history methods that use the attention of past ANSWERS instead of past questions: <method>_ans / <method>_qa
+SIGNAL_SUFFIXES = {"_ans": "answer", "_qa": "question+answer"}
+
+
+def split_signal(method: str) -> tuple[str, str]:
+    for suf in SIGNAL_SUFFIXES:
+        if method.endswith(suf):
+            return method[: -len(suf)], suf
+    return method, ""
 
 
 def evidence_mask(state: DocState, q: Question) -> Optional[np.ndarray]:
@@ -201,6 +256,7 @@ def history_scores(method: str, history_attn: list, prior: np.ndarray, lam: floa
 
 
 def needs_history(method: str) -> bool:
+    method = split_signal(method)[0]
     return method in ("first_query", "snapkv_last_n", "hapc_no_prior")
 
 
@@ -226,6 +282,8 @@ def run_document(
     prior_transform: str = "shift",
     n_sink: int = 4,
     max_new_tokens: int = 16,
+    prior: str = "expected_attention",
+    allocation: str = "uniform",
 ) -> tuple[list[dict], dict]:
     """All methods on one document.
 
@@ -255,21 +313,41 @@ def run_document(
             preds = answer(pipe, format_context(doc), future, QUERY_AGNOSTIC[m](1 - keep), max_new_tokens)
             record(m, keep, 0, preds, time.time() - t)
 
-    state = prepare_document(pipe, doc, prior_transform)
+    state = prepare_document(pipe, doc, prior_transform, prior)
     max_n = min(max(checkpoints), len(history))
     hist_attn, attn_secs = [], []
     for q in history[:max_n]:
         a, sec = attention_of(pipe, state, q, timed=True)
         hist_attn.append(a)
         attn_secs.append(sec)
+    signals = {""}
+    signals |= {split_signal(m)[1] for m in history_methods}
+    hist_by_signal = {"": hist_attn}
+    ans_secs, gen_seconds, hist_answers = [], 0.0, []
+    if signals & set(SIGNAL_SUFFIXES):   # answer the past questions with the full cache, then record answer attention
+        t = time.time()
+        hist_answers = answer(pipe, state.context, history[:max_n], None, max_new_tokens) if max_n else []
+        gen_seconds = time.time() - t
+        for suf in signals & set(SIGNAL_SUFFIXES):
+            lst = []
+            for q, ans in zip(history[:max_n], hist_answers):
+                a, sec = answer_attention_of(pipe, state, q, ans, answer_only=(suf == "_ans"), timed=True)
+                lst.append(a)
+                ans_secs.append(sec)
+            hist_by_signal[suf] = lst
 
     for m in history_methods:
         for n in [c for c in checkpoints if c <= len(history)]:
             if n == 0 and needs_history(m):
                 continue
-            sc = history_scores(m, hist_attn[:n], state.prior, lam, window, n0, blend)
+            base, suf = split_signal(m)
+            sc = history_scores(base, hist_by_signal[suf][:n], state.prior, lam, window, n0, blend)
             for keep in keep_ratios:
-                press = PrecomputedScorePress(compression_ratio=1 - keep, scores=torch.from_numpy(protect(sc, n_sink)))
+                if allocation == "prior":  # per-head budgets from the prior's global ranking (KVzip-style)
+                    mask = mask_with_budgets(sc, prior_budgets(state.prior_raw, keep, n_sink), n_sink)
+                    press = MaskPress(keep_mask=torch.from_numpy(mask))
+                else:                      # same share of tokens in every head
+                    press = PrecomputedScorePress(compression_ratio=1 - keep, scores=torch.from_numpy(protect(sc, n_sink)))
                 t = time.time()
                 preds = answer(pipe, state.context, future, press, max_new_tokens)
                 record(m, keep, n, preds, time.time() - t)
@@ -298,6 +376,8 @@ def run_document(
         "history_qids": [q.qid for q in history], "history_regions": [q.region for q in history],
         "future_qids": [q.qid for q in future], "prefill_seconds": state.prefill_seconds,
         "attn_seconds": attn_secs, "kv_bytes_per_token": kv_bytes_per_token(pipe.model),
+        "prior": state.prior_name, "prior_seconds": state.prior_seconds, "allocation": allocation,
+        "answer_attn_seconds": ans_secs, "history_answer_seconds": gen_seconds, "history_answers": hist_answers,
     }
     return rows, meta
 

@@ -91,3 +91,16 @@ def test_rank_blend_and_prior_transforms_keep_order():
     sc = HistoryScorer("decay", prior=transform_prior(raw, "shift"), n0=1e9, blend="rank")
     sc.update(np.array([[1.0, 0, 0, 0]]))
     assert sc.score().argmax() == 3  # huge n0: prior still dominates under rank blending
+
+
+def test_prior_budgets_and_mask():
+    import numpy as np
+    from hapc.scoring import mask_with_budgets, prior_budgets
+    rng = np.random.default_rng(0)
+    prior = rng.random((2, 3, 50))
+    prior[0, 0] += 5.0                       # one head is far more important globally
+    b = prior_budgets(prior, keep=0.2, n_sink=2)
+    assert b.sum() == prior.size - int(prior.size * 0.8)
+    assert b[0, 0] == b.max() and b[0, 0] > b[1, 2]   # uneven budgets follow the prior
+    m = mask_with_budgets(prior, b, n_sink=2)
+    assert (m.sum(-1) == b).all() and m[..., :2].all()  # budgets respected, sinks kept
