@@ -1,0 +1,30 @@
+{
+  "model": "/blue/eee6778/spriyadarshani/models/Llama-3.2-3B-Instruct",
+  "device": "cuda",
+  "dataset": "squad",
+  "stream": "skewed",
+  "split": "tune",
+  "n_docs": 10,
+  "n_future": 20,
+  "checkpoints": [
+    0,
+    20
+  ],
+  "keeps": [
+    0.2
+  ],
+  "agnostic": [],
+  "history_methods": [
+    "hapc"
+  ],
+  "params": null,
+  "lam": 0.95,
+  "n0": 20.0,
+  "prior_transform": "softmax",
+  "blend": "linear",
+  "no_oracles": true,
+  "max_new_tokens": 16,
+  "data_dir": "data/raw",
+  "synthetic_sentences": 3000,
+  "out": "results/d3/tune_acc/ea_softmax_linear_n20"
+}

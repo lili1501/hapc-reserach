@@ -1,0 +1,815 @@
+doc,source,method,keep,n_history,qid,region,prediction,seconds,em,f1,correct,stream
+squad-408,squad,closed_book,0.0,0,573086f82461fd1900a9ce81,3,Jetway or Airbridge.,2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,573084ab396df91900096166,1,Advisory Treatment Code.,2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,57309157069b531400832197,13,The First Officer (Co-Pilot).,2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,573091be2461fd1900a9ceab,14,Air Traffic Controller (ATC).,2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,573084ab396df91900096168,1,Air traffic safety.,2.051234245300293,0.0,0.8,0.0,skewed
+squad-408,squad,closed_book,0.0,0,573084572461fd1900a9ce77,0,An airport.,2.051234245300293,1.0,1.0,1.0,skewed
+squad-408,squad,closed_book,0.0,0,57309157069b531400832196,13,Air traffic control.,2.051234245300293,0.0,0.4,0.0,skewed
+squad-408,squad,closed_book,0.0,0,573091be2461fd1900a9ceae,14,To report its position and altitude.,2.051234245300293,0.0,0.1111111111111111,0.0,skewed
+squad-408,squad,closed_book,0.0,0,57309157069b531400832198,13,At the end of the flight.,2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,5730888c069b531400832167,6,Highway or railway.,2.051234245300293,0.0,0.14285714285714288,0.0,skewed
+squad-408,squad,closed_book,0.0,0,573086f82461fd1900a9ce7e,3,"Mountainous regions, hills, and valleys.",2.051234245300293,0.0,0.14285714285714285,0.0,skewed
+squad-408,squad,closed_book,0.0,0,57308a07396df9190009619c,9,"Croydon Airport, UK.",2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,573092478ab72b1400f9c5a0,15,Optimizing air traffic flow.,2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,5730907d069b53140083218c,11,1950s-60s.,2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,573094c48ab72b1400f9c5c2,18,Instrument Landing System (ILS) and GPS.,2.051234245300293,0.0,0.6666666666666666,1.0,skewed
+squad-408,squad,closed_book,0.0,0,5730954a2461fd1900a9cebd,19,Yellow centerline.,2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,57309634069b5314008321b2,21,Weather reports.,2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,57309019396df919000961b1,10,"I couldn't find any information on the ""slope-line approach system.""",2.051234245300293,0.0,0.0,0.0,skewed
+squad-408,squad,closed_book,0.0,0,573093662461fd1900a9ceb3,16,"Typically 1,000 to 2,000 feet.",2.051234245300293,0.0,0.22222222222222224,0.0,skewed
+squad-408,squad,closed_book,0.0,0,573096972461fd1900a9cece,22,Norway.,2.051234245300293,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,573086f82461fd1900a9ce81,3,Concourse.,2.1013994216918945,0.0,0.0,0.0,skewed
+squad-408,squad,full_cache,1.0,0,573084ab396df91900096166,1,Air Traffic Control.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,57309157069b531400832197,13,Tower Control.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,573091be2461fd1900a9ceab,14,Tower Control.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,573084ab396df91900096168,1,Air safety.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,573084572461fd1900a9ce77,0,An airport.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,57309157069b531400832196,13,Ground Control.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,573091be2461fd1900a9ceae,14,To ensure they remain clear of other traffic.,2.1013994216918945,0.0,0.7000000000000001,0.0,skewed
+squad-408,squad,full_cache,1.0,0,57309157069b531400832198,13,After a plane has landed.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,5730888c069b531400832167,6,"Rapid transit, light rail lines, or other non-road public transport systems.",2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,573086f82461fd1900a9ce7e,3,"Parking lots, public transportation train stations, and access roads.",2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,57308a07396df9190009619c,9,Hounslow Heath Aerodrome.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,573092478ab72b1400f9c5a0,15,Slot-times.,2.1013994216918945,0.0,0.6666666666666666,0.0,skewed
+squad-408,squad,full_cache,1.0,0,5730907d069b53140083218c,11,The early 1960s.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,573094c48ab72b1400f9c5c2,18,Instrument Landing System (ILS) and Global Positioning System (GPS).,2.1013994216918945,0.0,0.5,1.0,skewed
+squad-408,squad,full_cache,1.0,0,5730954a2461fd1900a9cebd,19,White lights spaced out on both sides of the runway.,2.1013994216918945,0.0,0.3636363636363636,1.0,skewed
+squad-408,squad,full_cache,1.0,0,57309634069b5314008321b2,21,Mobile stairs.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,full_cache,1.0,0,57309019396df919000961b1,10,In the 1940s.,2.1013994216918945,0.0,0.6666666666666666,1.0,skewed
+squad-408,squad,full_cache,1.0,0,573093662461fd1900a9ceb3,16,"800 or 1,000 ft AGL.",2.1013994216918945,0.0,0.888888888888889,1.0,skewed
+squad-408,squad,full_cache,1.0,0,573096972461fd1900a9cece,22,Norway.,2.1013994216918945,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,0,573086f82461fd1900a9ce81,3,Concourse.,1.568119764328003,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,0,573084ab396df91900096166,1,Air Traffic Control.,1.568119764328003,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,0,57309157069b531400832197,13,Tower Control.,1.568119764328003,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,0,573091be2461fd1900a9ceab,14,Tower Control.,1.568119764328003,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,0,573084ab396df91900096168,1,Air traffic safety.,1.568119764328003,0.0,0.8,0.0,skewed
+squad-408,squad,hapc,0.2,0,573084572461fd1900a9ce77,0,Airport.,1.568119764328003,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,0,57309157069b531400832196,13,Ground Control.,1.568119764328003,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,0,573091be2461fd1900a9ceae,14,To report their position.,1.568119764328003,0.0,0.125,0.0,skewed
+squad-408,squad,hapc,0.2,0,57309157069b531400832198,13,After landing.,1.568119764328003,0.0,0.3333333333333333,0.0,skewed
+squad-408,squad,hapc,0.2,0,5730888c069b531400832167,6,Railway.,1.568119764328003,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,0,573086f82461fd1900a9ce7e,3,"Parking lots, roads, and public areas.",1.568119764328003,0.0,0.6666666666666667,0.0,skewed
+squad-408,squad,hapc,0.2,0,57308a07396df9190009619c,9,Croydon Airport.,1.568119764328003,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,0,573092478ab72b1400f9c5a0,15,Slot allocation.,1.568119764328003,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,0,5730907d069b53140083218c,11,1950s.,1.568119764328003,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,0,573094c48ab72b1400f9c5c2,18,Instrument Landing Systems (ILS) and VORs.,1.568119764328003,0.0,0.4444444444444444,1.0,skewed
+squad-408,squad,hapc,0.2,0,5730954a2461fd1900a9cebd,19,Green lights.,1.568119764328003,0.0,0.5,0.0,skewed
+squad-408,squad,hapc,0.2,0,57309634069b5314008321b2,21,Clearance from ATC.,1.568119764328003,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,0,57309019396df919000961b1,10,The slope-line approach system was introduced in the 1930s.,1.568119764328003,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,0,573093662461fd1900a9ceb3,16,800 feet.,1.568119764328003,0.0,0.3333333333333333,0.0,skewed
+squad-408,squad,hapc,0.2,0,573096972461fd1900a9cece,22,Norway.,1.568119764328003,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,20,573086f82461fd1900a9ce81,3,Concourse.,1.8072171211242676,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,20,573084ab396df91900096166,1,Air Traffic Control.,1.8072171211242676,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,20,57309157069b531400832197,13,Tower Control.,1.8072171211242676,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,20,573091be2461fd1900a9ceab,14,Tower Control.,1.8072171211242676,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,20,573084ab396df91900096168,1,Air safety.,1.8072171211242676,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,20,573084572461fd1900a9ce77,0,An airport.,1.8072171211242676,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,20,57309157069b531400832196,13,Ground Control.,1.8072171211242676,1.0,1.0,1.0,skewed
+squad-408,squad,hapc,0.2,20,573091be2461fd1900a9ceae,14,To report their intentions.,1.8072171211242676,0.0,0.125,0.0,skewed
+squad-408,squad,hapc,0.2,20,57309157069b531400832198,13,When aircraft depart the runway.,1.8072171211242676,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,20,5730888c069b531400832167,6,Highway,1.8072171211242676,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,20,573086f82461fd1900a9ce7e,3,"Parking lots, roads, and public areas.",1.8072171211242676,0.0,0.6666666666666667,0.0,skewed
+squad-408,squad,hapc,0.2,20,57308a07396df9190009619c,9,"Paris-Le Bourget, 1919.",1.8072171211242676,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,20,573092478ab72b1400f9c5a0,15,Slot allocation.,1.8072171211242676,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,20,5730907d069b53140083218c,11,The 1960s.,1.8072171211242676,0.0,0.6666666666666666,0.0,skewed
+squad-408,squad,hapc,0.2,20,573094c48ab72b1400f9c5c2,18,Instrument Landing System (ILS) and Global Navigation Satellite System (GNSS).,1.8072171211242676,0.0,0.4615384615384615,1.0,skewed
+squad-408,squad,hapc,0.2,20,5730954a2461fd1900a9cebd,19,Green lights.,1.8072171211242676,0.0,0.5,0.0,skewed
+squad-408,squad,hapc,0.2,20,57309634069b5314008321b2,21,Providing a completed customs declaration.,1.8072171211242676,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,20,57309019396df919000961b1,10,The slope-line approach system was introduced in the 1930s.,1.8072171211242676,0.0,0.0,0.0,skewed
+squad-408,squad,hapc,0.2,20,573093662461fd1900a9ceb3,16,"Typically, 1,000 to 3,000 feet.",1.8072171211242676,0.0,0.22222222222222224,0.0,skewed
+squad-408,squad,hapc,0.2,20,573096972461fd1900a9cece,22,Norway.,1.8072171211242676,1.0,1.0,1.0,skewed
+squad-183,squad,closed_book,0.0,0,572657f1708984140094c328,22,The Boy Scout Oath.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,5724b5d10a492a1900435623,2,"The word ""God"".",1.9397425651550293,0.0,0.22222222222222224,0.0,skewed
+squad-183,squad,closed_book,0.0,0,5724b70a0ba9f01400d97b7f,3,Catholics.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,57250cbd0ba9f01400d97c45,13,Abstain from jurisdiction.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,57266692dd62a815002e83ae,33,1825.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,572669465951b619008f71e6,35,St Asaph.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,5726367789a1e219009ac575,5,The French Revolution.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,57251c250ba9f01400d97c5f,23,I do not have information on a Provincial Grand Master for North America.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,57264caef1498d1400e8db73,15,1882.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,572656fbdd62a815002e8208,21,Approximately 2 million.,1.9397425651550293,0.0,0.28571428571428575,0.0,skewed
+squad-183,squad,closed_book,0.0,0,57265d965951b619008f70aa,24,I couldn't find any information about a lodge in Iraq.,1.9397425651550293,0.0,0.14285714285714285,0.0,skewed
+squad-183,squad,closed_book,0.0,0,5726367789a1e219009ac576,5,Federalist Society Act.,1.9397425651550293,0.0,0.28571428571428575,0.0,skewed
+squad-183,squad,closed_book,0.0,0,57264e55f1498d1400e8dba1,16,1849.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,5726596df1498d1400e8dcd5,23,New York City.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,57251c250ba9f01400d97c61,23,I'm unable to verify when the lodges without prior authorisations applied to be,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,5724f8f90a492a190043569b,5,Organized crime and racketeering.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,57263323271a42140099d73f,3,"Adams, 1791.",1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,572517240ba9f01400d97c4f,18,The United States Holocaust Memorial Museum.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,57251c250ba9f01400d97c5e,23,"Pre-Columbian era, around 1000 BCE.",1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,closed_book,0.0,0,5724b5d10a492a1900435624,2,Vatican City.,1.9397425651550293,0.0,0.0,0.0,skewed
+squad-183,squad,full_cache,1.0,0,572657f1708984140094c328,22,A Volume of Sacred Law.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,5724b5d10a492a1900435623,2,"""Existence of God and immortality of the soul.""",1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,5724b70a0ba9f01400d97b7f,3,Women.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,57250cbd0ba9f01400d97c45,13,Choose between them.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,57266692dd62a815002e83ae,33,By the 1980s.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,572669465951b619008f71e6,35,Monmouth.,1.9375057220458984,0.0,0.5,0.0,skewed
+squad-183,squad,full_cache,1.0,0,5726367789a1e219009ac575,5,The Unlawful Societies Act 1799.,1.9375057220458984,0.0,0.0,0.0,skewed
+squad-183,squad,full_cache,1.0,0,57251c250ba9f01400d97c5f,23,1731.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,57264caef1498d1400e8db73,15,1813.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,572656fbdd62a815002e8208,21,Just under two million.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,57265d965951b619008f70aa,24,The United Grand Lodge of England (UGLE).,1.9375057220458984,0.0,0.9090909090909091,1.0,skewed
+squad-183,squad,full_cache,1.0,0,5726367789a1e219009ac576,5,Unlawful Societies Act.,1.9375057220458984,0.0,0.8571428571428571,0.0,skewed
+squad-183,squad,full_cache,1.0,0,57264e55f1498d1400e8dba1,16,1901.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,5726596df1498d1400e8dcd5,23,Pennsylvania.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,57251c250ba9f01400d97c61,23,After they were confident of their own survival.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,5724f8f90a492a190043569b,5,Meetings of groups requiring oaths or obligations.,1.9375057220458984,0.0,0.4210526315789474,0.0,skewed
+squad-183,squad,full_cache,1.0,0,57263323271a42140099d73f,3,The French.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,572517240ba9f01400d97c4f,18,Reichssicherheitshauptamt (RSHA) Amt VII.,1.9375057220458984,0.0,0.16666666666666666,0.0,skewed
+squad-183,squad,full_cache,1.0,0,57251c250ba9f01400d97c5e,23,1715.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,full_cache,1.0,0,5724b5d10a492a1900435624,2,The United Grand Lodge of England.,1.9375057220458984,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,0,572657f1708984140094c328,22,The Bible.,1.8709588050842285,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,0,5724b5d10a492a1900435623,2,Exclusions of women.,1.8709588050842285,0.0,0.2,0.0,skewed
+squad-183,squad,hapc,0.2,0,5724b70a0ba9f01400d97b7f,3,Women.,1.8709588050842285,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,0,57250cbd0ba9f01400d97c45,13,Withdraw recognition.,1.8709588050842285,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,0,57266692dd62a815002e83ae,33,By the 1980s.,1.8709588050842285,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,0,572669465951b619008f71e6,35,London.,1.8709588050842285,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,0,5726367789a1e219009ac575,5,Parliamentary proclamation.,1.8709588050842285,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,0,57251c250ba9f01400d97c5f,23,I could not find any information about a Provincial Grand Master for North America being appointed,1.8709588050842285,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,0,57264caef1498d1400e8db73,15,1717.,1.8709588050842285,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,0,572656fbdd62a815002e8208,21,Approximately six million.,1.8709588050842285,0.0,0.28571428571428575,0.0,skewed
+squad-183,squad,hapc,0.2,0,57265d965951b619008f70aa,24,No information is provided about the opening of a lodge in Iraq.,1.8709588050842285,0.0,0.26666666666666666,0.0,skewed
+squad-183,squad,hapc,0.2,0,5726367789a1e219009ac576,5,The Unlawful Oaths Act.,1.8709588050842285,0.0,0.5714285714285715,0.0,skewed
+squad-183,squad,hapc,0.2,0,57264e55f1498d1400e8dba1,16,1950s.,1.8709588050842285,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,0,5726596df1498d1400e8dcd5,23,New York,1.8709588050842285,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,0,57251c250ba9f01400d97c61,23,After the 19th century.,1.8709588050842285,0.0,0.18181818181818182,0.0,skewed
+squad-183,squad,hapc,0.2,0,5724f8f90a492a190043569b,5,Secret societies.,1.8709588050842285,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,0,57263323271a42140099d73f,3,The French Grand Orient.,1.8709588050842285,0.0,0.5,1.0,skewed
+squad-183,squad,hapc,0.2,0,572517240ba9f01400d97c4f,18,The Yad Vashem Holocaust Museum.,1.8709588050842285,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,0,57251c250ba9f01400d97c5e,23,The earliest lodges appeared in America in the 1720s.,1.8709588050842285,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,0,5724b5d10a492a1900435624,2,The United Grand Lodge of England.,1.8709588050842285,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,20,572657f1708984140094c328,22,On a Volume of Sacred Law.,2.182107448577881,0.0,0.888888888888889,1.0,skewed
+squad-183,squad,hapc,0.2,20,5724b5d10a492a1900435623,2,"""Existence of God and immortality of the soul.""",2.182107448577881,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,20,5724b70a0ba9f01400d97b7f,3,Women.,2.182107448577881,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,20,57250cbd0ba9f01400d97c45,13,Withhold recognition.,2.182107448577881,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,20,57266692dd62a815002e83ae,33,By the 1990s.,2.182107448577881,0.0,0.5,0.0,skewed
+squad-183,squad,hapc,0.2,20,572669465951b619008f71e6,35,Bangor.,2.182107448577881,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,20,5726367789a1e219009ac575,5,The Unlawful Societies Act 1799.,2.182107448577881,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,20,57251c250ba9f01400d97c5f,23,1731.,2.182107448577881,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,20,57264caef1498d1400e8db73,15,"1812 (as the Grand Lodge of England), 1817 (as the",2.182107448577881,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,20,572656fbdd62a815002e8208,21,Just under two million.,2.182107448577881,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,20,57265d965951b619008f70aa,24,I couldn't find any information about the opening of a Masonic lodge in Iraq,2.182107448577881,0.0,0.23529411764705882,0.0,skewed
+squad-183,squad,hapc,0.2,20,5726367789a1e219009ac576,5,Unlawful Societies Act.,2.182107448577881,0.0,0.8571428571428571,0.0,skewed
+squad-183,squad,hapc,0.2,20,57264e55f1498d1400e8dba1,16,Annie Besant's lodge in 1901.,2.182107448577881,0.0,0.33333333333333337,1.0,skewed
+squad-183,squad,hapc,0.2,20,5726596df1498d1400e8dcd5,23,Pennsylvania.,2.182107448577881,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,20,57251c250ba9f01400d97c61,23,In 1715.,2.182107448577881,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,20,5724f8f90a492a190043569b,5,Meetings of groups requiring oaths.,2.182107448577881,0.0,0.35294117647058826,0.0,skewed
+squad-183,squad,hapc,0.2,20,57263323271a42140099d73f,3,Grand Orient de France.,2.182107448577881,0.0,0.0,0.0,skewed
+squad-183,squad,hapc,0.2,20,572517240ba9f01400d97c4f,18,The Reichssicherheitshauptamt (RSHA) records.,2.182107448577881,0.0,0.36363636363636365,0.0,skewed
+squad-183,squad,hapc,0.2,20,57251c250ba9f01400d97c5e,23,1715.,2.182107448577881,1.0,1.0,1.0,skewed
+squad-183,squad,hapc,0.2,20,5724b5d10a492a1900435624,2,The United Grand Lodge of England.,2.182107448577881,1.0,1.0,1.0,skewed
+squad-162,squad,closed_book,0.0,0,570d9e64df2f5219002ed065,33,Military Resistant Ambush Protected.,1.9746348857879639,0.0,0.75,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d875efed7b91900d461ea,23,The U.S. Marine Corps.,1.9746348857879639,0.0,0.0,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d9d86df2f5219002ed051,32,M67 fragmentation grenade.,1.9746348857879639,0.0,0.5,1.0,skewed
+squad-162,squad,closed_book,0.0,0,570d90eeb3d812140066da3e,26,Military personnel housing.,1.9746348857879639,0.0,0.0,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d7ed6b3d812140066da05,21,"June 25, 1950.",1.9746348857879639,0.0,0.5,1.0,skewed
+squad-162,squad,closed_book,0.0,0,570d7b58b3d812140066d9d8,19,"Approximately 475,000.",1.9746348857879639,0.0,0.6666666666666666,1.0,skewed
+squad-162,squad,closed_book,0.0,0,570d7ed6b3d812140066da08,21,"July 27, 1953.",1.9746348857879639,0.0,0.5,1.0,skewed
+squad-162,squad,closed_book,0.0,0,570d7b58b3d812140066d9d9,19,"Approximately 475,000 active-duty soldiers.",1.9746348857879639,0.0,0.0,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d7b58b3d812140066d9d7,19,Child Support Act.,1.9746348857879639,0.0,0.0,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d386cb3d812140066d561,6,Whig Party.,1.9746348857879639,0.0,0.0,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d5adeb3d812140066d71b,14,There are 9 divisions in the U.S. Army.,1.9746348857879639,0.0,0.0,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d6f14fed7b91900d460ef,16,Pump-action shotgun for hunting and self-defense.,1.9746348857879639,0.0,0.1818181818181818,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d7ed6b3d812140066da07,21,Korea and Vietnam.,1.9746348857879639,1.0,1.0,1.0,skewed
+squad-162,squad,closed_book,0.0,0,570d3c0eb3d812140066d5a9,7,New Mexico and Texas.,1.9746348857879639,1.0,1.0,1.0,skewed
+squad-162,squad,closed_book,0.0,0,570d94bdb3d812140066da62,28,Mexican bandits.,1.9746348857879639,0.0,0.0,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d9e64df2f5219002ed063,33,High Mobility Multipurpose Wheeled Vehicle.,1.9746348857879639,0.0,0.0,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d88cdfed7b91900d461ef,24,The Army's active component is the Regular Army (RA).,1.9746348857879639,0.0,0.4444444444444445,1.0,skewed
+squad-162,squad,closed_book,0.0,0,570d7463b3d812140066d981,18,1943.,1.9746348857879639,0.0,0.0,0.0,skewed
+squad-162,squad,closed_book,0.0,0,570d3003b3d812140066d513,4,United States Army.,1.9746348857879639,1.0,1.0,1.0,skewed
+squad-162,squad,closed_book,0.0,0,570d965afed7b91900d46250,30,General Qasem Soleimani,1.9746348857879639,0.0,0.28571428571428575,0.0,skewed
+squad-162,squad,full_cache,1.0,0,570d9e64df2f5219002ed065,33,Mine Resistant Ambush Protected.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d875efed7b91900d461ea,23,French aid and soldiers.,1.5652379989624023,0.0,0.0,0.0,skewed
+squad-162,squad,full_cache,1.0,0,570d9d86df2f5219002ed051,32,M67 fragmentation grenade.,1.5652379989624023,0.0,0.5,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d90eeb3d812140066da3e,26,Temporary sleeping quarters.,1.5652379989624023,0.0,0.8,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d7ed6b3d812140066da05,21,1950.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d7b58b3d812140066d9d8,19,"475,000.",1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d7ed6b3d812140066da08,21,1953.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d7b58b3d812140066d9d9,19,"1,015,000.",1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d7b58b3d812140066d9d7,19,Chief of Staff of the Army.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d386cb3d812140066d561,6,Republican.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d5adeb3d812140066d71b,14,10 active divisions.,1.5652379989624023,0.0,0.5,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d6f14fed7b91900d460ef,16,Door breaching and close-quarters combat.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d7ed6b3d812140066da07,21,Korea and Vietnam.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d3c0eb3d812140066d5a9,7,New Mexico and Texas.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d94bdb3d812140066da62,28,Pancho Villa.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d9e64df2f5219002ed063,33,Humvee.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d88cdfed7b91900d461ef,24,The Regular Army.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d7463b3d812140066d981,18,June 2011.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d3003b3d812140066d513,4,The United States Army.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,full_cache,1.0,0,570d965afed7b91900d46250,30,Lieutenant General Timothy Maude.,1.5652379989624023,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d9e64df2f5219002ed065,33,Mine Resistant Ambush Protected.,1.857412338256836,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d875efed7b91900d461ea,23,The U.S. Air Force.,1.857412338256836,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,0,570d9d86df2f5219002ed051,32,M67 fragmentation grenade.,1.857412338256836,0.0,0.5,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d90eeb3d812140066da3e,26,Temporary sleeping quarters.,1.857412338256836,0.0,0.8,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d7ed6b3d812140066da05,21,"June 25, 1950.",1.857412338256836,0.0,0.5,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d7b58b3d812140066d9d8,19,"475,000.",1.857412338256836,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d7ed6b3d812140066da08,21,The Korean War ended in 1953.,1.857412338256836,0.0,0.33333333333333337,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d7b58b3d812140066d9d9,19,"Approximately 475,000.",1.857412338256836,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,0,570d7b58b3d812140066d9d7,19,Civilian Secretary of the Army.,1.857412338256836,0.0,0.4444444444444445,0.0,skewed
+squad-162,squad,hapc,0.2,0,570d386cb3d812140066d561,6,The republican party.,1.857412338256836,0.0,0.6666666666666666,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d5adeb3d812140066d71b,14,10,1.857412338256836,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d6f14fed7b91900d460ef,16,I couldn't find any information about the Mossberg 590 being used by the,1.857412338256836,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,0,570d7ed6b3d812140066da07,21,"Korea, Vietnam.",1.857412338256836,0.0,0.8,0.0,skewed
+squad-162,squad,hapc,0.2,0,570d3c0eb3d812140066d5a9,7,Texas.,1.857412338256836,0.0,0.4,0.0,skewed
+squad-162,squad,hapc,0.2,0,570d94bdb3d812140066da62,28,Pancho Villa.,1.857412338256836,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d9e64df2f5219002ed063,33,High Mobility Multipurpose Wheeled Vehicle.,1.857412338256836,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,0,570d88cdfed7b91900d461ef,24,The Regular Army.,1.857412338256836,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d7463b3d812140066d981,18,No specific month or year mentioned.,1.857412338256836,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,0,570d3003b3d812140066d513,4,The United States Army.,1.857412338256836,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,0,570d965afed7b91900d46250,30,No official was killed in the attack.,1.857412338256836,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d9e64df2f5219002ed065,33,Mine Resistant Ambush Protected.,1.8530051708221436,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,20,570d875efed7b91900d461ea,23,The Continental Army.,1.8530051708221436,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d9d86df2f5219002ed051,32,M67 fragmentation grenade.,1.8530051708221436,0.0,0.5,1.0,skewed
+squad-162,squad,hapc,0.2,20,570d90eeb3d812140066da3e,26,Temporary or permanent housing for soldiers.,1.8530051708221436,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d7ed6b3d812140066da05,21,I couldn't find any information about the Korean War in the provided document.,1.8530051708221436,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d7b58b3d812140066d9d8,19,"475,000.",1.8530051708221436,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,20,570d7ed6b3d812140066da08,21,The text does not mention the Korean War.,1.8530051708221436,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d7b58b3d812140066d9d9,19,"475,000.",1.8530051708221436,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d7b58b3d812140066d9d7,19,Civilian Secretary of the Army.,1.8530051708221436,0.0,0.4444444444444445,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d386cb3d812140066d561,6,Republican.,1.8530051708221436,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,20,570d5adeb3d812140066d71b,14,10 active divisions.,1.8530051708221436,0.0,0.5,1.0,skewed
+squad-162,squad,hapc,0.2,20,570d6f14fed7b91900d460ef,16,The text does not mention the Mossberg 590.,1.8530051708221436,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d7ed6b3d812140066da07,21,"Vietnam, Afghanistan.",1.8530051708221436,0.0,0.4,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d3c0eb3d812140066d5a9,7,Texas.,1.8530051708221436,0.0,0.4,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d94bdb3d812140066da62,28,Pancho Villa.,1.8530051708221436,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,20,570d9e64df2f5219002ed063,33,High Mobility Multipurpose Wheeled Vehicle.,1.8530051708221436,0.0,0.0,0.0,skewed
+squad-162,squad,hapc,0.2,20,570d88cdfed7b91900d461ef,24,The Regular Army.,1.8530051708221436,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,20,570d7463b3d812140066d981,18,June 2011.,1.8530051708221436,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,20,570d3003b3d812140066d513,4,The United States Army.,1.8530051708221436,1.0,1.0,1.0,skewed
+squad-162,squad,hapc,0.2,20,570d965afed7b91900d46250,30,No official is mentioned in the text.,1.8530051708221436,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fad7698f12f319006301e5,26,Madrasa.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fae437f34c681400b0c177,44,The Horn of Africa.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fad599f34c681400b0c14b,22,The M1 haplogroup is associated with the Basque language family.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fae3818f12f31900630247,42,Arabic script.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fa04418f12f3190063008b,12,"I couldn't find any information on a ""Dervish State.""",2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fa01e88f12f31900630066,9,"Mogadishu was also known as ""Mother of the Arabian Peninsula"".",2.209345817565918,0.0,0.16666666666666666,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fae9108f12f319006302b0,56,"I couldn't find any information on a ""guntiino"".",2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56faea72f34c681400b0c191,59,Five points.,2.209345817565918,0.0,0.6666666666666666,1.0,skewed
+squad-101,squad,closed_book,0.0,0,56fae437f34c681400b0c17a,44,The Arabian Peninsula.,2.209345817565918,1.0,1.0,1.0,skewed
+squad-101,squad,closed_book,0.0,0,56fad69b8f12f319006301dd,23,I couldn't find any information on a person named Hodgson.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fae3e08f12f31900630255,43,"Over 1,000 years.",2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fae1d7f34c681400b0c171,39,Before 1950s.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fa01e88f12f31900630064,9,"Mecca, Arabia.",2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fad7df8f12f319006301ec,27,I don't have information on a specific mosque under construction in Minneapolis.,2.209345817565918,0.0,0.15384615384615385,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fa01e88f12f31900630067,9,Frankincense.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fad4558f12f319006301d2,20,Coastal regions.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fad9cef34c681400b0c163,32,Somali.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56faec8b8f12f319006302dd,65,Xeer's unique terminology and concepts were not influenced by Islamic law.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,closed_book,0.0,0,56fae0a58f12f31900630219,36,Minneapolis.,2.209345817565918,1.0,1.0,1.0,skewed
+squad-101,squad,closed_book,0.0,0,56fad7df8f12f319006301ee,27,Mosques.,2.209345817565918,0.0,0.0,0.0,skewed
+squad-101,squad,full_cache,1.0,0,56fad7698f12f319006301e5,26,Dugsi.,2.159165382385254,1.0,1.0,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fae437f34c681400b0c177,44,Northeast Africa and the Arabian Peninsula.,2.159165382385254,0.0,0.33333333333333337,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fad599f34c681400b0c14b,22,Commonly found among Ethiopians and North Africans.,2.159165382385254,0.0,0.0,0.0,skewed
+squad-101,squad,full_cache,1.0,0,56fae3818f12f31900630247,42,The Somali alphabet.,2.159165382385254,1.0,1.0,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fa04418f12f3190063008b,12,Ottoman and German empires.,2.159165382385254,1.0,1.0,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fa01e88f12f31900630066,9,The City of Islam.,2.159165382385254,1.0,1.0,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fae9108f12f319006302b0,56,Alandi textile.,2.159165382385254,0.0,0.6666666666666666,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56faea72f34c681400b0c191,59,Five.,2.159165382385254,1.0,1.0,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fae437f34c681400b0c17a,44,Southeast Asia and India.,2.159165382385254,0.0,0.0,0.0,skewed
+squad-101,squad,full_cache,1.0,0,56fad69b8f12f319006301dd,23,Afro-Asiatic-speaking populations in the Horn of Africa.,2.159165382385254,0.0,0.0,0.0,skewed
+squad-101,squad,full_cache,1.0,0,56fae3e08f12f31900630255,43,Centuries.,2.159165382385254,1.0,1.0,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fae1d7f34c681400b0c171,39,Before 1900.,2.159165382385254,0.0,0.6666666666666666,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fa01e88f12f31900630064,9,Mecca.,2.159165382385254,0.0,0.0,0.0,skewed
+squad-101,squad,full_cache,1.0,0,56fad7df8f12f319006301ec,27,Abuubakar-As-Saddique Mosque.,2.159165382385254,1.0,1.0,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fa01e88f12f31900630067,9,Frankincense.,2.159165382385254,0.0,0.0,0.0,skewed
+squad-101,squad,full_cache,1.0,0,56fad4558f12f319006301d2,20,Northeastern Kenya.,2.159165382385254,0.0,0.6666666666666666,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fad9cef34c681400b0c163,32,Somalis constitute the largest ethnic group in Somalia.,2.159165382385254,0.0,0.25,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56faec8b8f12f319006302dd,65,Somali legal terminology is practically devoid of loan words from foreign languages.,2.159165382385254,0.0,0.5,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fae0a58f12f31900630219,36,Minneapolis and Saint Paul.,2.159165382385254,0.0,0.4,1.0,skewed
+squad-101,squad,full_cache,1.0,0,56fad7df8f12f319006301ee,27,Community-based video rental stores.,2.159165382385254,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,0,56fad7698f12f319006301e5,26,Dugsi.,1.6966297626495361,1.0,1.0,1.0,skewed
+squad-101,squad,hapc,0.2,0,56fae437f34c681400b0c177,44,Northeastern Africa.,1.6966297626495361,0.0,0.0,1.0,skewed
+squad-101,squad,hapc,0.2,0,56fad599f34c681400b0c14b,22,Afro-Asiatic.,1.6966297626495361,1.0,1.0,1.0,skewed
+squad-101,squad,hapc,0.2,0,56fae3818f12f31900630247,42,The Somali alphabet.,1.6966297626495361,1.0,1.0,1.0,skewed
+squad-101,squad,hapc,0.2,0,56fa04418f12f3190063008b,12,Germany and Austria-Hungary.,1.6966297626495361,0.0,0.28571428571428575,0.0,skewed
+squad-101,squad,hapc,0.2,0,56fa01e88f12f31900630066,9,Berbera.,1.6966297626495361,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,0,56fae9108f12f319006302b0,56,Alandi cloth.,1.6966297626495361,0.0,0.6666666666666666,1.0,skewed
+squad-101,squad,hapc,0.2,0,56faea72f34c681400b0c191,59,Five points.,1.6966297626495361,0.0,0.6666666666666666,1.0,skewed
+squad-101,squad,hapc,0.2,0,56fae437f34c681400b0c17a,44,Southeast Asia and India.,1.6966297626495361,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,0,56fad69b8f12f319006301dd,23,Ethiopian and Eritrean populations.,1.6966297626495361,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,0,56fae3e08f12f31900630255,43,Centuries.,1.6966297626495361,1.0,1.0,1.0,skewed
+squad-101,squad,hapc,0.2,0,56fae1d7f34c681400b0c171,39,For centuries.,1.6966297626495361,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,0,56fa01e88f12f31900630064,9,"Mecca, Arabia.",1.6966297626495361,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,0,56fad7df8f12f319006301ec,27,There is no mention of a mosque under construction in Minneapolis.,1.6966297626495361,0.0,0.16666666666666669,0.0,skewed
+squad-101,squad,hapc,0.2,0,56fa01e88f12f31900630067,9,Frankincense.,1.6966297626495361,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,0,56fad4558f12f319006301d2,20,Northeastern Kenya.,1.6966297626495361,0.0,0.6666666666666666,1.0,skewed
+squad-101,squad,hapc,0.2,0,56fad9cef34c681400b0c163,32,Somalis.,1.6966297626495361,1.0,1.0,1.0,skewed
+squad-101,squad,hapc,0.2,0,56faec8b8f12f319006302dd,65,No foreign loanwords.,1.6966297626495361,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,0,56fae0a58f12f31900630219,36,Minneapolis and St. Paul.,1.6966297626495361,0.0,0.4,1.0,skewed
+squad-101,squad,hapc,0.2,0,56fad7df8f12f319006301ee,27,Mosques.,1.6966297626495361,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,20,56fad7698f12f319006301e5,26,"Qur'anic school is referred to as a ""dars.""",2.2271792888641357,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,20,56fae437f34c681400b0c177,44,Northeastern and Southeastern Africa.,2.2271792888641357,0.0,0.0,1.0,skewed
+squad-101,squad,hapc,0.2,20,56fad599f34c681400b0c14b,22,Commonly found in North Africa and the Middle East.,2.2271792888641357,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,20,56fae3818f12f31900630247,42,The Somali alphabet.,2.2271792888641357,1.0,1.0,1.0,skewed
+squad-101,squad,hapc,0.2,20,56fa04418f12f3190063008b,12,Britain and Germany.,2.2271792888641357,0.0,0.28571428571428575,0.0,skewed
+squad-101,squad,hapc,0.2,20,56fa01e88f12f31900630066,9,Berber,2.2271792888641357,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,20,56fae9108f12f319006302b0,56,"I couldn't find any information about the ""guntiino"" in the",2.2271792888641357,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,20,56faea72f34c681400b0c191,59,Five points.,2.2271792888641357,0.0,0.6666666666666666,1.0,skewed
+squad-101,squad,hapc,0.2,20,56fae437f34c681400b0c17a,44,Southeast Asia and India.,2.2271792888641357,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,20,56fad69b8f12f319006301dd,23,Ethio-Somalis,2.2271792888641357,0.0,0.0,1.0,skewed
+squad-101,squad,hapc,0.2,20,56fae3e08f12f31900630255,43,Centuries.,2.2271792888641357,1.0,1.0,1.0,skewed
+squad-101,squad,hapc,0.2,20,56fae1d7f34c681400b0c171,39,Academic studies on the Somali language date back to before 1900.,2.2271792888641357,0.0,0.18181818181818182,1.0,skewed
+squad-101,squad,hapc,0.2,20,56fa01e88f12f31900630064,9,"Mecca, Arabia.",2.2271792888641357,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,20,56fad7df8f12f319006301ec,27,There is no mention of a mosque under construction in Minneapolis in the provided document.,2.2271792888641357,0.0,0.13333333333333336,0.0,skewed
+squad-101,squad,hapc,0.2,20,56fa01e88f12f31900630067,9,Frankincense.,2.2271792888641357,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,20,56fad4558f12f319006301d2,20,Northeastern Kenya.,2.2271792888641357,0.0,0.6666666666666666,1.0,skewed
+squad-101,squad,hapc,0.2,20,56fad9cef34c681400b0c163,32,Somalis constitute the largest ethnic group in Somalia.,2.2271792888641357,0.0,0.25,1.0,skewed
+squad-101,squad,hapc,0.2,20,56faec8b8f12f319006302dd,65,No foreign loanwords in Somali legal terminology.,2.2271792888641357,0.0,0.0,0.0,skewed
+squad-101,squad,hapc,0.2,20,56fae0a58f12f31900630219,36,Minneapolis.,2.2271792888641357,1.0,1.0,1.0,skewed
+squad-101,squad,hapc,0.2,20,56fad7df8f12f319006301ee,27,Qur'anic schools.,2.2271792888641357,0.0,0.6666666666666666,1.0,skewed
+squad-328,squad,closed_book,0.0,0,5728df9aff5b5019007da89c,38,I'm not aware of any information about an Apolo playing an instrument.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728df1b2ca10214002da9f7,37,Dionysus.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728c1a84b864d1900164d6a,11,Lyre-bearer.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728e66b4b864d190016505a,43,Plato.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728d5a4ff5b5019007da7ca,24,Chilon.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728ee0c3acd2414000e01f5,50,Islamic Art and Architecture.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728d9753acd2414000e0029,29,I don't have the current date.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728ed99ff5b5019007da988,49,Ancient mythologies.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728d807ff5b5019007da7ff,28,Plato.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728d4442ca10214002da8d0,23,Leto.,1.7340788841247559,1.0,1.0,1.0,skewed
+squad-328,squad,closed_book,0.0,0,5728e29f3acd2414000e0118,41,The Muses.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728e8813acd2414000e01a7,45,"Unknown, attributed to ancient Greek sculptors.",1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728ed99ff5b5019007da986,49,Ancient Greek gods.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728c4eaff5b5019007da656,17,Rituals and sacrifices.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728d807ff5b5019007da7fe,28,Due to limited building materials and labor.,1.7340788841247559,0.0,0.2,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728c1a84b864d1900164d6c,11,Zethus.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728df1b2ca10214002da9f6,37,Admetus.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728c4eaff5b5019007da654,17,A city in ancient Greece and a surname.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728e52d2ca10214002daa56,42,The Outsider.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,closed_book,0.0,0,5728e52d2ca10214002daa54,42,Henri Matisse.,1.7340788841247559,0.0,0.0,0.0,skewed
+squad-328,squad,full_cache,1.0,0,5728df9aff5b5019007da89c,38,The lyre.,2.3512797355651855,1.0,1.0,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728df1b2ca10214002da9f7,37,Midas.,2.3512797355651855,1.0,1.0,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728c1a84b864d1900164d6a,11,Aphetor or Aphetorus.,2.3512797355651855,0.0,0.5,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728e66b4b864d190016505a,43,Anaxagoras.,2.3512797355651855,1.0,1.0,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728d5a4ff5b5019007da7ca,24,Epimenides.,2.3512797355651855,1.0,1.0,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728ee0c3acd2414000e01f5,50,The sculptors.,2.3512797355651855,0.0,0.0,0.0,skewed
+squad-328,squad,full_cache,1.0,0,5728d9753acd2414000e0029,29,The seventh and twentieth days of the new and full moon.,2.3512797355651855,0.0,0.19999999999999998,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728ed99ff5b5019007da988,49,The first Greek speaking people.,2.3512797355651855,0.0,0.0,0.0,skewed
+squad-328,squad,full_cache,1.0,0,5728d807ff5b5019007da7ff,28,Pythagoras.,2.3512797355651855,1.0,1.0,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728d4442ca10214002da8d0,23,Leto.,2.3512797355651855,1.0,1.0,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728e29f3acd2414000e0118,41,Dionysus.,2.3512797355651855,0.0,0.0,0.0,skewed
+squad-328,squad,full_cache,1.0,0,5728e8813acd2414000e01a7,45,Daedalus.,2.3512797355651855,1.0,1.0,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728ed99ff5b5019007da986,49,The statues of Apollo.,2.3512797355651855,0.0,0.5,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728c4eaff5b5019007da656,17,"Stones, vapors, and laurel leaves.",2.3512797355651855,0.0,0.33333333333333337,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728d807ff5b5019007da7fe,28,To hold the roof.,2.3512797355651855,1.0,1.0,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728c1a84b864d1900164d6c,11,Ismenus.,2.3512797355651855,0.0,0.0,0.0,skewed
+squad-328,squad,full_cache,1.0,0,5728df1b2ca10214002da9f6,37,Pan challenged Apollo to a trial of skill.,2.3512797355651855,0.0,0.25,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728c4eaff5b5019007da654,17,"In Ancient Macedonian, ""Pella"" means ""stone"".",2.3512797355651855,0.0,0.2857142857142857,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728e52d2ca10214002daa56,42,Praxiteles.,2.3512797355651855,1.0,1.0,1.0,skewed
+squad-328,squad,full_cache,1.0,0,5728e52d2ca10214002daa54,42,Praxiteles.,2.3512797355651855,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,0,5728df9aff5b5019007da89c,38,The lyre.,2.227710485458374,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,0,5728df1b2ca10214002da9f7,37,Marsyas.,2.227710485458374,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,0,5728c1a84b864d1900164d6a,11,Apollo Helios.,2.227710485458374,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,0,5728e66b4b864d190016505a,43,Anaxagoras.,2.227710485458374,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,0,5728d5a4ff5b5019007da7ca,24,Epimenides.,2.227710485458374,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,0,5728ee0c3acd2414000e01f5,50,Classical art.,2.227710485458374,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,0,5728d9753acd2414000e0029,29,"The day of the new moon was associated with the paean, a hymn",2.227710485458374,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,0,5728ed99ff5b5019007da988,49,The ancient Greeks saw the natural world as inhabited by concrete beings.,2.227710485458374,0.0,0.18181818181818182,1.0,skewed
+squad-328,squad,hapc,0.2,0,5728d807ff5b5019007da7ff,28,"The Greeks believed that behind the appearance of things, there was a permanent principle of",2.227710485458374,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,0,5728d4442ca10214002da8d0,23,Leto.,2.227710485458374,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,0,5728e29f3acd2414000e0118,41,Dionysus.,2.227710485458374,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,0,5728e8813acd2414000e01a7,45,"Unfortunately, the text does not mention the creation of the New York kouros.",2.227710485458374,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,0,5728ed99ff5b5019007da986,49,The statues of Apollo.,2.227710485458374,0.0,0.5,1.0,skewed
+squad-328,squad,hapc,0.2,0,5728c4eaff5b5019007da656,17,The oracular shrine at Delphi.,2.227710485458374,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,0,5728d807ff5b5019007da7fe,28,They were narrow to fit the proportions of the ideal human form.,2.227710485458374,0.0,0.15384615384615383,0.0,skewed
+squad-328,squad,hapc,0.2,0,5728c1a84b864d1900164d6c,11,Orestes.,2.227710485458374,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,0,5728df1b2ca10214002da9f6,37,Pan.,2.227710485458374,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,0,5728c4eaff5b5019007da654,17,"The word Pella means ""stone"" or ""wall"".",2.227710485458374,0.0,0.2857142857142857,1.0,skewed
+squad-328,squad,hapc,0.2,0,5728e52d2ca10214002daa56,42,Praxiteles.,2.227710485458374,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,0,5728e52d2ca10214002daa54,42,Greek sculptors.,2.227710485458374,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728df9aff5b5019007da89c,38,The lyre.,2.4542181491851807,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,20,5728df1b2ca10214002da9f7,37,Marsyas.,2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728c1a84b864d1900164d6a,11,Aphetor.,2.4542181491851807,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,20,5728e66b4b864d190016505a,43,Anaximander.,2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728d5a4ff5b5019007da7ca,24,Chryses.,2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728ee0c3acd2414000e01f5,50,The sculptors.,2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728d9753acd2414000e0029,29,"The day of the new moon was associated with the paean, a hymn",2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728ed99ff5b5019007da988,49,The ancient Greeks saw the natural world as inhabited by concrete beings.,2.4542181491851807,0.0,0.18181818181818182,1.0,skewed
+squad-328,squad,hapc,0.2,20,5728d807ff5b5019007da7ff,28,"The Greeks believed that behind the appearance of things, there was a permanent principle of",2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728d4442ca10214002da8d0,23,Leto.,2.4542181491851807,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,20,5728e29f3acd2414000e0118,41,Dionysus.,2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728e8813acd2414000e01a7,45,The author of the text does not mention who created the New York kouros.,2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728ed99ff5b5019007da986,49,The statues of Apollo.,2.4542181491851807,0.0,0.5,1.0,skewed
+squad-328,squad,hapc,0.2,20,5728c4eaff5b5019007da656,17,The Delphic Oracle and the sacred stone at Delphi.,2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728d807ff5b5019007da7fe,28,They were narrow to hold the weight of the roof.,2.4542181491851807,0.0,0.5454545454545454,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728c1a84b864d1900164d6c,11,There is no mention of Amphion and Niobe in the provided text.,2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728df1b2ca10214002da9f6,37,Pan.,2.4542181491851807,1.0,1.0,1.0,skewed
+squad-328,squad,hapc,0.2,20,5728c4eaff5b5019007da654,17,"Unfortunately, the text does not mention the word ""Pella"".",2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728e52d2ca10214002daa56,42,Marsyas.,2.4542181491851807,0.0,0.0,0.0,skewed
+squad-328,squad,hapc,0.2,20,5728e52d2ca10214002daa54,42,The works of Praxiteles.,2.4542181491851807,0.0,0.5,1.0,skewed
+squad-75,squad,closed_book,0.0,0,56e87d480b45c0140094cccb,23,Twinning city: Taipei.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e961ae0b45c0140094cde1,42,Approximately 80% of the workforce.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e87f7f0b45c0140094ccdc,26,"Approximately 3,400.",2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e87f7f0b45c0140094ccdd,26,I couldn't find the exact data.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e87bde99e8941900975e2c,21,Varies by country.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e8887799e8941900975e71,33,I'm not sure what you're referring to.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e6ee276fe0821900b8ec3c,0,"Approximately 130,000.",2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e87d480b45c0140094ccc9,23,I don't have any information about a city's decision.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e8879699e8941900975e63,31,Zoologischer Garten Bern.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e87c2d99e8941900975e34,22,Mandarin Chinese.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e962d799e8941900975f79,45,I don't have the most current data.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e8879699e8941900975e5f,31,A deep rift valley in the Swiss Alps.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e890ee99e8941900975e9d,40,Bern hosted the Winter Olympics in 1928.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e87c2d99e8941900975e33,22,German.,2.332094669342041,1.0,1.0,1.0,skewed
+squad-75,squad,closed_book,0.0,0,56e9624799e8941900975f75,44,Old Town (Altstadt) and surrounding areas.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e874800b45c0140094cca8,17,The SVP (Christian Democratic People's Party).,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e874800b45c0140094ccaa,17,Christian Democratic Party (CDP).,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e8879699e8941900975e60,31,"Zurich, Switzerland.",2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e6ee276fe0821900b8ec38,0,Bern is the de facto capital of Switzerland.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,closed_book,0.0,0,56e87f7f0b45c0140094ccdb,26,I cannot verify the number of single people in Bern in 2000.,2.332094669342041,0.0,0.0,0.0,skewed
+squad-75,squad,full_cache,1.0,0,56e87d480b45c0140094cccb,23,Salzburg.,1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e961ae0b45c0140094cde1,42,"135,973.",1.6014223098754883,0.0,0.0,0.0,skewed
+squad-75,squad,full_cache,1.0,0,56e87f7f0b45c0140094ccdc,26,"49,873.",1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e87f7f0b45c0140094ccdd,26,"9,345.",1.6014223098754883,0.0,0.0,0.0,skewed
+squad-75,squad,full_cache,1.0,0,56e87bde99e8941900975e2c,21,30%,1.6014223098754883,0.0,0.0,0.0,skewed
+squad-75,squad,full_cache,1.0,0,56e8887799e8941900975e71,33,Annus Mirabilis Papers.,1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e6ee276fe0821900b8ec3c,0,"140,634.",1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e87d480b45c0140094ccc9,23,Against twinning cities.,1.6014223098754883,0.0,0.3333333333333333,0.0,skewed
+squad-75,squad,full_cache,1.0,0,56e8879699e8941900975e63,31,Dählhölzli zoo.,1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e87c2d99e8941900975e34,22,Italian.,1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e962d799e8941900975f79,45,39.2%,1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e8879699e8941900975e5f,31,Bear pit.,1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e890ee99e8941900975e9d,40,2002.,1.6014223098754883,0.0,0.0,0.0,skewed
+squad-75,squad,full_cache,1.0,0,56e87c2d99e8941900975e33,22,The official language of Bern is the Swiss variety of Standard German.,1.6014223098754883,0.0,0.18181818181818182,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e9624799e8941900975f75,44,The Länggasse quarter.,1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e874800b45c0140094cca8,17,Left parties.,1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e874800b45c0140094ccaa,17,Conservative Democratic Party.,1.6014223098754883,0.0,0.0,0.0,skewed
+squad-75,squad,full_cache,1.0,0,56e8879699e8941900975e60,31,At the far end of the Nydeggbrücke.,1.6014223098754883,0.0,0.888888888888889,1.0,skewed
+squad-75,squad,full_cache,1.0,0,56e6ee276fe0821900b8ec38,0,Bern.,1.6014223098754883,0.0,0.0,0.0,skewed
+squad-75,squad,full_cache,1.0,0,56e87f7f0b45c0140094ccdb,26,"59,948.",1.6014223098754883,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,0,56e87d480b45c0140094cccb,23,"None, as the text states Bern was not twinned in 2008.",1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e961ae0b45c0140094cde1,42,"135,973.",1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e87f7f0b45c0140094ccdc,26,"49,818.",1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e87f7f0b45c0140094ccdd,26,Not specified.,1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e87bde99e8941900975e2c,21,30%,1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e8887799e8941900975e71,33,The document and the UEFA Euro 2008.,1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e6ee276fe0821900b8ec3c,0,"140,634 (as of November 2015).",1.8681654930114746,0.0,0.33333333333333337,1.0,skewed
+squad-75,squad,hapc,0.2,0,56e87d480b45c0140094ccc9,23,Against hosting twinned cities.,1.8681654930114746,0.0,0.5714285714285715,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e8879699e8941900975e63,31,Dählhölzli zoo.,1.8681654930114746,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,0,56e87c2d99e8941900975e34,22,French.,1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e962d799e8941900975f79,45,About 50.4%,1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e8879699e8941900975e5f,31,Bear pit.,1.8681654930114746,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,0,56e890ee99e8941900975e9d,40,No specific year mentioned.,1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e87c2d99e8941900975e33,22,German.,1.8681654930114746,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,0,56e9624799e8941900975f75,44,The Länggasse quarter.,1.8681654930114746,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,0,56e874800b45c0140094cca8,17,Left parties.,1.8681654930114746,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,0,56e874800b45c0140094ccaa,17,Christian Democratic People's Party (CVP).,1.8681654930114746,0.0,0.33333333333333337,1.0,skewed
+squad-75,squad,hapc,0.2,0,56e8879699e8941900975e60,31,At the end of the Nydeggbrücke.,1.8681654930114746,0.0,0.75,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e6ee276fe0821900b8ec38,0,The city of Bern.,1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,0,56e87f7f0b45c0140094ccdb,26,"49,819.",1.8681654930114746,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e87d480b45c0140094cccb,23,"None, as per the text, Bern decided against twinning with any city except",2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e961ae0b45c0140094cde1,42,"Approximately 34,000 jobs.",2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e87f7f0b45c0140094ccdc,26,"49,111.",2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e87f7f0b45c0140094ccdd,26,"Unfortunately, the document does not provide information on the number of widows or wid",2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e87bde99e8941900975e2c,21,30%,2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e8887799e8941900975e71,33,"The same year, 2010.",2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e6ee276fe0821900b8ec3c,0,"140,634.",2.2583084106445312,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,20,56e87d480b45c0140094ccc9,23,Against twinning cities.,2.2583084106445312,0.0,0.3333333333333333,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e8879699e8941900975e63,31,Dählhölzli zoo.,2.2583084106445312,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,20,56e87c2d99e8941900975e34,22,Italian.,2.2583084106445312,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,20,56e962d799e8941900975f79,45,Not specified in the document.,2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e8879699e8941900975e5f,31,Bear pit.,2.2583084106445312,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,20,56e890ee99e8941900975e9d,40,2002.,2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e87c2d99e8941900975e33,22,The official language of Bern is the Swiss variety of Standard German.,2.2583084106445312,0.0,0.18181818181818182,1.0,skewed
+squad-75,squad,hapc,0.2,20,56e9624799e8941900975f75,44,The question cannot be answered as the document does not mention the location of the University,2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e874800b45c0140094cca8,17,Left parties.,2.2583084106445312,1.0,1.0,1.0,skewed
+squad-75,squad,hapc,0.2,20,56e874800b45c0140094ccaa,17,I couldn't find any information about the Christian Democratic Party being mentioned in the document,2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e8879699e8941900975e60,31,At the far end of the Nydeggbrücke.,2.2583084106445312,0.0,0.888888888888889,1.0,skewed
+squad-75,squad,hapc,0.2,20,56e6ee276fe0821900b8ec38,0,Bern.,2.2583084106445312,0.0,0.0,0.0,skewed
+squad-75,squad,hapc,0.2,20,56e87f7f0b45c0140094ccdb,26,About 34% of the population.,2.2583084106445312,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,5730435ab2c2fd1400568b1f,64,Amplification.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,572f0de1dfa6aa1500f8d59c,6,The GME (Gustavus Lawrence Mason) equation.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,572efc88cb0c0d14000f16c4,2,Radio wave transmitter.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,572f3f63947a6a140053c816,7,"Productivity, efficiency, user experience.",2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,573042dfb2c2fd1400568b16,63,Increasing input or adjusting feedback.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,57303157b2c2fd1400568a38,52,Low noise and high gain.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,572f4583947a6a140053c84d,9,"I'm ready, what's the antenna type?",2.013629198074341,0.0,0.28571428571428575,0.0,skewed
+squad-382,squad,closed_book,0.0,0,572f5a60b2c2fd140056806e,11,Coaxial cable or fiber optic cable.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,57304708a23a5019007fd05a,66,The reflected wave is cancelled out.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,5730409004bcaa1900d77418,61,High-resistance elements.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,573042dfb2c2fd1400568b17,63,Ampere (A).,2.013629198074341,1.0,1.0,1.0,skewed
+squad-382,squad,closed_book,0.0,0,57304bf5069b531400832015,68,When both parties have given up on the relationship.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,57306d712461fd1900a9ce0b,72,Dipole antenna.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,5730409004bcaa1900d77417,61,"The Q factor is inversely proportional to the bandwidth, so a slimmer band",2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,573042dfb2c2fd1400568b18,63,Signal loss or degradation.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,57304bf5069b531400832014,68,Reflections from windows.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,572fdec904bcaa1900d76e0d,12,A single wire or rod.,2.013629198074341,0.0,0.3333333333333333,0.0,skewed
+squad-382,squad,closed_book,0.0,0,572ff30304bcaa1900d76f13,23,Inductor.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,572fe9e4b2c2fd14005685c9,20,Electric circuit.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,closed_book,0.0,0,57301ea7947a6a140053d13c,44,Decibel (dB) levels.,2.013629198074341,0.0,0.0,0.0,skewed
+squad-382,squad,full_cache,1.0,0,5730435ab2c2fd1400568b1f,64,Impedance matching.,2.626983642578125,1.0,1.0,1.0,skewed
+squad-382,squad,full_cache,1.0,0,572f0de1dfa6aa1500f8d59c,6,The resonance principle.,2.626983642578125,0.0,0.0,0.0,skewed
+squad-382,squad,full_cache,1.0,0,572efc88cb0c0d14000f16c4,2,Aerial.,2.626983642578125,1.0,1.0,1.0,skewed
+squad-382,squad,full_cache,1.0,0,572f3f63947a6a140053c816,7,"1. Directivity
+2. Gain
+3. Bandwidth
+4.",2.626983642578125,0.0,0.2,0.0,skewed
+squad-382,squad,full_cache,1.0,0,573042dfb2c2fd1400568b16,63,Changing the matching system between the antenna and transmission line.,2.626983642578125,0.0,0.5454545454545454,1.0,skewed
+squad-382,squad,full_cache,1.0,0,57303157b2c2fd1400568a38,52,50 ohms.,2.626983642578125,1.0,1.0,1.0,skewed
+squad-382,squad,full_cache,1.0,0,572f4583947a6a140053c84d,9,"1. Yagi-Uda Antenna
+2. Log-periodic dipole",2.626983642578125,0.0,0.5,1.0,skewed
+squad-382,squad,full_cache,1.0,0,572f5a60b2c2fd140056806e,11,Waveguide.,2.626983642578125,0.0,0.0,0.0,skewed
+squad-382,squad,full_cache,1.0,0,57304708a23a5019007fd05a,66,The power of the reflected wave decreases due to the inverse square law.,2.626983642578125,0.0,0.16666666666666669,0.0,skewed
+squad-382,squad,full_cache,1.0,0,5730409004bcaa1900d77418,61,Thick element.,2.626983642578125,0.0,0.6666666666666666,1.0,skewed
+squad-382,squad,full_cache,1.0,0,573042dfb2c2fd1400568b17,63,Ampere (A).,2.626983642578125,1.0,1.0,1.0,skewed
+squad-382,squad,full_cache,1.0,0,57304bf5069b531400832015,68,Using horizontal polarization.,2.626983642578125,0.0,0.8,1.0,skewed
+squad-382,squad,full_cache,1.0,0,57306d712461fd1900a9ce0b,72,Circular monopole.,2.626983642578125,0.0,0.0,0.0,skewed
+squad-382,squad,full_cache,1.0,0,5730409004bcaa1900d77417,61,A Q as low as 5.,2.626983642578125,0.0,0.0,0.0,skewed
+squad-382,squad,full_cache,1.0,0,573042dfb2c2fd1400568b18,63,"The signal is reflected back into the antenna, reducing output.",2.626983642578125,0.0,0.4,1.0,skewed
+squad-382,squad,full_cache,1.0,0,57304bf5069b531400832014,68,Multipath propagation.,2.626983642578125,1.0,1.0,1.0,skewed
+squad-382,squad,full_cache,1.0,0,572fdec904bcaa1900d76e0d,12,"A single radiating element, such as a metal rod.",2.626983642578125,0.0,0.4444444444444445,1.0,skewed
+squad-382,squad,full_cache,1.0,0,572ff30304bcaa1900d76f13,23,A series inductance.,2.626983642578125,0.0,0.0,0.0,skewed
+squad-382,squad,full_cache,1.0,0,572fe9e4b2c2fd14005685c9,20,Electric current.,2.626983642578125,0.0,0.0,0.0,skewed
+squad-382,squad,full_cache,1.0,0,57301ea7947a6a140053d13c,44,28 dB.,2.626983642578125,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,5730435ab2c2fd1400568b1f,64,Impedance matching.,1.9587502479553223,1.0,1.0,1.0,skewed
+squad-382,squad,hapc,0.2,0,572f0de1dfa6aa1500f8d59c,6,The principle of reciprocity.,1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,572efc88cb0c0d14000f16c4,2,Aerial.,1.9587502479553223,1.0,1.0,1.0,skewed
+squad-382,squad,hapc,0.2,0,572f3f63947a6a140053c816,7,"1. Antenna gain
+2. Bandwidth
+3. Efficiency
+4",1.9587502479553223,0.0,0.36363636363636365,0.0,skewed
+squad-382,squad,hapc,0.2,0,573042dfb2c2fd1400568b16,63,Matching the antenna's impedance to the transmission line.,1.9587502479553223,0.0,0.2222222222222222,0.0,skewed
+squad-382,squad,hapc,0.2,0,57303157b2c2fd1400568a38,52,Matching the antenna's impedance to the transmitter's output impedance.,1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,572f4583947a6a140053c84d,9,Yagi-Uda Antenna,1.9587502479553223,1.0,1.0,1.0,skewed
+squad-382,squad,hapc,0.2,0,572f5a60b2c2fd140056806e,11,Waveguide.,1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,57304708a23a5019007fd05a,66,The reflected wave is cancelled out.,1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,5730409004bcaa1900d77418,61,Thicker elements.,1.9587502479553223,0.0,0.0,1.0,skewed
+squad-382,squad,hapc,0.2,0,573042dfb2c2fd1400568b17,63,Ampere (A).,1.9587502479553223,1.0,1.0,1.0,skewed
+squad-382,squad,hapc,0.2,0,57304bf5069b531400832015,68,When using horizontally polarized signals.,1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,57306d712461fd1900a9ce0b,72,Circular monopole.,1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,5730409004bcaa1900d77417,61,"Theoretically, infinite.",1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,573042dfb2c2fd1400568b18,63,Signal cancellation or interference.,1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,57304bf5069b531400832014,68,Multipath propagation.,1.9587502479553223,1.0,1.0,1.0,skewed
+squad-382,squad,hapc,0.2,0,572fdec904bcaa1900d76e0d,12,A single wire or rod.,1.9587502479553223,0.0,0.3333333333333333,0.0,skewed
+squad-382,squad,hapc,0.2,0,572ff30304bcaa1900d76f13,23,A capacitor.,1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,572fe9e4b2c2fd14005685c9,20,Electric current.,1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,0,57301ea7947a6a140053d13c,44,-30 dBm,1.9587502479553223,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,20,5730435ab2c2fd1400568b1f,64,Impedance matching.,2.0744545459747314,1.0,1.0,1.0,skewed
+squad-382,squad,hapc,0.2,20,572f0de1dfa6aa1500f8d59c,6,The resonance principle.,2.0744545459747314,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,20,572efc88cb0c0d14000f16c4,2,Aerial.,2.0744545459747314,1.0,1.0,1.0,skewed
+squad-382,squad,hapc,0.2,20,572f3f63947a6a140053c816,7,"1. Antenna gain
+2. Bandwidth
+3. Radiation resistance
+",2.0744545459747314,0.0,0.36363636363636365,0.0,skewed
+squad-382,squad,hapc,0.2,20,573042dfb2c2fd1400568b16,63,Matching the antenna's impedance to the transmitter's output.,2.0744545459747314,0.0,0.2222222222222222,0.0,skewed
+squad-382,squad,hapc,0.2,20,57303157b2c2fd1400568a38,52,Matching the antenna's impedance to the transmitter's characteristic impedance.,2.0744545459747314,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,20,572f4583947a6a140053c84d,9,"1. Phased array
+2. Log-periodic antenna
+3. Y",2.0744545459747314,0.0,0.2,0.0,skewed
+squad-382,squad,hapc,0.2,20,572f5a60b2c2fd140056806e,11,A microwave antenna.,2.0744545459747314,1.0,1.0,1.0,skewed
+squad-382,squad,hapc,0.2,20,57304708a23a5019007fd05a,66,The reflected wave is cancelled out.,2.0744545459747314,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,20,5730409004bcaa1900d77418,61,Thick conductor.,2.0744545459747314,0.0,0.6666666666666666,1.0,skewed
+squad-382,squad,hapc,0.2,20,573042dfb2c2fd1400568b17,63,Ampere (A).,2.0744545459747314,1.0,1.0,1.0,skewed
+squad-382,squad,hapc,0.2,20,57304bf5069b531400832015,68,When using horizontally polarized signals.,2.0744545459747314,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,20,57306d712461fd1900a9ce0b,72,Parabolic antenna.,2.0744545459747314,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,20,5730409004bcaa1900d77417,61,Infinite.,2.0744545459747314,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,20,573042dfb2c2fd1400568b18,63,Signal reflection causes standing waves and impedance matching issues.,2.0744545459747314,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,20,57304bf5069b531400832014,68,Multipath propagation.,2.0744545459747314,1.0,1.0,1.0,skewed
+squad-382,squad,hapc,0.2,20,572fdec904bcaa1900d76e0d,12,A single wire or rod.,2.0744545459747314,0.0,0.3333333333333333,0.0,skewed
+squad-382,squad,hapc,0.2,20,572ff30304bcaa1900d76f13,23,A load.,2.0744545459747314,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,20,572fe9e4b2c2fd14005685c9,20,Radio waves.,2.0744545459747314,0.0,0.0,0.0,skewed
+squad-382,squad,hapc,0.2,20,57301ea7947a6a140053d13c,44,28 dB.,2.0744545459747314,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731d5eee17f3d140042247b,29,The concept of a flat tax.,1.9639601707458496,0.0,0.22222222222222224,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731d701e17f3d140042248e,30,Dynamic or Evolving Constitutionalism.,1.9639601707458496,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731da10e17f3d14004224a2,33,"""Annuit Coeptis"" (Latin for ""He approves our undertak",1.9639601707458496,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731d701e17f3d140042248b,30,State churches.,1.9639601707458496,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731ddefb9d445190005e5d8,36,Law professor and scholar.,1.9639601707458496,0.0,0.4,1.0,skewed
+squad-426,squad,closed_book,0.0,0,5731d7dbe99e3014001e6329,31,Oaths of office.,1.9639601707458496,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731bbb5e99e3014001e6230,13,Religion and personal beliefs.,1.9639601707458496,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731ce3ee99e3014001e62be,25,Three-prong test.,1.9639601707458496,0.0,0.0,1.0,skewed
+squad-426,squad,closed_book,0.0,0,5731dee2e17f3d14004224ce,37,Walker feels that the display of the Ten Commandments in a public school does not,1.9639601707458496,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731ca39e99e3014001e6278,20,The right to free speech.,1.9639601707458496,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731e0ad0fdd8d15006c65ef,39,Religious freedom.,1.9639601707458496,0.0,0.5,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731bde8b9d445190005e4fb,16,Federalism and state sovereignty.,1.9639601707458496,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731bcdc0fdd8d15006c64c4,14,To avoid sectarian bias.,1.9639601707458496,0.0,0.28571428571428575,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731d701e17f3d140042248c,30,"July 9, 1868.",1.9639601707458496,0.0,0.5,1.0,skewed
+squad-426,squad,closed_book,0.0,0,5731d5eee17f3d140042247d,29,"The concept of ""misrepresentation"" itself.",1.9639601707458496,0.0,0.25,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731bbb5e99e3014001e622d,13,Freedom of Speech.,1.9639601707458496,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731bbb5e99e3014001e622e,13,"""Congress shall make no law...""",1.9639601707458496,0.0,0.0,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731cae1b9d445190005e564,21,Engel v. Vitale.,1.9639601707458496,0.0,0.6666666666666666,0.0,skewed
+squad-426,squad,closed_book,0.0,0,5731b311b9d445190005e46d,0,1879.,1.9639601707458496,1.0,1.0,1.0,skewed
+squad-426,squad,closed_book,0.0,0,5731bbb5e99e3014001e622f,13,Freedom of speech and press.,1.9639601707458496,0.0,0.26666666666666666,0.0,skewed
+squad-426,squad,full_cache,1.0,0,5731d5eee17f3d140042247b,29,The modern concept of separation of church and state.,2.2194907665252686,0.0,0.7692307692307693,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731d701e17f3d140042248e,30,Progressivist theory.,2.2194907665252686,0.0,0.6666666666666666,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731da10e17f3d14004224a2,33,Ohio.,2.2194907665252686,1.0,1.0,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731d701e17f3d140042248b,30,Officially-established churches.,2.2194907665252686,0.0,0.0,0.0,skewed
+squad-426,squad,full_cache,1.0,0,5731ddefb9d445190005e5d8,36,Columbia Law school professor.,2.2194907665252686,0.0,0.4,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731d7dbe99e3014001e6329,31,Belief in a Supreme Being and a future state of rewards and punishments.,2.2194907665252686,0.0,0.0,0.0,skewed
+squad-426,squad,full_cache,1.0,0,5731bbb5e99e3014001e6230,13,Their faith.,2.2194907665252686,0.0,0.6666666666666666,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731ce3ee99e3014001e62be,25,Three.,2.2194907665252686,1.0,1.0,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731dee2e17f3d14004224ce,37,The fact that the separation of church and state has been supported by some who exhibited,2.2194907665252686,0.0,0.41666666666666663,0.0,skewed
+squad-426,squad,full_cache,1.0,0,5731ca39e99e3014001e6278,20,The state law allowing the funding of transportation of students to religious schools.,2.2194907665252686,0.0,0.3076923076923077,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731e0ad0fdd8d15006c65ef,39,A religious dimension.,2.2194907665252686,1.0,1.0,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731bde8b9d445190005e4fb,16,Most of the rights enumerated in the Bill of Rights to the states.,2.2194907665252686,0.0,0.9090909090909091,0.0,skewed
+squad-426,squad,full_cache,1.0,0,5731bcdc0fdd8d15006c64c4,14,To appease Anti-Federalists.,2.2194907665252686,1.0,1.0,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731d701e17f3d140042248c,30,1868.,2.2194907665252686,1.0,1.0,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731d5eee17f3d140042247d,29,The textual requirements of the Constitution.,2.2194907665252686,1.0,1.0,1.0,skewed
+squad-426,squad,full_cache,1.0,0,5731bbb5e99e3014001e622d,13,"""Congress shall make no law""",2.2194907665252686,0.0,0.0,0.0,skewed
+squad-426,squad,full_cache,1.0,0,5731bbb5e99e3014001e622e,13,"""Free exercise thereof""",2.2194907665252686,0.0,0.6666666666666666,0.0,skewed
+squad-426,squad,full_cache,1.0,0,5731cae1b9d445190005e564,21,Engel v. Vitale.,2.2194907665252686,0.0,0.6666666666666666,0.0,skewed
+squad-426,squad,full_cache,1.0,0,5731b311b9d445190005e46d,0,1878.,2.2194907665252686,0.0,0.0,0.0,skewed
+squad-426,squad,full_cache,1.0,0,5731bbb5e99e3014001e622f,13,"No coercion in religious matters, no expectation to support a religion against one's will",2.2194907665252686,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731d5eee17f3d140042247b,29,The modern separation of church and state.,1.9567222595214844,0.0,0.9090909090909091,1.0,skewed
+squad-426,squad,hapc,0.2,0,5731d701e17f3d140042248e,30,Progressive or modernist.,1.9567222595214844,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731da10e17f3d14004224a2,33,Massachusetts,1.9567222595214844,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731d701e17f3d140042248b,30,Officially established churches.,1.9567222595214844,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731ddefb9d445190005e5d8,36,Law professor.,1.9567222595214844,0.0,0.6666666666666666,1.0,skewed
+squad-426,squad,hapc,0.2,0,5731d7dbe99e3014001e6329,31,Belief in a Supreme Being.,1.9567222595214844,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731bbb5e99e3014001e6230,13,Religion.,1.9567222595214844,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731ce3ee99e3014001e62be,25,Three prongs.,1.9567222595214844,0.0,0.6666666666666666,1.0,skewed
+squad-426,squad,hapc,0.2,0,5731dee2e17f3d14004224ce,37,"""Champions of the principle, not the cause.""",1.9567222595214844,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731ca39e99e3014001e6278,20,The separation of church and state.,1.9567222595214844,0.0,0.28571428571428575,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731e0ad0fdd8d15006c65ef,39,A religious dimension.,1.9567222595214844,1.0,1.0,1.0,skewed
+squad-426,squad,hapc,0.2,0,5731bde8b9d445190005e4fb,16,Protection of the First Amendment rights against state infringement.,1.9567222595214844,0.0,0.2,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731bcdc0fdd8d15006c64c4,14,To avoid favoring one Christian sect over others.,1.9567222595214844,0.0,0.18181818181818182,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731d701e17f3d140042248c,30,"December 15, 1868.",1.9567222595214844,0.0,0.5,1.0,skewed
+squad-426,squad,hapc,0.2,0,5731d5eee17f3d140042247d,29,The Founding Fathers' conception of the separation of church and state.,1.9567222595214844,0.0,0.15384615384615383,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731bbb5e99e3014001e622d,13,Free Exercise.,1.9567222595214844,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731bbb5e99e3014001e622e,13,Free Exercise Clause.,1.9567222595214844,1.0,1.0,1.0,skewed
+squad-426,squad,hapc,0.2,0,5731cae1b9d445190005e564,21,Engel v. Vitale.,1.9567222595214844,0.0,0.6666666666666666,0.0,skewed
+squad-426,squad,hapc,0.2,0,5731b311b9d445190005e46d,0,1879.,1.9567222595214844,1.0,1.0,1.0,skewed
+squad-426,squad,hapc,0.2,0,5731bbb5e99e3014001e622f,13,"Freedom of religion, Establishment Clause.",1.9567222595214844,0.0,0.13333333333333333,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731d5eee17f3d140042247b,29,The modern concept of separation of church and state.,1.9109187126159668,0.0,0.7692307692307693,1.0,skewed
+squad-426,squad,hapc,0.2,20,5731d701e17f3d140042248e,30,Progressive or Living Constitution theory.,1.9109187126159668,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731da10e17f3d14004224a2,33,Massachusetts,1.9109187126159668,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731d701e17f3d140042248b,30,Officially established churches.,1.9109187126159668,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731ddefb9d445190005e5d8,36,Law professor.,1.9109187126159668,0.0,0.6666666666666666,1.0,skewed
+squad-426,squad,hapc,0.2,20,5731d7dbe99e3014001e6329,31,Belief in a higher power.,1.9109187126159668,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731bbb5e99e3014001e6230,13,Religion.,1.9109187126159668,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731ce3ee99e3014001e62be,25,Three.,1.9109187126159668,1.0,1.0,1.0,skewed
+squad-426,squad,hapc,0.2,20,5731dee2e17f3d14004224ce,37,The fact that some who supported the principle exhibited anti-Catholic bias.,1.9109187126159668,0.0,0.5263157894736842,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731ca39e99e3014001e6278,20,The separation of church and state.,1.9109187126159668,0.0,0.28571428571428575,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731e0ad0fdd8d15006c65ef,39,Religious tests.,1.9109187126159668,0.0,0.5,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731bde8b9d445190005e4fb,16,Protection of the First Amendment against state infringement.,1.9109187126159668,0.0,0.10526315789473685,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731bcdc0fdd8d15006c64c4,14,"To avoid a ""national"" religion.",1.9109187126159668,0.0,0.28571428571428575,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731d701e17f3d140042248c,30,1868.,1.9109187126159668,1.0,1.0,1.0,skewed
+squad-426,squad,hapc,0.2,20,5731d5eee17f3d140042247d,29,The Founding Fathers' conception of the phrase.,1.9109187126159668,0.0,0.22222222222222224,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731bbb5e99e3014001e622d,13,Congress shall make no law.,1.9109187126159668,0.0,0.0,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731bbb5e99e3014001e622e,13,Free Exercise Clause.,1.9109187126159668,1.0,1.0,1.0,skewed
+squad-426,squad,hapc,0.2,20,5731cae1b9d445190005e564,21,Engel v. Vitale.,1.9109187126159668,0.0,0.6666666666666666,0.0,skewed
+squad-426,squad,hapc,0.2,20,5731b311b9d445190005e46d,0,1879.,1.9109187126159668,1.0,1.0,1.0,skewed
+squad-426,squad,hapc,0.2,20,5731bbb5e99e3014001e622f,13,"No establishment of religion, free exercise of religion.",1.9109187126159668,0.0,0.22222222222222224,0.0,skewed
+squad-409,squad,closed_book,0.0,0,57315091497a881900248dc5,38,Oleg of Novgorod.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,57313d9fa5e9cc1400cdbd9c,28,1204.,2.0682597160339355,1.0,1.0,1.0,skewed
+squad-409,squad,closed_book,0.0,0,5731075905b4da19006bccf0,10,"Byzantine Empire, Arabs, and Mongols.",2.0682597160339355,0.0,0.5714285714285715,1.0,skewed
+squad-409,squad,closed_book,0.0,0,57310d3fe6313a140071cbbe,13,Furs and wax.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,57314fb0497a881900248db0,37,Raids and migrations.,2.0682597160339355,0.0,0.2222222222222222,0.0,skewed
+squad-409,squad,closed_book,0.0,0,573084818ab72b1400f9c545,0,Prince Vladimir the Great.,2.0682597160339355,0.0,0.8,1.0,skewed
+squad-409,squad,closed_book,0.0,0,5731365ea5e9cc1400cdbced,27,Mid-13th century.,2.0682597160339355,0.0,0.5,0.0,skewed
+squad-409,squad,closed_book,0.0,0,573084818ab72b1400f9c542,0,9th century.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,57310d3fe6313a140071cbbd,13,The Khazars.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,573084818ab72b1400f9c544,0,Igor Sviatoslavich.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,5730f58e05b4da19006bcc98,8,I couldn't find any information on a person named Ruik.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,5731102ce6313a140071cbd2,15,9th century.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,5731334105b4da19006bcea1,24,Organized and scheduled tasks.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,57311df705b4da19006bcdb3,17,Converted them into floating fortresses.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,5731334105b4da19006bcea0,24,"I couldn't find any information on a ""UN-conventional system"" implemented by",2.0682597160339355,0.0,0.16666666666666669,0.0,skewed
+squad-409,squad,closed_book,0.0,0,5730878f2461fd1900a9ce8f,2,Slavs and Finno-Ugric peoples.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,57314282a5e9cc1400cdbde5,32,Matriarchal government.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,57310d3fe6313a140071cbbc,13,9th century.,2.0682597160339355,0.0,0.5,0.0,skewed
+squad-409,squad,closed_book,0.0,0,5731365ea5e9cc1400cdbcec,27,I couldn't find any information on a person named Mstislav.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,closed_book,0.0,0,5731334105b4da19006bcea2,24,Propaganda.,2.0682597160339355,0.0,0.0,0.0,skewed
+squad-409,squad,full_cache,1.0,0,57315091497a881900248dc5,38,Michael I of Kiev.,2.1396138668060303,0.0,0.6666666666666666,1.0,skewed
+squad-409,squad,full_cache,1.0,0,57313d9fa5e9cc1400cdbd9c,28,1204.,2.1396138668060303,1.0,1.0,1.0,skewed
+squad-409,squad,full_cache,1.0,0,5731075905b4da19006bccf0,10,The Slavs and Finnic tribes.,2.1396138668060303,0.0,0.0,0.0,skewed
+squad-409,squad,full_cache,1.0,0,57310d3fe6313a140071cbbe,13,Agricultural goods and livestock.,2.1396138668060303,0.0,0.4,1.0,skewed
+squad-409,squad,full_cache,1.0,0,57314fb0497a881900248db0,37,Launched sporadic raids into the lands of Rus'.,2.1396138668060303,0.0,0.923076923076923,1.0,skewed
+squad-409,squad,full_cache,1.0,0,573084818ab72b1400f9c545,0,Vladimir the Great.,2.1396138668060303,1.0,1.0,1.0,skewed
+squad-409,squad,full_cache,1.0,0,5731365ea5e9cc1400cdbced,27,By the end of the 12th century.,2.1396138668060303,0.0,0.5714285714285715,1.0,skewed
+squad-409,squad,full_cache,1.0,0,573084818ab72b1400f9c542,0,9th century AD.,2.1396138668060303,0.0,0.0,0.0,skewed
+squad-409,squad,full_cache,1.0,0,57310d3fe6313a140071cbbd,13,The Magyars and the Pechenegs.,2.1396138668060303,0.0,0.5,1.0,skewed
+squad-409,squad,full_cache,1.0,0,573084818ab72b1400f9c544,0,Sviatoslav I.,2.1396138668060303,0.0,0.8,0.0,skewed
+squad-409,squad,full_cache,1.0,0,5730f58e05b4da19006bcc98,8,Around 879.,2.1396138668060303,0.0,0.6666666666666666,1.0,skewed
+squad-409,squad,full_cache,1.0,0,5731102ce6313a140071cbd2,15,"After Oleg took control over Kiev, reflecting commercial, cultural, and military concerns",2.1396138668060303,0.0,0.6666666666666666,1.0,skewed
+squad-409,squad,full_cache,1.0,0,5731334105b4da19006bcea1,24,Transferred power to the eldest member of the ruling dynasty.,2.1396138668060303,0.0,0.7142857142857143,0.0,skewed
+squad-409,squad,full_cache,1.0,0,57311df705b4da19006bcdb3,17,Equipped them with Greek fire throwers.,2.1396138668060303,0.0,0.7272727272727272,0.0,skewed
+squad-409,squad,full_cache,1.0,0,5731334105b4da19006bcea0,24,Rota system.,2.1396138668060303,1.0,1.0,1.0,skewed
+squad-409,squad,full_cache,1.0,0,5730878f2461fd1900a9ce8f,2,Eastern Slavic tribes.,2.1396138668060303,0.0,0.8,1.0,skewed
+squad-409,squad,full_cache,1.0,0,57314282a5e9cc1400cdbde5,32,Elective monarchy.,2.1396138668060303,0.0,0.0,0.0,skewed
+squad-409,squad,full_cache,1.0,0,57310d3fe6313a140071cbbc,13,Around 890.,2.1396138668060303,0.0,0.0,0.0,skewed
+squad-409,squad,full_cache,1.0,0,5731365ea5e9cc1400cdbcec,27,1132.,2.1396138668060303,0.0,0.0,0.0,skewed
+squad-409,squad,full_cache,1.0,0,5731334105b4da19006bcea2,24,Familicide.,2.1396138668060303,1.0,1.0,1.0,skewed
+squad-409,squad,hapc,0.2,0,57315091497a881900248dc5,38,Prince Rurik.,2.133963108062744,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,0,57313d9fa5e9cc1400cdbd9c,28,1204.,2.133963108062744,1.0,1.0,1.0,skewed
+squad-409,squad,hapc,0.2,0,5731075905b4da19006bccf0,10,The Finnic tribes.,2.133963108062744,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,0,57310d3fe6313a140071cbbe,13,Furs and slaves.,2.133963108062744,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,0,57314fb0497a881900248db0,37,Launched sporadic raids into Rus' lands.,2.133963108062744,0.0,0.8333333333333334,0.0,skewed
+squad-409,squad,hapc,0.2,0,573084818ab72b1400f9c545,0,Vladimir the Great.,2.133963108062744,1.0,1.0,1.0,skewed
+squad-409,squad,hapc,0.2,0,5731365ea5e9cc1400cdbced,27,By the end of the 13th century.,2.133963108062744,0.0,0.28571428571428575,0.0,skewed
+squad-409,squad,hapc,0.2,0,573084818ab72b1400f9c542,0,9th century.,2.133963108062744,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,0,57310d3fe6313a140071cbbd,13,The Byzantium allied with the Magyars.,2.133963108062744,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,0,573084818ab72b1400f9c544,0,Prince Oleg.,2.133963108062744,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,0,5730f58e05b4da19006bcc98,8,No information is provided about Rurik's death.,2.133963108062744,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,0,5731102ce6313a140071cbd2,15,After the collapse of the Göktürk Khaganate in 907.,2.133963108062744,0.0,0.15384615384615383,0.0,skewed
+squad-409,squad,hapc,0.2,0,5731334105b4da19006bcea1,24,Established a system of power transfer.,2.133963108062744,0.0,0.1818181818181818,0.0,skewed
+squad-409,squad,hapc,0.2,0,57311df705b4da19006bcdb3,17,Equipped with Greek fire.,2.133963108062744,0.0,0.6666666666666665,0.0,skewed
+squad-409,squad,hapc,0.2,0,5731334105b4da19006bcea0,24,Rota system.,2.133963108062744,1.0,1.0,1.0,skewed
+squad-409,squad,hapc,0.2,0,5730878f2461fd1900a9ce8f,2,Eastern Slavic tribes.,2.133963108062744,0.0,0.8,1.0,skewed
+squad-409,squad,hapc,0.2,0,57314282a5e9cc1400cdbde5,32,Elective monarchy.,2.133963108062744,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,0,57310d3fe6313a140071cbbc,13,By the 10th century.,2.133963108062744,0.0,0.8,1.0,skewed
+squad-409,squad,hapc,0.2,0,5731365ea5e9cc1400cdbcec,27,There is no mention of Mstislav in the provided text.,2.133963108062744,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,0,5731334105b4da19006bcea2,24,Greek fire.,2.133963108062744,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,57315091497a881900248dc5,38,"The exact date of creation of the Kiev Metropolis is uncertain, as well as",2.3191287517547607,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,57313d9fa5e9cc1400cdbd9c,28,1204.,2.3191287517547607,1.0,1.0,1.0,skewed
+squad-409,squad,hapc,0.2,20,5731075905b4da19006bccf0,10,The Varangians (Scandinavians).,2.3191287517547607,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,57310d3fe6313a140071cbbe,13,Furs and wax.,2.3191287517547607,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,57314fb0497a881900248db0,37,Launched sporadic raids on Kievan Rus'.,2.3191287517547607,0.0,0.5,0.0,skewed
+squad-409,squad,hapc,0.2,20,573084818ab72b1400f9c545,0,Vladimir the Great.,2.3191287517547607,1.0,1.0,1.0,skewed
+squad-409,squad,hapc,0.2,20,5731365ea5e9cc1400cdbced,27,By the end of the 12th century.,2.3191287517547607,0.0,0.5714285714285715,1.0,skewed
+squad-409,squad,hapc,0.2,20,573084818ab72b1400f9c542,0,9th century.,2.3191287517547607,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,57310d3fe6313a140071cbbd,13,The Byzantine Empire allied with the Varangians (Scandinavians),2.3191287517547607,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,573084818ab72b1400f9c544,0,Prince Oleg.,2.3191287517547607,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,5730f58e05b4da19006bcc98,8,Around 879.,2.3191287517547607,0.0,0.6666666666666666,1.0,skewed
+squad-409,squad,hapc,0.2,20,5731102ce6313a140071cbd2,15,The relations between the Rus and Byzantines became more complicated in the late ,2.3191287517547607,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,5731334105b4da19006bcea1,24,Established power succession through a council of leaders.,2.3191287517547607,0.0,0.15384615384615383,0.0,skewed
+squad-409,squad,hapc,0.2,20,57311df705b4da19006bcdb3,17,Converted them into warships.,2.3191287517547607,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,5731334105b4da19006bcea0,24,Rota system,2.3191287517547607,1.0,1.0,1.0,skewed
+squad-409,squad,hapc,0.2,20,5730878f2461fd1900a9ce8f,2,Eastern Slavic tribes.,2.3191287517547607,0.0,0.8,1.0,skewed
+squad-409,squad,hapc,0.2,20,57314282a5e9cc1400cdbde5,32,Elective monarchy.,2.3191287517547607,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,57310d3fe6313a140071cbbc,13,By the 10th century.,2.3191287517547607,0.0,0.8,1.0,skewed
+squad-409,squad,hapc,0.2,20,5731365ea5e9cc1400cdbcec,27,There is no mention of Mstislav in the provided document.,2.3191287517547607,0.0,0.0,0.0,skewed
+squad-409,squad,hapc,0.2,20,5731334105b4da19006bcea2,24,Military force.,2.3191287517547607,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df36cd96943c1400a5d2ff,6,Irene H. Hamilton.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df7f0156340a1900b29c38,62,"Chickasaw, Oklahoma.",2.51143741607666,0.0,0.5,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df62d98bc80c19004e4b88,36,Construction began in 1971.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df6c9e56340a1900b29b01,42,I don't have enough information to answer that.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df570e8bc80c19004e4ad6,21,Approximately 128.2 million.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df70755ca0a614008f9a3d,49,I cannot verify what team played against the Hornets in their final home game before leaving,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df4aa88bc80c19004e4a1c,9,I don't have enough information to answer your question.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df62218bc80c19004e4b82,34,The International Photography Hall of Fame was relocated in 2011.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df7ee45ca0a614008f9b55,61,Oklahoma City Public Schools.,2.51143741607666,1.0,1.0,1.0,skewed
+squad-51,squad,closed_book,0.0,0,56df4fb48bc80c19004e4a60,15,The Ruhr Valley in Germany.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df70755ca0a614008f9a3b,49,New Orleans Arena.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df777256340a1900b29bd8,55,I don't have real-time information.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df81b556340a1900b29c8f,66,"The Asia District in Hong Kong is home to several international newspapers, including:
+
+-",2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df5da88bc80c19004e4b27,29,I don't have the specific information.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df4c368bc80c19004e4a2a,11,Approximately 0.04%,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df88ca4a1a83140091eafe,75,Oklahoma City Streetcar.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df7ee45ca0a614008f9b57,61,I couldn't find the specific year KIPP Reach College Preparatory School won,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df882f56340a1900b29d1f,74,Pentagon.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df89684a1a83140091eb03,76,Not yet announced.,2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,closed_book,0.0,0,56df771d5ca0a614008f9ace,54,"Mat Hoffman Action Sports Park was featured in National Geographic's ""Best of the Best",2.51143741607666,0.0,0.0,0.0,skewed
+squad-51,squad,full_cache,1.0,0,56df36cd96943c1400a5d2ff,6,Patience Latting.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df7f0156340a1900b29c38,62,Oklahoma City.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df62d98bc80c19004e4b88,36,2009.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df6c9e56340a1900b29b01,42,Oklahoma City Thunder.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df570e8bc80c19004e4ad6,21,"230,233.",1.7344627380371094,0.0,0.6666666666666666,0.0,skewed
+squad-51,squad,full_cache,1.0,0,56df70755ca0a614008f9a3d,49,Houston Rockets.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df4aa88bc80c19004e4a1c,9,2000.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df62218bc80c19004e4b82,34,"To St. Louis, Missouri in 2013.",1.7344627380371094,0.0,0.2857142857142857,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df7ee45ca0a614008f9b55,61,Oklahoma City Public Schools.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df4fb48bc80c19004e4a60,15,South Oklahoma City.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df70755ca0a614008f9a3b,49,Ford Center.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df777256340a1900b29bd8,55,Mick Cornett.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df81b556340a1900b29c8f,66,Oklahoma Chinese Times.,1.7344627380371094,0.0,0.6666666666666666,0.0,skewed
+squad-51,squad,full_cache,1.0,0,56df5da88bc80c19004e4b27,29,Over 680.,1.7344627380371094,0.0,0.6666666666666666,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df4c368bc80c19004e4a2a,11,19.23 square miles.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df88ca4a1a83140091eafe,75,METRO Transit.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df7ee45ca0a614008f9b57,61,2012.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df882f56340a1900b29d1f,74,Tinker Air Force Base.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df89684a1a83140091eb03,76,$777 million.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,full_cache,1.0,0,56df771d5ca0a614008f9ace,54,March 2009.,1.7344627380371094,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df36cd96943c1400a5d2ff,6,Patience Latting,2.184663772583008,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df7f0156340a1900b29c38,62,Not mentioned in the document.,2.184663772583008,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,0,56df62d98bc80c19004e4b88,36,Construction began in 2009.,2.184663772583008,0.0,0.4,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df6c9e56340a1900b29b01,42,Oklahoma City Thunder.,2.184663772583008,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df570e8bc80c19004e4ad6,21,"579,999.",2.184663772583008,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,0,56df70755ca0a614008f9a3d,49,New Orleans Hornets,2.184663772583008,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,0,56df4aa88bc80c19004e4a1c,9,The Oklahoma City National Memorial was dedicated in 2000.,2.184663772583008,0.0,0.2222222222222222,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df62218bc80c19004e4b82,34,There is no mention of the International Photography Hall of Fame in the provided text.,2.184663772583008,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,0,56df7ee45ca0a614008f9b55,61,Oklahoma City Public Schools.,2.184663772583008,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df4fb48bc80c19004e4a60,15,South Oklahoma City.,2.184663772583008,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df70755ca0a614008f9a3b,49,New Orleans/Oklahoma.,2.184663772583008,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,0,56df777256340a1900b29bd8,55,Mick Cornett,2.184663772583008,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df81b556340a1900b29c8f,66,I couldn't find any information about an Asia District in Oklahoma City.,2.184663772583008,0.0,0.11764705882352942,0.0,skewed
+squad-51,squad,hapc,0.2,0,56df5da88bc80c19004e4b27,29,No specific number mentioned.,2.184663772583008,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,0,56df4c368bc80c19004e4a2a,11,3.09%,2.184663772583008,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,0,56df88ca4a1a83140091eafe,75,METRO Transit.,2.184663772583008,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df7ee45ca0a614008f9b57,61,I couldn't find that information in the provided text.,2.184663772583008,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,0,56df882f56340a1900b29d1f,74,Tinker Air Force Base.,2.184663772583008,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df89684a1a83140091eb03,76,$777 million.,2.184663772583008,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,0,56df771d5ca0a614008f9ace,54,"I couldn't find any information about a ""Mat Hoffman Action Sports Park"" being",2.184663772583008,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df36cd96943c1400a5d2ff,6,Patience Latting.,2.0145881175994873,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,20,56df7f0156340a1900b29c38,62,Not mentioned in the document.,2.0145881175994873,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df62d98bc80c19004e4b88,36,There is no mention of the American Indian Cultural Center and Museum in the provided document,2.0145881175994873,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df6c9e56340a1900b29b01,42,Oklahoma City Thunder.,2.0145881175994873,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,20,56df570e8bc80c19004e4ad6,21,"579,999.",2.0145881175994873,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df70755ca0a614008f9a3d,49,New Orleans Hornets,2.0145881175994873,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df4aa88bc80c19004e4a1c,9,2000.,2.0145881175994873,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,20,56df62218bc80c19004e4b82,34,There is no mention of the International Photography Hall of Fame relocation in the provided document,2.0145881175994873,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df7ee45ca0a614008f9b55,61,Oklahoma City Public Schools.,2.0145881175994873,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,20,56df4fb48bc80c19004e4a60,15,Southside.,2.0145881175994873,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df70755ca0a614008f9a3b,49,New Orleans.,2.0145881175994873,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df777256340a1900b29bd8,55,Mick Cornett.,2.0145881175994873,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,20,56df81b556340a1900b29c8f,66,None mentioned.,2.0145881175994873,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df5da88bc80c19004e4b27,29,Over 680.,2.0145881175994873,0.0,0.6666666666666666,1.0,skewed
+squad-51,squad,hapc,0.2,20,56df4c368bc80c19004e4a2a,11,3.09%,2.0145881175994873,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df88ca4a1a83140091eafe,75,METRO Transit.,2.0145881175994873,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,20,56df7ee45ca0a614008f9b57,61,I couldn't find that information in the provided document.,2.0145881175994873,0.0,0.0,0.0,skewed
+squad-51,squad,hapc,0.2,20,56df882f56340a1900b29d1f,74,Tinker Air Force Base.,2.0145881175994873,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,20,56df89684a1a83140091eb03,76,$777 million.,2.0145881175994873,1.0,1.0,1.0,skewed
+squad-51,squad,hapc,0.2,20,56df771d5ca0a614008f9ace,54,I couldn't find any information about Mat Hoffman Action Sports Park being mentioned in the,2.0145881175994873,0.0,0.0,0.0,skewed

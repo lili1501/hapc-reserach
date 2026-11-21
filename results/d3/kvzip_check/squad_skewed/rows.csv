@@ -1,0 +1,1001 @@
+doc,source,method,keep,n_history,qid,region,prediction,seconds,em,f1,correct,stream
+squad-125,squad,closed_book,0.0,0,57099000200fba1400368193,21,Washington D.C.,1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57097f32ed30961900e84222,1,JTA (Jewish Telegraphic Agency),1.7340137958526611,0.0,0.4,1.0,skewed
+squad-125,squad,closed_book,0.0,0,57098af9ed30961900e842cd,11,The ultimate expression of Jewish law and tradition.,1.7340137958526611,0.0,0.2,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57098503200fba140036811e,7,Their bedrooms.,1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57097f32ed30961900e84225,1,I couldn't find the specific information about the current spiritual leader of Temple Israel Community,1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57098dc3ed30961900e842fd,17,Late 18th to early 19th centuries.,1.7340137958526611,0.0,0.4444444444444444,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57098af9ed30961900e842cf,11,The Torah and 613 commandments.,1.7340137958526611,0.0,0.0,1.0,skewed
+squad-125,squad,closed_book,0.0,0,570981cd200fba14003680d8,4,Shulchan Aruch.,1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57097f32ed30961900e84224,1,"""White supremacy ideology""",1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57098af9ed30961900e842ce,11,Mount Sinai.,1.7340137958526611,1.0,1.0,1.0,skewed
+squad-125,squad,closed_book,0.0,0,570980f2200fba14003680c1,3,"Conservative headscarves, long sleeves, and modest skirts or pants.",1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,570987baed30961900e8429d,9,Socially unacceptable or taboo.,1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,570990a2200fba14003681a5,23,Cultural variations.,1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57098ca3ed30961900e842d8,13,"Declining, around 20-30%.",1.7340137958526611,0.0,0.0,1.0,skewed
+squad-125,squad,closed_book,0.0,0,5709806e200fba14003680a9,2,Traditional values and customs.,1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57098ca3ed30961900e842d7,13,Lower than the general US population.,1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57098fc7ed30961900e84321,20,"""Kara'im"" or ""heretical movements"".",1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57098875200fba1400368157,10,Women's participation in public life.,1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,57098af9ed30961900e842d0,11,The Ten Commandments.,1.7340137958526611,0.0,0.0,0.0,skewed
+squad-125,squad,closed_book,0.0,0,5709909ded30961900e84333,22,Conservative or Traditional.,1.7340137958526611,0.0,0.5,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57099000200fba1400368193,21,New Jersey.,1.6239871978759766,1.0,1.0,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57097f32ed30961900e84222,1,"JTA, the global Jewish news service.",1.6239871978759766,0.0,0.33333333333333337,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57098af9ed30961900e842cd,11,"The ""will of God"", either directly or as closely to directly as possible.",1.6239871978759766,0.0,0.4,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57098503200fba140036811e,7,Yeshiva.,1.6239871978759766,1.0,1.0,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57097f32ed30961900e84225,1,Rabbi Shammai Engelmayer.,1.6239871978759766,1.0,1.0,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57098dc3ed30961900e842fd,17,In the late 18th or early 19th century.,1.6239871978759766,0.0,0.6,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57098af9ed30961900e842cf,11,Thirteen.,1.6239871978759766,0.0,0.0,0.0,skewed
+squad-125,squad,full_cache,1.0,0,570981cd200fba14003680d8,4,Sinaitic law.,1.6239871978759766,1.0,1.0,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57097f32ed30961900e84224,1,"""Ultra-Orthodox""",1.6239871978759766,1.0,1.0,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57098af9ed30961900e842ce,11,On Mount Sinai.,1.6239871978759766,0.0,0.8,1.0,skewed
+squad-125,squad,full_cache,1.0,0,570980f2200fba14003680c1,3,Most of their skin covered.,1.6239871978759766,0.0,0.33333333333333337,1.0,skewed
+squad-125,squad,full_cache,1.0,0,570987baed30961900e8429d,9,A deliberate rejection of Judaism.,1.6239871978759766,0.0,0.8571428571428571,1.0,skewed
+squad-125,squad,full_cache,1.0,0,570990a2200fba14003681a5,23,Minhag.,1.6239871978759766,1.0,1.0,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57098ca3ed30961900e842d8,13,About 2%.,1.6239871978759766,0.0,0.6666666666666666,1.0,skewed
+squad-125,squad,full_cache,1.0,0,5709806e200fba14003680a9,2,Halakha.,1.6239871978759766,0.0,0.0,0.0,skewed
+squad-125,squad,full_cache,1.0,0,57098ca3ed30961900e842d7,13,About 4.1 children per family.,1.6239871978759766,0.0,0.5714285714285715,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57098fc7ed30961900e84321,20,"""Unacceptable deviations from authentic Judaism.""",1.6239871978759766,0.0,0.33333333333333337,1.0,skewed
+squad-125,squad,full_cache,1.0,0,57098875200fba1400368157,10,Interpretation of traditional halakhic concepts.,1.6239871978759766,0.0,0.0,0.0,skewed
+squad-125,squad,full_cache,1.0,0,57098af9ed30961900e842d0,11,The Oral Law.,1.6239871978759766,1.0,1.0,1.0,skewed
+squad-125,squad,full_cache,1.0,0,5709909ded30961900e84333,22,Most Jews consider Modern Orthodoxy traditional today.,1.6239871978759766,0.0,0.25,1.0,skewed
+squad-125,squad,expected_attention,0.1,0,57099000200fba1400368193,21,Israel.,2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57097f32ed30961900e84222,1,Jewish News Wire,2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57098af9ed30961900e842cd,11,"The ""will of God"" or ""Divine law"".",2.06345796585083,0.0,0.6666666666666666,1.0,skewed
+squad-125,squad,expected_attention,0.1,0,57098503200fba140036811e,7,Talmud study.,2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57097f32ed30961900e84225,1,The Rabbi.,2.06345796585083,0.0,0.5,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57098dc3ed30961900e842fd,17,Haskalah (18th century).,2.06345796585083,0.0,0.3333333333333333,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57098af9ed30961900e842cf,11,"""Written and Oral Law.""",2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,570981cd200fba14003680d8,4,The Torah.,2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57097f32ed30961900e84224,1,"""Haredi""",2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57098af9ed30961900e842ce,11,On Mount Sinai.,2.06345796585083,0.0,0.8,1.0,skewed
+squad-125,squad,expected_attention,0.1,0,570980f2200fba14003680c1,3,"Modest, long-sleeved, and covered clothing.",2.06345796585083,0.0,0.33333333333333337,1.0,skewed
+squad-125,squad,expected_attention,0.1,0,570987baed30961900e8429d,9,A threat to Jewish identity and tradition.,2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,570990a2200fba14003681a5,23,Regional variations in Orthodox practices.,2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57098ca3ed30961900e842d8,13,Less than 1%.,2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,5709806e200fba14003680a9,2,Orthodox Jewish law.,2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57098ca3ed30961900e842d7,13,Lower than the general population.,2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57098fc7ed30961900e84321,20,"""Unacceptable deviations from authentic Judaism.""",2.06345796585083,0.0,0.33333333333333337,1.0,skewed
+squad-125,squad,expected_attention,0.1,0,57098875200fba1400368157,10,Haredi vs Modern Orthodox: Haredi vs Modern Orthodox disagreement lies in,2.06345796585083,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.1,0,57098af9ed30961900e842d0,11,The Oral Law.,2.06345796585083,1.0,1.0,1.0,skewed
+squad-125,squad,expected_attention,0.1,0,5709909ded30961900e84333,22,"""Traditional and observant.""",2.06345796585083,0.0,0.5,1.0,skewed
+squad-125,squad,expected_attention,0.2,0,57099000200fba1400368193,21,Israel.,1.922034502029419,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,57097f32ed30961900e84222,1,Jewish News Wire,1.922034502029419,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,57098af9ed30961900e842cd,11,"The ""will of God""",1.922034502029419,1.0,1.0,1.0,skewed
+squad-125,squad,expected_attention,0.2,0,57098503200fba140036811e,7,Talmudic studies.,1.922034502029419,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,57097f32ed30961900e84225,1,The Rabbi.,1.922034502029419,0.0,0.5,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,57098dc3ed30961900e842fd,17,"In the 18th century, during the Haskalah movement.",1.922034502029419,0.0,0.2222222222222222,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,57098af9ed30961900e842cf,11,"""Written and Oral Torah.""",1.922034502029419,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,570981cd200fba14003680d8,4,The Torah.,1.922034502029419,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,57097f32ed30961900e84224,1,Ultra-Orthodox or Haredi.,1.922034502029419,0.0,0.5,1.0,skewed
+squad-125,squad,expected_attention,0.2,0,57098af9ed30961900e842ce,11,On Mount Sinai.,1.922034502029419,0.0,0.8,1.0,skewed
+squad-125,squad,expected_attention,0.2,0,570980f2200fba14003680c1,3,"Long, modest dresses and head coverings.",1.922034502029419,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,570987baed30961900e8429d,9,Forbidden or unacceptable.,1.922034502029419,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,570990a2200fba14003681a5,23,Minhag.,1.922034502029419,1.0,1.0,1.0,skewed
+squad-125,squad,expected_attention,0.2,0,57098ca3ed30961900e842d8,13,"""Practically non-existent.""",1.922034502029419,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,5709806e200fba14003680a9,2,Halakha (Jewish law),1.922034502029419,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,57098ca3ed30961900e842d7,13,Low.,1.922034502029419,0.0,0.0,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,57098fc7ed30961900e84321,20,"""Unacceptable deviations from authentic Judaism.""",1.922034502029419,0.0,0.33333333333333337,1.0,skewed
+squad-125,squad,expected_attention,0.2,0,57098875200fba1400368157,10,Interpretation of halakha in modern society.,1.922034502029419,0.0,0.2857142857142857,1.0,skewed
+squad-125,squad,expected_attention,0.2,0,57098af9ed30961900e842d0,11,The Oral Torah.,1.922034502029419,0.0,0.5,0.0,skewed
+squad-125,squad,expected_attention,0.2,0,5709909ded30961900e84333,22,"""Traditional and modern expression of Orthodox Judaism.""",1.922034502029419,0.0,0.25,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57099000200fba1400368193,21,New Jersey.,4.933706283569336,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57097f32ed30961900e84222,1,JTA (Jewish Telegraphic Agency),4.933706283569336,0.0,0.4,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57098af9ed30961900e842cd,11,The will of God.,4.933706283569336,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57098503200fba140036811e,7,Yeshiva.,4.933706283569336,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57097f32ed30961900e84225,1,Rabbi Shammai Engelmayer.,4.933706283569336,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57098dc3ed30961900e842fd,17,In the 18th or 19th century.,4.933706283569336,0.0,0.5,0.0,skewed
+squad-125,squad,kvzip,0.1,0,57098af9ed30961900e842cf,11,13,4.933706283569336,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.1,0,570981cd200fba14003680d8,4,Halakha,4.933706283569336,0.0,0.0,0.0,skewed
+squad-125,squad,kvzip,0.1,0,57097f32ed30961900e84224,1,"""Ultra-Orthodox""",4.933706283569336,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57098af9ed30961900e842ce,11,On Mount Sinai.,4.933706283569336,0.0,0.8,1.0,skewed
+squad-125,squad,kvzip,0.1,0,570980f2200fba14003680c1,3,"Modestly, with head coverings and long sleeves.",4.933706283569336,0.0,0.0,0.0,skewed
+squad-125,squad,kvzip,0.1,0,570987baed30961900e8429d,9,A deliberate rejection of Judaism.,4.933706283569336,0.0,0.8571428571428571,1.0,skewed
+squad-125,squad,kvzip,0.1,0,570990a2200fba14003681a5,23,Minhag.,4.933706283569336,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57098ca3ed30961900e842d8,13,About 2%.,4.933706283569336,0.0,0.6666666666666666,1.0,skewed
+squad-125,squad,kvzip,0.1,0,5709806e200fba14003680a9,2,Traditional Jewish values and practices.,4.933706283569336,0.0,0.0,0.0,skewed
+squad-125,squad,kvzip,0.1,0,57098ca3ed30961900e842d7,13,About 4.1 children per family.,4.933706283569336,0.0,0.5714285714285715,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57098fc7ed30961900e84321,20,Unacceptable deviations from authentic Judaism.,4.933706283569336,0.0,0.33333333333333337,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57098875200fba1400368157,10,The extent and circumstances of applying halakha in modern society.,4.933706283569336,0.0,0.19999999999999998,1.0,skewed
+squad-125,squad,kvzip,0.1,0,57098af9ed30961900e842d0,11,The Oral Law.,4.933706283569336,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.1,0,5709909ded30961900e84333,22,A traditional expression of Judaism.,4.933706283569336,0.0,0.4,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57099000200fba1400368193,21,New Jersey.,4.533110618591309,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57097f32ed30961900e84222,1,JTA (Jewish Telegraphic Agency),4.533110618591309,0.0,0.4,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57098af9ed30961900e842cd,11,The will of God.,4.533110618591309,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57098503200fba140036811e,7,Yeshiva.,4.533110618591309,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57097f32ed30961900e84225,1,Rabbi Shammai Engelmayer.,4.533110618591309,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57098dc3ed30961900e842fd,17,In the late 18th or early 19th century.,4.533110618591309,0.0,0.6,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57098af9ed30961900e842cf,11,13,4.533110618591309,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.2,0,570981cd200fba14003680d8,4,Sinaitic law.,4.533110618591309,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57097f32ed30961900e84224,1,"""Ultra-Orthodox""",4.533110618591309,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57098af9ed30961900e842ce,11,On Mount Sinai.,4.533110618591309,0.0,0.8,1.0,skewed
+squad-125,squad,kvzip,0.2,0,570980f2200fba14003680c1,3,"Mostly with a scarf, hat, bandana, beret, snood",4.533110618591309,0.0,0.0,0.0,skewed
+squad-125,squad,kvzip,0.2,0,570987baed30961900e8429d,9,A deliberate rejection of Judaism.,4.533110618591309,0.0,0.8571428571428571,1.0,skewed
+squad-125,squad,kvzip,0.2,0,570990a2200fba14003681a5,23,Minhag.,4.533110618591309,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57098ca3ed30961900e842d8,13,2%,4.533110618591309,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.2,0,5709806e200fba14003680a9,2,Orthodox Jewish law.,4.533110618591309,0.0,0.0,0.0,skewed
+squad-125,squad,kvzip,0.2,0,57098ca3ed30961900e842d7,13,About 4.1 children per family.,4.533110618591309,0.0,0.5714285714285715,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57098fc7ed30961900e84321,20,Heretical.,4.533110618591309,0.0,0.0,0.0,skewed
+squad-125,squad,kvzip,0.2,0,57098875200fba1400368157,10,The extent and circumstances of applying halakha in modern life.,4.533110618591309,0.0,0.19999999999999998,1.0,skewed
+squad-125,squad,kvzip,0.2,0,57098af9ed30961900e842d0,11,The Oral Law.,4.533110618591309,1.0,1.0,1.0,skewed
+squad-125,squad,kvzip,0.2,0,5709909ded30961900e84333,22,Most Jews consider Modern Orthodoxy traditional today.,4.533110618591309,0.0,0.25,1.0,skewed
+squad-125,squad,hapc,0.1,0,57099000200fba1400368193,21,New Jersey.,1.386096477508545,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.1,0,57097f32ed30961900e84222,1,JTA (Jewish Telegraphic Agency),1.386096477508545,0.0,0.4,1.0,skewed
+squad-125,squad,hapc,0.1,0,57098af9ed30961900e842cd,11,The ultimate expression of Jewish tradition and law.,1.386096477508545,0.0,0.2,0.0,skewed
+squad-125,squad,hapc,0.1,0,57098503200fba140036811e,7,Torah study.,1.386096477508545,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,0,57097f32ed30961900e84225,1,I don't have that information.,1.386096477508545,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,0,57098dc3ed30961900e842fd,17,In the 18th century.,1.386096477508545,0.0,0.3333333333333333,0.0,skewed
+squad-125,squad,hapc,0.1,0,57098af9ed30961900e842cf,11,The Torah and the Oral Tradition.,1.386096477508545,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,0,570981cd200fba14003680d8,4,The Torah.,1.386096477508545,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,0,57097f32ed30961900e84224,1,"""Orthodox""",1.386096477508545,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,0,57098af9ed30961900e842ce,11,Mount Sinai,1.386096477508545,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.1,0,570980f2200fba14003680c1,3,"Covered, modestly.",1.386096477508545,0.0,0.6666666666666666,1.0,skewed
+squad-125,squad,hapc,0.1,0,570987baed30961900e8429d,9,A rejection of Judaism.,1.386096477508545,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.1,0,570990a2200fba14003681a5,23,Regional minhag.,1.386096477508545,0.0,0.6666666666666666,1.0,skewed
+squad-125,squad,hapc,0.1,0,57098ca3ed30961900e842d8,13,Less than 1%.,1.386096477508545,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,0,5709806e200fba14003680a9,2,Halakha,1.386096477508545,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,0,57098ca3ed30961900e842d7,13,4.1,1.386096477508545,0.0,0.6666666666666666,0.0,skewed
+squad-125,squad,hapc,0.1,0,57098fc7ed30961900e84321,20,"""Deviations from authentic Judaism""",1.386096477508545,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,0,57098875200fba1400368157,10,The application of secular knowledge.,1.386096477508545,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,0,57098af9ed30961900e842d0,11,The Oral Torah.,1.386096477508545,0.0,0.5,0.0,skewed
+squad-125,squad,hapc,0.1,0,5709909ded30961900e84333,22,Strict adherence to tradition.,1.386096477508545,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,0,57099000200fba1400368193,21,New Jersey.,1.5357015132904053,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,0,57097f32ed30961900e84222,1,JTA,1.5357015132904053,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,0,57098af9ed30961900e842cd,11,The divine will of God.,1.5357015132904053,0.0,0.8571428571428571,1.0,skewed
+squad-125,squad,hapc,0.2,0,57098503200fba140036811e,7,Torah study.,1.5357015132904053,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,0,57097f32ed30961900e84225,1,I couldn't find any information about a Temple Israel Community Center.,1.5357015132904053,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,0,57098dc3ed30961900e842fd,17,In the 18th century.,1.5357015132904053,0.0,0.3333333333333333,0.0,skewed
+squad-125,squad,hapc,0.2,0,57098af9ed30961900e842cf,11,The Torah and the Oral Law.,1.5357015132904053,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,0,570981cd200fba14003680d8,4,The Torah.,1.5357015132904053,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,0,57097f32ed30961900e84224,1,Ultra-Orthodox.,1.5357015132904053,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,0,57098af9ed30961900e842ce,11,On Mount Sinai.,1.5357015132904053,0.0,0.8,1.0,skewed
+squad-125,squad,hapc,0.2,0,570980f2200fba14003680c1,3,Keeping their skin and hair covered.,1.5357015132904053,0.0,0.2857142857142857,1.0,skewed
+squad-125,squad,hapc,0.2,0,570987baed30961900e8429d,9,A rejection of Judaism.,1.5357015132904053,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,0,570990a2200fba14003681a5,23,Regional practices.,1.5357015132904053,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,0,57098ca3ed30961900e842d8,13,Practically non-existent.,1.5357015132904053,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,0,5709806e200fba14003680a9,2,Halakha,1.5357015132904053,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,0,57098ca3ed30961900e842d7,13,4.1,1.5357015132904053,0.0,0.6666666666666666,0.0,skewed
+squad-125,squad,hapc,0.2,0,57098fc7ed30961900e84321,20,"""Unacceptable deviations""",1.5357015132904053,0.0,0.6666666666666666,1.0,skewed
+squad-125,squad,hapc,0.2,0,57098875200fba1400368157,10,The application of Halakha in modern society.,1.5357015132904053,0.0,0.2857142857142857,1.0,skewed
+squad-125,squad,hapc,0.2,0,57098af9ed30961900e842d0,11,The Oral Law.,1.5357015132904053,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,0,5709909ded30961900e84333,22,"Most Jews consider modern orthodoxy today to be a ""self-identification"" rather",1.5357015132904053,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,57099000200fba1400368193,21,New Jersey.,1.5299382209777832,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.1,20,57097f32ed30961900e84222,1,The Jewish Telegraphic Agency (JTA).,1.5299382209777832,0.0,0.4,1.0,skewed
+squad-125,squad,hapc,0.1,20,57098af9ed30961900e842cd,11,The divine law.,1.5299382209777832,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,57098503200fba140036811e,7,Upsherin,1.5299382209777832,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,57097f32ed30961900e84225,1,Rabbi Shammai Engelman,1.5299382209777832,0.0,0.6666666666666666,0.0,skewed
+squad-125,squad,hapc,0.1,20,57098dc3ed30961900e842fd,17,In the late 18th century.,1.5299382209777832,0.0,0.28571428571428575,0.0,skewed
+squad-125,squad,hapc,0.1,20,57098af9ed30961900e842cf,11,The written and oral Torah.,1.5299382209777832,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,570981cd200fba14003680d8,4,The Torah.,1.5299382209777832,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,57097f32ed30961900e84224,1,Ultra-Orthodox.,1.5299382209777832,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.1,20,57098af9ed30961900e842ce,11,On Mount Sinai.,1.5299382209777832,0.0,0.8,1.0,skewed
+squad-125,squad,hapc,0.1,20,570980f2200fba14003680c1,3,Orthodox women cover their hair and dress modestly.,1.5299382209777832,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,570987baed30961900e8429d,9,Deliberate rejection of Jewish identity.,1.5299382209777832,0.0,0.5,0.0,skewed
+squad-125,squad,hapc,0.1,20,570990a2200fba14003681a5,23,Regional variations in Orthodox practices.,1.5299382209777832,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,57098ca3ed30961900e842d8,13,Practically non-existent.,1.5299382209777832,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,5709806e200fba14003680a9,2,Halakha,1.5299382209777832,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,57098ca3ed30961900e842d7,13,Low,1.5299382209777832,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,57098fc7ed30961900e84321,20,"""Deviations from the Torah""",1.5299382209777832,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.1,20,57098875200fba1400368157,10,The application of halakha in the modern world.,1.5299382209777832,0.0,0.2857142857142857,1.0,skewed
+squad-125,squad,hapc,0.1,20,57098af9ed30961900e842d0,11,The Oral Law.,1.5299382209777832,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.1,20,5709909ded30961900e84333,22,A modern expression of traditional Judaism.,1.5299382209777832,0.0,0.33333333333333337,1.0,skewed
+squad-125,squad,hapc,0.2,20,57099000200fba1400368193,21,New Jersey.,1.6939139366149902,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,20,57097f32ed30961900e84222,1,JTA,1.6939139366149902,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,20,57098af9ed30961900e842cd,11,"The ""will of God""",1.6939139366149902,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,20,57098503200fba140036811e,7,Yeshiva.,1.6939139366149902,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,20,57097f32ed30961900e84225,1,Rabbi Shammai Engelmayer,1.6939139366149902,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,20,57098dc3ed30961900e842fd,17,In the 18th century.,1.6939139366149902,0.0,0.3333333333333333,0.0,skewed
+squad-125,squad,hapc,0.2,20,57098af9ed30961900e842cf,11,13,1.6939139366149902,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,20,570981cd200fba14003680d8,4,Halakha,1.6939139366149902,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,20,57097f32ed30961900e84224,1,Ultra-Orthodox.,1.6939139366149902,1.0,1.0,1.0,skewed
+squad-125,squad,hapc,0.2,20,57098af9ed30961900e842ce,11,On Mount Sinai.,1.6939139366149902,0.0,0.8,1.0,skewed
+squad-125,squad,hapc,0.2,20,570980f2200fba14003680c1,3,Keeping most of their skin covered.,1.6939139366149902,0.0,0.2857142857142857,1.0,skewed
+squad-125,squad,hapc,0.2,20,570987baed30961900e8429d,9,Deliberate rejection of Judaism.,1.6939139366149902,0.0,0.8571428571428571,1.0,skewed
+squad-125,squad,hapc,0.2,20,570990a2200fba14003681a5,23,Regional variations in Orthodox practices.,1.6939139366149902,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,20,57098ca3ed30961900e842d8,13,About 2%.,1.6939139366149902,0.0,0.6666666666666666,1.0,skewed
+squad-125,squad,hapc,0.2,20,5709806e200fba14003680a9,2,Halakha,1.6939139366149902,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,20,57098ca3ed30961900e842d7,13,About 4.1 children per family.,1.6939139366149902,0.0,0.5714285714285715,1.0,skewed
+squad-125,squad,hapc,0.2,20,57098fc7ed30961900e84321,20,"""Unacceptable deviations""",1.6939139366149902,0.0,0.6666666666666666,1.0,skewed
+squad-125,squad,hapc,0.2,20,57098875200fba1400368157,10,The application of Halakha in modern society.,1.6939139366149902,0.0,0.2857142857142857,1.0,skewed
+squad-125,squad,hapc,0.2,20,57098af9ed30961900e842d0,11,Halakha,1.6939139366149902,0.0,0.0,0.0,skewed
+squad-125,squad,hapc,0.2,20,5709909ded30961900e84333,22,Most Jews consider Modern Orthodoxy traditional today.,1.6939139366149902,0.0,0.25,1.0,skewed
+squad-36,squad,closed_book,0.0,0,57288428ff5b5019007da292,42,The Bughu and the Qashqai.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,572867212ca10214002da2f6,6,Yuan Dynasty.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,57286dfa2ca10214002da332,13,Late 14th century.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,572879574b864d1900164a14,23,"The Yuan brought Mongolian instruments, such as the morin khuur and sh",1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,5728827b2ca10214002da42e,39,"13th century, during Ilkhanate rule.",1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,57287ee3ff5b5019007da275,30,Late 13th century.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,5728809f2ca10214002da40f,34,The Julian calendar.,1.9819443225860596,0.0,0.3333333333333333,0.0,skewed
+squad-36,squad,closed_book,0.0,0,572869b84b864d19001649b2,8,The lowest-ranked class would be the lowest-ranking class.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,572881704b864d1900164a54,36,I couldn't find any information on a person named Wei Yilin.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,572869b84b864d19001649b1,8,Five societal class divisions.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,572885c44b864d1900164a78,46,Northern China.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,5728809f2ca10214002da40c,34,Introduced the 12-animal cycle calendar.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,57287b4a4b864d1900164a2b,24,Il Milione,1.9819443225860596,1.0,1.0,1.0,skewed
+squad-36,squad,closed_book,0.0,0,572867212ca10214002da2f5,6,Tooroq Ochiratai.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,5728809f2ca10214002da40e,34,Jiazi sheng,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,5728809f2ca10214002da40d,34,Gou Caves astronomical instruments.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,57287f6a3acd2414000dfa52,31,Painting and sculpture.,1.9819443225860596,0.0,0.5714285714285715,0.0,skewed
+squad-36,squad,closed_book,0.0,0,572864dd4b864d1900164977,4,Jamukha defected to the Mongols.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,572883153acd2414000dfa6f,40,Yassa system.,1.9819443225860596,0.0,0.0,0.0,skewed
+squad-36,squad,closed_book,0.0,0,572867212ca10214002da2f2,6,Kublai Khan.,1.9819443225860596,0.0,0.5,0.0,skewed
+squad-36,squad,full_cache,1.0,0,57288428ff5b5019007da292,42,Muslims.,1.9380970001220703,0.0,0.4,0.0,skewed
+squad-36,squad,full_cache,1.0,0,572867212ca10214002da2f6,6,Zhongtong.,1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,57286dfa2ca10214002da332,13,After 1279.,1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,572879574b864d1900164a14,23,Western musical instruments.,1.9380970001220703,0.0,0.5,1.0,skewed
+squad-36,squad,full_cache,1.0,0,5728827b2ca10214002da42e,39,1294.,1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,57287ee3ff5b5019007da275,30,Kublai banned the international Mongol slave trade in 1291.,1.9380970001220703,0.0,0.2222222222222222,1.0,skewed
+squad-36,squad,full_cache,1.0,0,5728809f2ca10214002da40f,34,The Shoushi Li or Calendar for Fixing the Seasons.,1.9380970001220703,0.0,0.7272727272727273,1.0,skewed
+squad-36,squad,full_cache,1.0,0,572869b84b864d19001649b2,8,Those who resisted the Mongols the longest.,1.9380970001220703,0.0,0.0,0.0,skewed
+squad-36,squad,full_cache,1.0,0,572881704b864d1900164a54,36,1277-1347.,1.9380970001220703,0.0,0.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,572869b84b864d19001649b1,8,Three.,1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,572885c44b864d1900164a78,46,Northern China.,1.9380970001220703,0.0,0.0,0.0,skewed
+squad-36,squad,full_cache,1.0,0,5728809f2ca10214002da40c,34,Derived a cubic interpolation formula for astronomical calculations.,1.9380970001220703,0.0,0.0,0.0,skewed
+squad-36,squad,full_cache,1.0,0,57287b4a4b864d1900164a2b,24,Il Milione,1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,572867212ca10214002da2f5,6,Ariq Böke.,1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,5728809f2ca10214002da40e,34,Shoushi Li,1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,5728809f2ca10214002da40d,34,Cubic interpolation formula.,1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,57287f6a3acd2414000dfa52,31,"Painting, poetry, and calligraphy.",1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,572864dd4b864d1900164977,4,Xiao Zhala,1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,full_cache,1.0,0,572883153acd2414000dfa6f,40,Mongolian patrimonial feudalism and traditional Chinese autocratic-bureauc,1.9380970001220703,0.0,0.4444444444444445,1.0,skewed
+squad-36,squad,full_cache,1.0,0,572867212ca10214002da2f2,6,Möngke Khan.,1.9380970001220703,1.0,1.0,1.0,skewed
+squad-36,squad,expected_attention,0.1,0,57288428ff5b5019007da292,42,Han Chinese and Muslim rebels.,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,572867212ca10214002da2f6,6,Yuan,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,57286dfa2ca10214002da332,13,By 1368.,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,572879574b864d1900164a14,23,"The Yuan brought the Mongolian instruments, such as the morin khuur and",2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,5728827b2ca10214002da42e,39,The Il-khanate did not experiment with paper money; it was the Yuan,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,57287ee3ff5b5019007da275,30,There is no record of Kublai Khan banning the international Mongol slave trade,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,5728809f2ca10214002da40f,34,"The English name of Gou's calendar is the ""Yuan calendar"".",2.6580419540405273,0.0,0.16666666666666666,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,572869b84b864d19001649b2,8,Those who resisted the Mongols.,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,572881704b864d1900164a54,36,There is no information about Wei Yilin in the provided text.,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,572869b84b864d19001649b1,8,Four societal class divisions.,2.6580419540405273,0.0,0.4,1.0,skewed
+squad-36,squad,expected_attention,0.1,0,572885c44b864d1900164a78,46,Northern China.,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,5728809f2ca10214002da40c,34,Guo Shoujing reformed the calendar.,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,57287b4a4b864d1900164a2b,24,Il Milione,2.6580419540405273,1.0,1.0,1.0,skewed
+squad-36,squad,expected_attention,0.1,0,572867212ca10214002da2f5,6,Kublai Khan's brother Ariq Böke.,2.6580419540405273,0.0,0.5714285714285715,1.0,skewed
+squad-36,squad,expected_attention,0.1,0,5728809f2ca10214002da40e,34,I couldn't find any information about a person named Gou or a calendar called,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,5728809f2ca10214002da40d,34,"Gu used the ""Phags-pa"" script for astronomy.",2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,57287f6a3acd2414000dfa52,31,"Calligraphy, painting, and poetry.",2.6580419540405273,0.0,1.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,572864dd4b864d1900164977,4,I couldn't find any information about a Khitan leader defecting to the,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,572883153acd2414000dfa6f,40,The Chinese system.,2.6580419540405273,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.1,0,572867212ca10214002da2f2,6,Kublai Khan.,2.6580419540405273,0.0,0.5,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,57288428ff5b5019007da292,42,Muslims and Han Chinese.,2.232999801635742,0.0,0.25,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,572867212ca10214002da2f6,6,Zhongyuan,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,57286dfa2ca10214002da332,13,After 1368.,2.232999801635742,0.0,0.5,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,572879574b864d1900164a14,23,Western musical instruments.,2.232999801635742,0.0,0.5,1.0,skewed
+squad-36,squad,expected_attention,0.2,0,5728827b2ca10214002da42e,39,The Il-khanate experimented with paper money in 1269.,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,57287ee3ff5b5019007da275,30,There is no information about Kublai Khan banning the international Mongol slave trade,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,5728809f2ca10214002da40f,34,"The ""Jiaozhi calendar""",2.232999801635742,0.0,0.3333333333333333,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,572869b84b864d19001649b2,8,Those who resisted the Mongols.,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,572881704b864d1900164a54,36,There is no information about Wei Yilin in the provided text.,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,572869b84b864d19001649b1,8,Four societal class divisions.,2.232999801635742,0.0,0.4,1.0,skewed
+squad-36,squad,expected_attention,0.2,0,572885c44b864d1900164a78,46,Northern China.,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,5728809f2ca10214002da40c,34,Reformed the lunisolar calendar.,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,57287b4a4b864d1900164a2b,24,Il Milione,2.232999801635742,1.0,1.0,1.0,skewed
+squad-36,squad,expected_attention,0.2,0,572867212ca10214002da2f5,6,Ariq Böke,2.232999801635742,1.0,1.0,1.0,skewed
+squad-36,squad,expected_attention,0.2,0,5728809f2ca10214002da40e,34,I couldn't find any information about a person named Gou or a calendar called,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,5728809f2ca10214002da40d,34,Guo used the Jade calendar.,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,57287f6a3acd2414000dfa52,31,"Calligraphy, painting, and poetry.",2.232999801635742,0.0,1.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,572864dd4b864d1900164977,4,Köke Temür,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,572883153acd2414000dfa6f,40,Traditional Chinese autocracy.,2.232999801635742,0.0,0.0,0.0,skewed
+squad-36,squad,expected_attention,0.2,0,572867212ca10214002da2f2,6,Kublai Khan.,2.232999801635742,0.0,0.5,0.0,skewed
+squad-36,squad,kvzip,0.1,0,57288428ff5b5019007da292,42,Muslims.,4.791050672531128,0.0,0.4,0.0,skewed
+squad-36,squad,kvzip,0.1,0,572867212ca10214002da2f6,6,Zhongtong,4.791050672531128,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.1,0,57286dfa2ca10214002da332,13,After 1279.,4.791050672531128,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.1,0,572879574b864d1900164a14,23,Western musical instruments.,4.791050672531128,0.0,0.5,1.0,skewed
+squad-36,squad,kvzip,0.1,0,5728827b2ca10214002da42e,39,1294.,4.791050672531128,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.1,0,57287ee3ff5b5019007da275,30,Kublai Khan banned the international Mongol slave trade in 1291.,4.791050672531128,0.0,0.19999999999999998,1.0,skewed
+squad-36,squad,kvzip,0.1,0,5728809f2ca10214002da40f,34,Shoushi calendar,4.791050672531128,0.0,0.3333333333333333,0.0,skewed
+squad-36,squad,kvzip,0.1,0,572869b84b864d19001649b2,8,Those who held out the longest.,4.791050672531128,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.1,0,572881704b864d1900164a54,36,Not mentioned in the text.,4.791050672531128,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.1,0,572869b84b864d19001649b1,8,Three.,4.791050672531128,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.1,0,572885c44b864d1900164a78,46,Northern China.,4.791050672531128,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.1,0,5728809f2ca10214002da40c,34,Applied a cubic interpolation formula.,4.791050672531128,0.0,0.3333333333333333,0.0,skewed
+squad-36,squad,kvzip,0.1,0,57287b4a4b864d1900164a2b,24,Il Milione,4.791050672531128,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.1,0,572867212ca10214002da2f5,6,Kaidu.,4.791050672531128,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.1,0,5728809f2ca10214002da40e,34,Shoushi Li,4.791050672531128,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.1,0,5728809f2ca10214002da40d,34,Guo Shoujing,4.791050672531128,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.1,0,57287f6a3acd2414000dfa52,31,"Painting, poetry, and calligraphy.",4.791050672531128,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.1,0,572864dd4b864d1900164977,4,Kökejin,4.791050672531128,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.1,0,572883153acd2414000dfa6f,40,Mongolian and Chinese.,4.791050672531128,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.1,0,572867212ca10214002da2f2,6,Ögedei Khan,4.791050672531128,0.0,0.5,0.0,skewed
+squad-36,squad,kvzip,0.2,0,57288428ff5b5019007da292,42,Muslims.,4.586533308029175,0.0,0.4,0.0,skewed
+squad-36,squad,kvzip,0.2,0,572867212ca10214002da2f6,6,Zhongtong.,4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,57286dfa2ca10214002da332,13,After 1279.,4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,572879574b864d1900164a14,23,Western musical instruments.,4.586533308029175,0.0,0.5,1.0,skewed
+squad-36,squad,kvzip,0.2,0,5728827b2ca10214002da42e,39,1294.,4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,57287ee3ff5b5019007da275,30,1291.,4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,5728809f2ca10214002da40f,34,The Jade Mirror of the Four Unknowns.,4.586533308029175,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.2,0,572869b84b864d19001649b2,8,Southern Chinese.,4.586533308029175,0.0,0.5,0.0,skewed
+squad-36,squad,kvzip,0.2,0,572881704b864d1900164a54,36,1277,4.586533308029175,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.2,0,572869b84b864d19001649b1,8,Four.,4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,572885c44b864d1900164a78,46,Northern China.,4.586533308029175,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.2,0,5728809f2ca10214002da40c,34,He helped reform the lunisolar calendar.,4.586533308029175,0.0,0.0,0.0,skewed
+squad-36,squad,kvzip,0.2,0,57287b4a4b864d1900164a2b,24,Il milione,4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,572867212ca10214002da2f5,6,Ariq Böke.,4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,5728809f2ca10214002da40e,34,Shoushi Li,4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,5728809f2ca10214002da40d,34,Cubic interpolation formula.,4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,57287f6a3acd2414000dfa52,31,"Painting, poetry, and calligraphy.",4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,572864dd4b864d1900164977,4,Xiao Zhala,4.586533308029175,1.0,1.0,1.0,skewed
+squad-36,squad,kvzip,0.2,0,572883153acd2414000dfa6f,40,Mongolian patrimonial feudalism.,4.586533308029175,0.0,0.8,1.0,skewed
+squad-36,squad,kvzip,0.2,0,572867212ca10214002da2f2,6,Kublai Khan.,4.586533308029175,0.0,0.5,0.0,skewed
+squad-36,squad,hapc,0.1,0,57288428ff5b5019007da292,42,Muslims,1.4141550064086914,0.0,0.4,0.0,skewed
+squad-36,squad,hapc,0.1,0,572867212ca10214002da2f6,6,Zhongyuan,1.4141550064086914,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,0,57286dfa2ca10214002da332,13,By 1279.,1.4141550064086914,0.0,0.5,0.0,skewed
+squad-36,squad,hapc,0.1,0,572879574b864d1900164a14,23,Western musical instruments.,1.4141550064086914,0.0,0.5,1.0,skewed
+squad-36,squad,hapc,0.1,0,5728827b2ca10214002da42e,39,1279.,1.4141550064086914,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,0,57287ee3ff5b5019007da275,30,Not mentioned in the document.,1.4141550064086914,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,0,5728809f2ca10214002da40f,34,The Jade Calendar.,1.4141550064086914,0.0,0.3333333333333333,0.0,skewed
+squad-36,squad,hapc,0.1,0,572869b84b864d19001649b2,8,Southern Chinese.,1.4141550064086914,0.0,0.5,0.0,skewed
+squad-36,squad,hapc,0.1,0,572881704b864d1900164a54,36,There is no information about a person named Wei Yilin in the document.,1.4141550064086914,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,0,572869b84b864d19001649b1,8,Four,1.4141550064086914,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.1,0,572885c44b864d1900164a78,46,Northern China.,1.4141550064086914,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,0,5728809f2ca10214002da40c,34,Helped create the Shoushi calendar.,1.4141550064086914,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,0,57287b4a4b864d1900164a2b,24,Il Milione,1.4141550064086914,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.1,0,572867212ca10214002da2f5,6,Töregene Khatun,1.4141550064086914,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,0,5728809f2ca10214002da40e,34,授時暦,1.4141550064086914,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.1,0,5728809f2ca10214002da40d,34,Construction of calendars,1.4141550064086914,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,0,57287f6a3acd2414000dfa52,31,Chinese and Western musical instruments.,1.4141550064086914,0.0,0.22222222222222224,0.0,skewed
+squad-36,squad,hapc,0.1,0,572864dd4b864d1900164977,4,I couldn't find any information about a Khitan leader defecting to the,1.4141550064086914,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,0,572883153acd2414000dfa6f,40,Traditional Chinese bureaucracy.,1.4141550064086914,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,0,572867212ca10214002da2f2,6,Ögedei Khan,1.4141550064086914,0.0,0.5,0.0,skewed
+squad-36,squad,hapc,0.2,0,57288428ff5b5019007da292,42,Muslims and Mongols.,1.5330252647399902,0.0,0.28571428571428575,0.0,skewed
+squad-36,squad,hapc,0.2,0,572867212ca10214002da2f6,6,Zhongyuan,1.5330252647399902,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,0,57286dfa2ca10214002da332,13,After 1279.,1.5330252647399902,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.2,0,572879574b864d1900164a14,23,Western musical instruments.,1.5330252647399902,0.0,0.5,1.0,skewed
+squad-36,squad,hapc,0.2,0,5728827b2ca10214002da42e,39,1294.,1.5330252647399902,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.2,0,57287ee3ff5b5019007da275,30,Not mentioned in the document.,1.5330252647399902,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,0,5728809f2ca10214002da40f,34,The Gregorian calendar.,1.5330252647399902,0.0,0.3333333333333333,0.0,skewed
+squad-36,squad,hapc,0.2,0,572869b84b864d19001649b2,8,Karaite Jews.,1.5330252647399902,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,0,572881704b864d1900164a54,36,I couldn't find any information about a person named Wei Yilin in the provided,1.5330252647399902,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,0,572869b84b864d19001649b1,8,Four,1.5330252647399902,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.2,0,572885c44b864d1900164a78,46,Northern China.,1.5330252647399902,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,0,5728809f2ca10214002da40c,34,Helped reform the lunisolar calendar.,1.5330252647399902,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,0,57287b4a4b864d1900164a2b,24,Il Milione,1.5330252647399902,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.2,0,572867212ca10214002da2f5,6,"Kublai Khan's brother, Ariq Böke.",1.5330252647399902,0.0,0.5714285714285715,1.0,skewed
+squad-36,squad,hapc,0.2,0,5728809f2ca10214002da40e,34,Shoushi,1.5330252647399902,0.0,0.6666666666666666,0.0,skewed
+squad-36,squad,hapc,0.2,0,5728809f2ca10214002da40d,34,Cubic formula,1.5330252647399902,0.0,0.8,0.0,skewed
+squad-36,squad,hapc,0.2,0,57287f6a3acd2414000dfa52,31,Classical Chinese arts.,1.5330252647399902,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,0,572864dd4b864d1900164977,4,I couldn't find any information about a Khitan leader defecting to the,1.5330252647399902,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,0,572883153acd2414000dfa6f,40,Traditional Chinese bureaucracy.,1.5330252647399902,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,0,572867212ca10214002da2f2,6,Ögedei Khan,1.5330252647399902,0.0,0.5,0.0,skewed
+squad-36,squad,hapc,0.1,20,57288428ff5b5019007da292,42,"I couldn't find any information about an ""Ispah Rebellion"" in the",1.6354987621307373,0.0,0.15384615384615383,0.0,skewed
+squad-36,squad,hapc,0.1,20,572867212ca10214002da2f6,6,Zhizong,1.6354987621307373,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,20,57286dfa2ca10214002da332,13,After 1368.,1.6354987621307373,0.0,0.5,0.0,skewed
+squad-36,squad,hapc,0.1,20,572879574b864d1900164a14,23,Western musical instruments.,1.6354987621307373,0.0,0.5,1.0,skewed
+squad-36,squad,hapc,0.1,20,5728827b2ca10214002da42e,39,1271.,1.6354987621307373,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,20,57287ee3ff5b5019007da275,30,Not mentioned in the document.,1.6354987621307373,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,20,5728809f2ca10214002da40f,34,The Gregorian calendar.,1.6354987621307373,0.0,0.3333333333333333,0.0,skewed
+squad-36,squad,hapc,0.1,20,572869b84b864d19001649b2,8,Southern Chinese.,1.6354987621307373,0.0,0.5,0.0,skewed
+squad-36,squad,hapc,0.1,20,572881704b864d1900164a54,36,There is no mention of Wei Yilin in the provided text.,1.6354987621307373,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,20,572869b84b864d19001649b1,8,Four,1.6354987621307373,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.1,20,572885c44b864d1900164a78,46,Northern China.,1.6354987621307373,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,20,5728809f2ca10214002da40c,34,Applied mathematical methods to reform the calendar.,1.6354987621307373,0.0,0.3333333333333333,0.0,skewed
+squad-36,squad,hapc,0.1,20,57287b4a4b864d1900164a2b,24,There is no mention of an Italian title of Polo's book in the provided text,1.6354987621307373,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,20,572867212ca10214002da2f5,6,Kaidu,1.6354987621307373,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,20,5728809f2ca10214002da40e,34,Shoushou,1.6354987621307373,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,20,5728809f2ca10214002da40d,34,Guo derived a cubic formula,1.6354987621307373,0.0,0.75,0.0,skewed
+squad-36,squad,hapc,0.1,20,57287f6a3acd2414000dfa52,31,"Painting, poetry, and calligraphy.",1.6354987621307373,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.1,20,572864dd4b864d1900164977,4,"I'm sorry, but there is no mention of a Khitan leader defect",1.6354987621307373,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,20,572883153acd2414000dfa6f,40,Traditional Chinese bureaucracy.,1.6354987621307373,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.1,20,572867212ca10214002da2f2,6,Kublai Khan,1.6354987621307373,0.0,0.5,0.0,skewed
+squad-36,squad,hapc,0.2,20,57288428ff5b5019007da292,42,Muslims and Han Chinese.,1.6390061378479004,0.0,0.25,0.0,skewed
+squad-36,squad,hapc,0.2,20,572867212ca10214002da2f6,6,Zhizong,1.6390061378479004,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,20,57286dfa2ca10214002da332,13,After 1279.,1.6390061378479004,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.2,20,572879574b864d1900164a14,23,Western musical instruments.,1.6390061378479004,0.0,0.5,1.0,skewed
+squad-36,squad,hapc,0.2,20,5728827b2ca10214002da42e,39,1271.,1.6390061378479004,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,20,57287ee3ff5b5019007da275,30,Not mentioned in the document.,1.6390061378479004,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,20,5728809f2ca10214002da40f,34,The Shoushi calendar.,1.6390061378479004,0.0,0.3333333333333333,0.0,skewed
+squad-36,squad,hapc,0.2,20,572869b84b864d19001649b2,8,Koreans and Koreans who resisted.,1.6390061378479004,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,20,572881704b864d1900164a54,36,There is no mention of Wei Yilin in the document.,1.6390061378479004,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,20,572869b84b864d19001649b1,8,Four,1.6390061378479004,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.2,20,572885c44b864d1900164a78,46,Northern China.,1.6390061378479004,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,20,5728809f2ca10214002da40c,34,Applied mathematics to reform the lunisolar calendar.,1.6390061378479004,0.0,0.5,1.0,skewed
+squad-36,squad,hapc,0.2,20,57287b4a4b864d1900164a2b,24,Il Milione,1.6390061378479004,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.2,20,572867212ca10214002da2f5,6,"Kublai Khan's brother, Ariq Böke.",1.6390061378479004,0.0,0.5714285714285715,1.0,skewed
+squad-36,squad,hapc,0.2,20,5728809f2ca10214002da40e,34,Shoushi,1.6390061378479004,0.0,0.6666666666666666,0.0,skewed
+squad-36,squad,hapc,0.2,20,5728809f2ca10214002da40d,34,Cubic interpolation,1.6390061378479004,0.0,0.8,0.0,skewed
+squad-36,squad,hapc,0.2,20,57287f6a3acd2414000dfa52,31,"Painting, poetry, and calligraphy.",1.6390061378479004,1.0,1.0,1.0,skewed
+squad-36,squad,hapc,0.2,20,572864dd4b864d1900164977,4,I couldn't find any information about a Khitan leader defecting to the,1.6390061378479004,0.0,0.0,0.0,skewed
+squad-36,squad,hapc,0.2,20,572883153acd2414000dfa6f,40,Mongolian patrimonial feudalism.,1.6390061378479004,0.0,0.8,1.0,skewed
+squad-36,squad,hapc,0.2,20,572867212ca10214002da2f2,6,Möngke Khan,1.6390061378479004,1.0,1.0,1.0,skewed
+squad-22,squad,closed_book,0.0,0,573326c84776f4190066071e,26,Cambridge University's financial crisis.,1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,5730991d2461fd1900a9ceed,6,Change and movement.,1.7042920589447021,0.0,0.5,1.0,skewed
+squad-22,squad,closed_book,0.0,0,573326c84776f4190066071f,26,The European Union.,1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,57335f23d058e614000b595c,33,To convey meaning beyond literal interpretation.,1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,573098542461fd1900a9cedc,29,Alfred Korzybski.,1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,5733801f4776f41900660c03,42,Philosophy of Science.,1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,57302d8ea23a5019007fcf09,26,John Herschel.,1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,573326c84776f4190066071d,26,Approximately 7 years (1910-1917).,1.7042920589447021,0.0,0.3333333333333333,0.0,skewed
+squad-22,squad,closed_book,0.0,0,573338734776f419006607a4,5,"""Experience as a direct, immediate, and unmediated relation to reality.""",1.7042920589447021,0.0,0.18750000000000003,0.0,skewed
+squad-22,squad,closed_book,0.0,0,57302d8ea23a5019007fcf05,26,About 5 years.,1.7042920589447021,0.0,0.0,1.0,skewed
+squad-22,squad,closed_book,0.0,0,573326c84776f41900660720,26,Still widely studied and referenced.,1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,573364444776f419006609a3,37,God is not a detached observer.,1.7042920589447021,0.0,0.16666666666666666,0.0,skewed
+squad-22,squad,closed_book,0.0,0,57302d8ea23a5019007fcf06,26,Seven years.,1.7042920589447021,0.0,0.5,0.0,skewed
+squad-22,squad,closed_book,0.0,0,57309dbb8ab72b1400f9c5f2,8,Humans are inherently selfish.,1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,573096d2396df919000961d7,27,"""Science and Theology""",1.7042920589447021,0.0,0.3333333333333333,0.0,skewed
+squad-22,squad,closed_book,0.0,0,57302ae6b2c2fd14005689c1,23,To be happy.,1.7042920589447021,0.0,0.16666666666666666,0.0,skewed
+squad-22,squad,closed_book,0.0,0,5733948e4776f41900660dd2,18,I couldn't find any information on the FEELS model in China.,1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,573098542461fd1900a9cede,29,Integrated information theory.,1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,573364444776f419006609a1,37,"""Preserves them in a vast, interconnected web of relations.""",1.7042920589447021,0.0,0.0,0.0,skewed
+squad-22,squad,closed_book,0.0,0,57333a74d058e614000b579f,27,I couldn't find any information on specific lectures by Whitehead in 1927,1.7042920589447021,0.0,0.14285714285714285,0.0,skewed
+squad-22,squad,full_cache,1.0,0,573326c84776f4190066071e,26,The publishing of Principia Mathematica was initially published at a loss of 600,2.14738130569458,0.0,0.07407407407407407,0.0,skewed
+squad-22,squad,full_cache,1.0,0,5730991d2461fd1900a9ceed,6,Change.,2.14738130569458,1.0,1.0,1.0,skewed
+squad-22,squad,full_cache,1.0,0,573326c84776f4190066071f,26,The Royal Society of London.,2.14738130569458,0.0,0.3076923076923077,0.0,skewed
+squad-22,squad,full_cache,1.0,0,57335f23d058e614000b595c,33,To link appearance with causation in a process that is automatic.,2.14738130569458,0.0,0.5333333333333333,0.0,skewed
+squad-22,squad,full_cache,1.0,0,573098542461fd1900a9cedc,29,Isabelle Stengers.,2.14738130569458,1.0,1.0,1.0,skewed
+squad-22,squad,full_cache,1.0,0,5733801f4776f41900660c03,42,American progressive theology.,2.14738130569458,1.0,1.0,1.0,skewed
+squad-22,squad,full_cache,1.0,0,57302d8ea23a5019007fcf09,26,"Cambridge University Press, Royal Society of London, and Whitehead and Russell themselves",2.14738130569458,0.0,0.4,1.0,skewed
+squad-22,squad,full_cache,1.0,0,573326c84776f4190066071d,26,Ten years.,2.14738130569458,1.0,1.0,1.0,skewed
+squad-22,squad,full_cache,1.0,0,573338734776f419006607a4,5,"""Everything is constituted by its experience.""",2.14738130569458,0.0,0.06896551724137931,0.0,skewed
+squad-22,squad,full_cache,1.0,0,57302d8ea23a5019007fcf05,26,One year.,2.14738130569458,0.0,0.6666666666666666,1.0,skewed
+squad-22,squad,full_cache,1.0,0,573326c84776f41900660720,26,Most major academic libraries worldwide hold a copy.,2.14738130569458,0.0,0.32,0.0,skewed
+squad-22,squad,full_cache,1.0,0,573364444776f419006609a3,37,"""God saves the world as it passes into the immediacy of his own life",2.14738130569458,0.0,0.1935483870967742,0.0,skewed
+squad-22,squad,full_cache,1.0,0,57302d8ea23a5019007fcf06,26,Ten years.,2.14738130569458,1.0,1.0,1.0,skewed
+squad-22,squad,full_cache,1.0,0,57309dbb8ab72b1400f9c5f2,8,"""All things flow.""",2.14738130569458,0.0,0.0,0.0,skewed
+squad-22,squad,full_cache,1.0,0,573096d2396df919000961d7,27,Process and Reality.,2.14738130569458,1.0,1.0,1.0,skewed
+squad-22,squad,full_cache,1.0,0,57302ae6b2c2fd14005689c1,23,There is no mention of Whitehead's wish upon his death for his family in,2.14738130569458,0.0,0.34782608695652173,0.0,skewed
+squad-22,squad,full_cache,1.0,0,5733948e4776f41900660dd2,18,Xie Bangxiu.,2.14738130569458,1.0,1.0,1.0,skewed
+squad-22,squad,full_cache,1.0,0,573098542461fd1900a9cede,29,Novel solutions to 21st-century scientific and philosophical problems.,2.14738130569458,0.0,0.6666666666666666,1.0,skewed
+squad-22,squad,full_cache,1.0,0,573364444776f419006609a1,37,Saves the world as it passes into the immediacy of his own life.,2.14738130569458,0.0,0.1111111111111111,0.0,skewed
+squad-22,squad,full_cache,1.0,0,57333a74d058e614000b579f,27,Gifford Lectures.,2.14738130569458,1.0,1.0,1.0,skewed
+squad-22,squad,expected_attention,0.1,0,573326c84776f4190066071e,26,The funding shortfall was due to the First World War.,1.792980432510376,0.0,0.08333333333333333,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,5730991d2461fd1900a9ceed,6,Change.,1.792980432510376,1.0,1.0,1.0,skewed
+squad-22,squad,expected_attention,0.1,0,573326c84776f4190066071f,26,The British government.,1.792980432510376,0.0,0.0,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,57335f23d058e614000b595c,33,To provide a sense of meaning and connection to the world.,1.792980432510376,0.0,0.06896551724137932,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,573098542461fd1900a9cedc,29,Bertrand Russell.,1.792980432510376,0.0,0.0,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,5733801f4776f41900660c03,42,American Theology.,1.792980432510376,0.0,0.8,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,57302d8ea23a5019007fcf09,26,The University of Cambridge.,1.792980432510376,0.0,0.6666666666666666,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,573326c84776f4190066071d,26,Over 7 years.,1.792980432510376,0.0,0.4,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,573338734776f419006607a4,5,"""Constitution of the perceiver by the perceived.""",1.792980432510376,0.0,0.07142857142857142,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,57302d8ea23a5019007fcf05,26,Five years.,1.792980432510376,0.0,0.0,1.0,skewed
+squad-22,squad,expected_attention,0.1,0,573326c84776f41900660720,26,Limited academic influence.,1.792980432510376,0.0,0.09523809523809525,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,573364444776f419006609a3,37,"""God saves the world as it saves the world's experiences.""",1.792980432510376,0.0,0.14814814814814814,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,57302d8ea23a5019007fcf06,26,Over 7 years.,1.792980432510376,0.0,0.4,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,57309dbb8ab72b1400f9c5f2,8,"""Identities are not fixed, but fluid and dynamic.""",1.792980432510376,0.0,0.0,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,573096d2396df919000961d7,27,The Mathematical Philosophy,1.792980432510376,0.0,0.0,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,57302ae6b2c2fd14005689c1,23,"""May you be happy in the years that lie ahead.""",1.792980432510376,0.0,0.1111111111111111,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,5733948e4776f41900660dd2,18,The FEELS model was established by John Cobb in China.,1.792980432510376,0.0,0.0,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,573098542461fd1900a9cede,29,"""Ecological interconnectedness and participatory democracy.""",1.792980432510376,0.0,0.22222222222222224,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,573364444776f419006609a1,37,"""Saves them forever.""",1.792980432510376,0.0,0.4,0.0,skewed
+squad-22,squad,expected_attention,0.1,0,57333a74d058e614000b579f,27,Gifford Lectures.,1.792980432510376,1.0,1.0,1.0,skewed
+squad-22,squad,expected_attention,0.2,0,573326c84776f4190066071e,26,The funding shortfall was due to World War I.,1.6721405982971191,0.0,0.08333333333333333,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,5730991d2461fd1900a9ceed,6,Change.,1.6721405982971191,1.0,1.0,1.0,skewed
+squad-22,squad,expected_attention,0.2,0,573326c84776f4190066071f,26,The British government.,1.6721405982971191,0.0,0.0,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,57335f23d058e614000b595c,33,To link appearance with causation.,1.6721405982971191,0.0,0.24,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,573098542461fd1900a9cedc,29,"""Whitehead himself.""",1.6721405982971191,0.0,0.0,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,5733801f4776f41900660c03,42,American progressive theology.,1.6721405982971191,1.0,1.0,1.0,skewed
+squad-22,squad,expected_attention,0.2,0,57302d8ea23a5019007fcf09,26,Cambridge University Press.,1.6721405982971191,1.0,1.0,1.0,skewed
+squad-22,squad,expected_attention,0.2,0,573326c84776f4190066071d,26,Over 7 years.,1.6721405982971191,0.0,0.4,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,573338734776f419006607a4,5,"""Everything constituted by its experience.""",1.6721405982971191,0.0,0.07142857142857142,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,57302d8ea23a5019007fcf05,26,Five years.,1.6721405982971191,0.0,0.0,1.0,skewed
+squad-22,squad,expected_attention,0.2,0,573326c84776f41900660720,26,Limited academic influence.,1.6721405982971191,0.0,0.09523809523809525,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,573364444776f419006609a3,37,"""God saves the world as it passes into God.""",1.6721405982971191,0.0,0.14814814814814814,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,57302d8ea23a5019007fcf06,26,Over 7 years.,1.6721405982971191,0.0,0.4,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,57309dbb8ab72b1400f9c5f2,8,"""Everything changes, nothing remains.""",1.6721405982971191,0.0,0.0,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,573096d2396df919000961d7,27,"""Space, Time and Matter""",1.6721405982971191,0.0,0.28571428571428575,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,57302ae6b2c2fd14005689c1,23,I am not able to verify what Whitehead's wish upon his death for his,1.6721405982971191,0.0,0.2608695652173913,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,5733948e4776f41900660dd2,18,The Chinese government.,1.6721405982971191,0.0,0.0,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,573098542461fd1900a9cede,29,"""Ecological interconnectedness and participatory culture.""",1.6721405982971191,0.0,0.22222222222222224,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,573364444776f419006609a1,37,"""Saves the world as it passes into God.""",1.6721405982971191,0.0,0.2857142857142857,0.0,skewed
+squad-22,squad,expected_attention,0.2,0,57333a74d058e614000b579f,27,Gifford Lectures.,1.6721405982971191,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.1,0,573326c84776f4190066071e,26,Limited audience and high production costs.,4.901373386383057,0.0,0.18181818181818182,0.0,skewed
+squad-22,squad,kvzip,0.1,0,5730991d2461fd1900a9ceed,6,Change.,4.901373386383057,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.1,0,573326c84776f4190066071f,26,The Royal Society of London.,4.901373386383057,0.0,0.3076923076923077,0.0,skewed
+squad-22,squad,kvzip,0.1,0,57335f23d058e614000b595c,33,To link and make sense of the world.,4.901373386383057,0.0,0.07407407407407408,0.0,skewed
+squad-22,squad,kvzip,0.1,0,573098542461fd1900a9cedc,29,Bertrand Russell.,4.901373386383057,0.0,0.0,0.0,skewed
+squad-22,squad,kvzip,0.1,0,5733801f4776f41900660c03,42,American philosophy and theology.,4.901373386383057,0.0,0.5714285714285715,0.0,skewed
+squad-22,squad,kvzip,0.1,0,57302d8ea23a5019007fcf09,26,50 pounds by Russell and 200 pounds by Cambridge University Press.,4.901373386383057,0.0,0.42857142857142855,1.0,skewed
+squad-22,squad,kvzip,0.1,0,573326c84776f4190066071d,26,Ten years.,4.901373386383057,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.1,0,573338734776f419006607a4,5,"""Experience"" as a broad, inclusive, and dynamic concept encompassing perception,",4.901373386383057,0.0,0.125,0.0,skewed
+squad-22,squad,kvzip,0.1,0,57302d8ea23a5019007fcf05,26,One year.,4.901373386383057,0.0,0.6666666666666666,1.0,skewed
+squad-22,squad,kvzip,0.1,0,573326c84776f41900660720,26,"Limited, mostly within specialized academic and philosophical circles.",4.901373386383057,0.0,0.07692307692307691,0.0,skewed
+squad-22,squad,kvzip,0.1,0,573364444776f419006609a3,37,God saves and cherishes all experiences.,4.901373386383057,0.0,0.16,0.0,skewed
+squad-22,squad,kvzip,0.1,0,57302d8ea23a5019007fcf06,26,Ten years.,4.901373386383057,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.1,0,57309dbb8ab72b1400f9c5f2,8,"""Life is constantly changing and evolving.""",4.901373386383057,0.0,0.11764705882352942,0.0,skewed
+squad-22,squad,kvzip,0.1,0,573096d2396df919000961d7,27,Process and Reality,4.901373386383057,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.1,0,57302ae6b2c2fd14005689c1,23,To be buried in his own garden.,4.901373386383057,0.0,0.25,0.0,skewed
+squad-22,squad,kvzip,0.1,0,5733948e4776f41900660dd2,18,Xie Bangxiu.,4.901373386383057,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.1,0,573098542461fd1900a9cede,29,The rise of digital era and its impact on society.,4.901373386383057,0.0,0.15384615384615383,0.0,skewed
+squad-22,squad,kvzip,0.1,0,573364444776f419006609a1,37,Saves and cherishes them.,4.901373386383057,0.0,0.5454545454545454,0.0,skewed
+squad-22,squad,kvzip,0.1,0,57333a74d058e614000b579f,27,Gifford Lectures.,4.901373386383057,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.2,0,573326c84776f4190066071e,26,The book was published at a loss due to its massive size and narrow audience.,4.8873960971832275,0.0,0.41379310344827586,0.0,skewed
+squad-22,squad,kvzip,0.2,0,5730991d2461fd1900a9ceed,6,Change.,4.8873960971832275,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.2,0,573326c84776f4190066071f,26,The Royal Society of London.,4.8873960971832275,0.0,0.3076923076923077,0.0,skewed
+squad-22,squad,kvzip,0.2,0,57335f23d058e614000b595c,33,To contextualize deeply felt emotions within a system of general truths about the world.,4.8873960971832275,0.0,0.0,0.0,skewed
+squad-22,squad,kvzip,0.2,0,573098542461fd1900a9cedc,29,Isabelle Stengers.,4.8873960971832275,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.2,0,5733801f4776f41900660c03,42,American progressive theology.,4.8873960971832275,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.2,0,57302d8ea23a5019007fcf09,26,50 apiece by Whitehead and Russell.,4.8873960971832275,0.0,0.0,0.0,skewed
+squad-22,squad,kvzip,0.2,0,573326c84776f4190066071d,26,Ten years.,4.8873960971832275,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.2,0,573338734776f419006607a4,5,"""Experience"" - ""to seize""",4.8873960971832275,0.0,0.15384615384615383,0.0,skewed
+squad-22,squad,kvzip,0.2,0,57302d8ea23a5019007fcf05,26,One year.,4.8873960971832275,0.0,0.6666666666666666,1.0,skewed
+squad-22,squad,kvzip,0.2,0,573326c84776f41900660720,26,Little-studied outside of Claremont and select graduate programs.,4.8873960971832275,0.0,0.07692307692307691,0.0,skewed
+squad-22,squad,kvzip,0.2,0,573364444776f419006609a3,37,God saves and cherishes all experiences forever.,4.8873960971832275,0.0,0.15384615384615385,0.0,skewed
+squad-22,squad,kvzip,0.2,0,57302d8ea23a5019007fcf06,26,Ten years.,4.8873960971832275,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.2,0,57309dbb8ab72b1400f9c5f2,8,"""Everything changes from moment to moment.""",4.8873960971832275,0.0,0.23529411764705885,0.0,skewed
+squad-22,squad,kvzip,0.2,0,573096d2396df919000961d7,27,Process and Reality,4.8873960971832275,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.2,0,57302ae6b2c2fd14005689c1,23,"""Destroy all papers.""",4.8873960971832275,0.0,0.3333333333333333,0.0,skewed
+squad-22,squad,kvzip,0.2,0,5733948e4776f41900660dd2,18,Xie Bangxiu.,4.8873960971832275,1.0,1.0,1.0,skewed
+squad-22,squad,kvzip,0.2,0,573098542461fd1900a9cede,29,The rise of digital era and participatory culture.,4.8873960971832275,0.0,0.18181818181818182,0.0,skewed
+squad-22,squad,kvzip,0.2,0,573364444776f419006609a1,37,God saves and cherishes all experiences.,4.8873960971832275,0.0,0.923076923076923,0.0,skewed
+squad-22,squad,kvzip,0.2,0,57333a74d058e614000b579f,27,Gifford Lectures.,4.8873960971832275,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.1,0,573326c84776f4190066071e,26,The publisher was not willing to pay for the printing.,1.6721317768096924,0.0,0.08333333333333333,0.0,skewed
+squad-22,squad,hapc,0.1,0,5730991d2461fd1900a9ceed,6,Abstract existence.,1.6721317768096924,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.1,0,573326c84776f4190066071f,26,The Royal Society.,1.6721317768096924,0.0,0.16666666666666669,0.0,skewed
+squad-22,squad,hapc,0.1,0,57335f23d058e614000b595c,33,To link the individual with the universal.,1.6721317768096924,0.0,0.08000000000000002,0.0,skewed
+squad-22,squad,hapc,0.1,0,573098542461fd1900a9cedc,29,Kurt Gödel.,1.6721317768096924,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.1,0,5733801f4776f41900660c03,42,American philosophy.,1.6721317768096924,0.0,0.4,0.0,skewed
+squad-22,squad,hapc,0.1,0,57302d8ea23a5019007fcf09,26,The Royal Society.,1.6721317768096924,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.1,0,573326c84776f4190066071d,26,Ten years.,1.6721317768096924,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.1,0,573338734776f419006607a4,5,"""Experience is the primary reality.""",1.6721317768096924,0.0,0.07407407407407408,0.0,skewed
+squad-22,squad,hapc,0.1,0,57302d8ea23a5019007fcf05,26,Ten years.,1.6721317768096924,0.0,0.0,1.0,skewed
+squad-22,squad,hapc,0.1,0,573326c84776f41900660720,26,Little understood outside of specialized academic circles.,1.6721317768096924,0.0,0.16,0.0,skewed
+squad-22,squad,hapc,0.1,0,573364444776f419006609a3,37,"God's treatment of humans' experiences is one of ""eternal love"".",1.6721317768096924,0.0,0.20689655172413793,0.0,skewed
+squad-22,squad,hapc,0.1,0,57302d8ea23a5019007fcf06,26,Ten years.,1.6721317768096924,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.1,0,57309dbb8ab72b1400f9c5f2,8,"""Everything is in a process of becoming.""",1.6721317768096924,0.0,0.11764705882352942,0.0,skewed
+squad-22,squad,hapc,0.1,0,573096d2396df919000961d7,27,The Mathematical Process,1.6721317768096924,0.0,0.4,0.0,skewed
+squad-22,squad,hapc,0.1,0,57302ae6b2c2fd14005689c1,23,I couldn't find any information about Whitehead's wish upon his death for his,1.6721317768096924,0.0,0.27272727272727276,0.0,skewed
+squad-22,squad,hapc,0.1,0,5733948e4776f41900660dd2,18,The FEELS model was established by the Chinese government.,1.6721317768096924,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.1,0,573098542461fd1900a9cede,29,The interconnectedness of all things.,1.6721317768096924,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.1,0,573364444776f419006609a1,37,God actualizes them.,1.6721317768096924,0.0,0.2,0.0,skewed
+squad-22,squad,hapc,0.1,0,57333a74d058e614000b579f,27,Gifford Lectures,1.6721317768096924,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.2,0,573326c84776f4190066071e,26,The book was published at a loss.,1.607938289642334,0.0,0.09523809523809523,0.0,skewed
+squad-22,squad,hapc,0.2,0,5730991d2461fd1900a9ceed,6,Change.,1.607938289642334,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.2,0,573326c84776f4190066071f,26,The Royal Society.,1.607938289642334,0.0,0.16666666666666669,0.0,skewed
+squad-22,squad,hapc,0.2,0,57335f23d058e614000b595c,33,Linking appearance with causation.,1.607938289642334,0.0,0.24999999999999997,0.0,skewed
+squad-22,squad,hapc,0.2,0,573098542461fd1900a9cedc,29,Victor Lowe.,1.607938289642334,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.2,0,5733801f4776f41900660c03,42,American theology.,1.607938289642334,0.0,0.8,0.0,skewed
+squad-22,squad,hapc,0.2,0,57302d8ea23a5019007fcf09,26,The Royal Society and the Royal Society of London.,1.607938289642334,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.2,0,573326c84776f4190066071d,26,Ten years.,1.607938289642334,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.2,0,573338734776f419006607a4,5,"""Experience is the actualization of potentiality.""",1.607938289642334,0.0,0.14285714285714285,0.0,skewed
+squad-22,squad,hapc,0.2,0,57302d8ea23a5019007fcf05,26,One year.,1.607938289642334,0.0,0.6666666666666666,1.0,skewed
+squad-22,squad,hapc,0.2,0,573326c84776f41900660720,26,Little-studied outside of specialized circles.,1.607938289642334,0.0,0.08695652173913045,0.0,skewed
+squad-22,squad,hapc,0.2,0,573364444776f419006609a3,37,God gives creatures actuality.,1.607938289642334,0.0,0.17391304347826086,0.0,skewed
+squad-22,squad,hapc,0.2,0,57302d8ea23a5019007fcf06,26,Ten years.,1.607938289642334,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.2,0,57309dbb8ab72b1400f9c5f2,8,"""Everything is in a state of becoming.""",1.607938289642334,0.0,0.11764705882352942,0.0,skewed
+squad-22,squad,hapc,0.2,0,573096d2396df919000961d7,27,The Mathematical Philosophy,1.607938289642334,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.2,0,57302ae6b2c2fd14005689c1,23,I couldn't find any information about Whitehead's wish upon his death for his,1.607938289642334,0.0,0.27272727272727276,0.0,skewed
+squad-22,squad,hapc,0.2,0,5733948e4776f41900660dd2,18,The FEELS model was developed by Xie Bangguo.,1.607938289642334,0.0,0.22222222222222224,0.0,skewed
+squad-22,squad,hapc,0.2,0,573098542461fd1900a9cede,29,The interconnectedness of all things.,1.607938289642334,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.2,0,573364444776f419006609a1,37,Saves them.,1.607938289642334,0.0,0.22222222222222224,0.0,skewed
+squad-22,squad,hapc,0.2,0,57333a74d058e614000b579f,27,Gifford Lectures,1.607938289642334,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.1,20,573326c84776f4190066071e,26,The book was published at a loss.,1.6117792129516602,0.0,0.09523809523809523,0.0,skewed
+squad-22,squad,hapc,0.1,20,5730991d2461fd1900a9ceed,6,Abstract entities.,1.6117792129516602,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.1,20,573326c84776f4190066071f,26,The University of Chicago.,1.6117792129516602,0.0,0.16,0.0,skewed
+squad-22,squad,hapc,0.1,20,57335f23d058e614000b595c,33,To constitute entities and their relations.,1.6117792129516602,0.0,0.07692307692307691,0.0,skewed
+squad-22,squad,hapc,0.1,20,573098542461fd1900a9cedc,29,Isabelle Stengers.,1.6117792129516602,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.1,20,5733801f4776f41900660c03,42,American progressive theology.,1.6117792129516602,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.1,20,57302d8ea23a5019007fcf09,26,The book was published at a loss.,1.6117792129516602,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.1,20,573326c84776f4190066071d,26,Ten years.,1.6117792129516602,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.1,20,573338734776f419006607a4,5,"""Experience is the fundamental reality.""",1.6117792129516602,0.0,0.07407407407407408,0.0,skewed
+squad-22,squad,hapc,0.1,20,57302d8ea23a5019007fcf05,26,One year.,1.6117792129516602,0.0,0.6666666666666666,1.0,skewed
+squad-22,squad,hapc,0.1,20,573326c84776f41900660720,26,Little-studied outside of specialized circles.,1.6117792129516602,0.0,0.08695652173913045,0.0,skewed
+squad-22,squad,hapc,0.1,20,573364444776f419006609a3,37,God gives creatures actuality and actuality is what makes them what they are.,1.6117792129516602,0.0,0.3125,0.0,skewed
+squad-22,squad,hapc,0.1,20,57302d8ea23a5019007fcf06,26,Ten years.,1.6117792129516602,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.1,20,57309dbb8ab72b1400f9c5f2,8,"""Everything is in a state of becoming.""",1.6117792129516602,0.0,0.11764705882352942,0.0,skewed
+squad-22,squad,hapc,0.1,20,573096d2396df919000961d7,27,The Mathematical Philosophy,1.6117792129516602,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.1,20,57302ae6b2c2fd14005689c1,23,There is no mention of Whitehead's wish upon his death for his family in,1.6117792129516602,0.0,0.34782608695652173,0.0,skewed
+squad-22,squad,hapc,0.1,20,5733948e4776f41900660dd2,18,Xie Bang,1.6117792129516602,0.0,0.5,0.0,skewed
+squad-22,squad,hapc,0.1,20,573098542461fd1900a9cede,29,The interconnectedness of all things.,1.6117792129516602,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.1,20,573364444776f419006609a1,37,God saves the world from itself.,1.6117792129516602,0.0,0.3333333333333333,0.0,skewed
+squad-22,squad,hapc,0.1,20,57333a74d058e614000b579f,27,Gifford Lectures,1.6117792129516602,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.2,20,573326c84776f4190066071e,26,The book was published at a loss.,1.6139678955078125,0.0,0.09523809523809523,0.0,skewed
+squad-22,squad,hapc,0.2,20,5730991d2461fd1900a9ceed,6,Abstract entities.,1.6139678955078125,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.2,20,573326c84776f4190066071f,26,Cambridge University.,1.6139678955078125,0.0,0.16666666666666669,0.0,skewed
+squad-22,squad,hapc,0.2,20,57335f23d058e614000b595c,33,To link appearance to underlying reality.,1.6139678955078125,0.0,0.07692307692307691,0.0,skewed
+squad-22,squad,hapc,0.2,20,573098542461fd1900a9cedc,29,Isabelle Stengers.,1.6139678955078125,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.2,20,5733801f4776f41900660c03,42,American progressive theology.,1.6139678955078125,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.2,20,57302d8ea23a5019007fcf09,26,At a loss.,1.6139678955078125,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.2,20,573326c84776f4190066071d,26,Ten years.,1.6139678955078125,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.2,20,573338734776f419006607a4,5,"""Experience is the actualization of potentiality.""",1.6139678955078125,0.0,0.14285714285714285,0.0,skewed
+squad-22,squad,hapc,0.2,20,57302d8ea23a5019007fcf05,26,One year.,1.6139678955078125,0.0,0.6666666666666666,1.0,skewed
+squad-22,squad,hapc,0.2,20,573326c84776f41900660720,26,Little-studied outside of Claremont and select graduate programs.,1.6139678955078125,0.0,0.07692307692307691,0.0,skewed
+squad-22,squad,hapc,0.2,20,573364444776f419006609a3,37,God gives permanence to the world's experiences.,1.6139678955078125,0.0,0.08,0.0,skewed
+squad-22,squad,hapc,0.2,20,57302d8ea23a5019007fcf06,26,Ten years.,1.6139678955078125,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.2,20,57309dbb8ab72b1400f9c5f2,8,"""Everything changes, nothing remains.""",1.6139678955078125,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.2,20,573096d2396df919000961d7,27,Process and Reality,1.6139678955078125,1.0,1.0,1.0,skewed
+squad-22,squad,hapc,0.2,20,57302ae6b2c2fd14005689c1,23,There is no mention of Whitehead's wish upon his death for his family in,1.6139678955078125,0.0,0.34782608695652173,0.0,skewed
+squad-22,squad,hapc,0.2,20,5733948e4776f41900660dd2,18,The Institute for Advanced Study in China.,1.6139678955078125,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.2,20,573098542461fd1900a9cede,29,The interconnectedness of all things.,1.6139678955078125,0.0,0.0,0.0,skewed
+squad-22,squad,hapc,0.2,20,573364444776f419006609a1,37,God saves the world from itself.,1.6139678955078125,0.0,0.3333333333333333,0.0,skewed
+squad-22,squad,hapc,0.2,20,57333a74d058e614000b579f,27,Gifford lectures.,1.6139678955078125,1.0,1.0,1.0,skewed
+squad-165,squad,closed_book,0.0,0,570e4fe50b85d914000d7e07,35,Uranium salts are a mordant of indigo.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e51b50b85d914000d7e24,36,About 2.5%,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e45fe0b85d914000d7ddc,24,"Approximately 2,000-3,000 warheads.",1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e37590dc6ce1900204e88,12,Uranium-238.,1.652747392654419,1.0,1.0,1.0,skewed
+squad-165,squad,closed_book,0.0,0,570e2d500b85d914000d7d0c,0,High density and low neutron absorption.,1.652747392654419,0.0,0.5,1.0,skewed
+squad-165,squad,closed_book,0.0,0,570e366b0b85d914000d7d7a,10,Uranium-237.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e36e30dc6ce1900204e7f,11,I cannot verify what ORNL called their material.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e36e30dc6ce1900204e81,11,"I couldn't find any information on ""HiCap.""",1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e4eaf0dc6ce1900204f3f,33,Air.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e37590dc6ce1900204e8b,12,Uranium-238.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e2d500b85d914000d7d09,0,Low-level or depleted uranium.,1.652747392654419,0.0,0.4,1.0,skewed
+squad-165,squad,closed_book,0.0,0,570e48100b85d914000d7de6,27,Hydrogen gas.,1.652747392654419,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,closed_book,0.0,0,570e4e090dc6ce1900204f35,32,108.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e366b0b85d914000d7d77,10,Uranium-238.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e366b0b85d914000d7d79,10,Two main isotopes are formed: 92Kr and 140Ba,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e33510dc6ce1900204e76,4,Control rods.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e4eaf0dc6ce1900204f3b,33,Carbon and nitrogen.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e366b0b85d914000d7d78,10,About 0.7% of natural uranium.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e4eaf0dc6ce1900204f3d,33,Oxide layer.,1.652747392654419,0.0,0.5,0.0,skewed
+squad-165,squad,closed_book,0.0,0,570e47250dc6ce1900204f0a,26,Cladonia rangiferina.,1.652747392654419,0.0,0.0,0.0,skewed
+squad-165,squad,full_cache,1.0,0,570e4fe50b85d914000d7e07,35,Silk.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e51b50b85d914000d7e24,36,About 3%.,1.2629096508026123,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e45fe0b85d914000d7ddc,24,"Approximately 40,000.",1.2629096508026123,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e37590dc6ce1900204e88,12,Uranium-238.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e2d500b85d914000d7d0c,0,High density.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e366b0b85d914000d7d7a,10,Uranium-233.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e36e30dc6ce1900204e7f,11,HiCap,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e36e30dc6ce1900204e81,11,2012.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e4eaf0dc6ce1900204f3f,33,Cold water.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e37590dc6ce1900204e8b,12,Depleted uranium.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e2d500b85d914000d7d09,0,Depleted uranium.,1.2629096508026123,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e48100b85d914000d7de6,27,Hydrogen.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e4e090dc6ce1900204f35,32,Six.,1.2629096508026123,0.0,0.0,0.0,skewed
+squad-165,squad,full_cache,1.0,0,570e366b0b85d914000d7d77,10,Uranium-234.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e366b0b85d914000d7d79,10,U-239,1.2629096508026123,0.0,0.0,0.0,skewed
+squad-165,squad,full_cache,1.0,0,570e33510dc6ce1900204e76,4,Neutron poison.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e4eaf0dc6ce1900204f3b,33,Noble gases.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e366b0b85d914000d7d78,10,0.71%,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e4eaf0dc6ce1900204f3d,33,Uranium oxide.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,full_cache,1.0,0,570e47250dc6ce1900204f0a,26,Trapelia involuta.,1.2629096508026123,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e4fe50b85d914000d7e07,35,Vermilion.,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e51b50b85d914000d7e24,36,About 98%,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e45fe0b85d914000d7ddc,24,"Approximately 2,100 warheads.",1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e37590dc6ce1900204e88,12,Uranium-238.,1.4998421669006348,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e2d500b85d914000d7d0c,0,Density.,1.4998421669006348,0.0,0.6666666666666666,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e366b0b85d914000d7d7a,10,Uranium-238.,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e36e30dc6ce1900204e7f,11,Surface retention material.,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e36e30dc6ce1900204e81,11,"I couldn't find any information about ""HiCap"" in the provided text.",1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e4eaf0dc6ce1900204f3f,33,Acid.,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e37590dc6ce1900204e8b,12,Uranium-238.,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e2d500b85d914000d7d09,0,Depleted uranium.,1.4998421669006348,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e48100b85d914000d7de6,27,Hydrogen gas.,1.4998421669006348,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e4e090dc6ce1900204f35,32,Eight.,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e366b0b85d914000d7d77,10,Uranium-234.,1.4998421669006348,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e366b0b85d914000d7d79,10,Uranium-236,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e33510dc6ce1900204e76,4,Neutron-absorbing materials.,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e4eaf0dc6ce1900204f3b,33,"None, it reacts with all non-metals.",1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e366b0b85d914000d7d78,10,0.72%,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e4eaf0dc6ce1900204f3d,33,Uranium oxide.,1.4998421669006348,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.1,0,570e47250dc6ce1900204f0a,26,Cladonia rangiferina,1.4998421669006348,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e4fe50b85d914000d7e07,35,Silk.,1.529231071472168,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e51b50b85d914000d7e24,36,About 3.5%.,1.529231071472168,0.0,0.0,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e45fe0b85d914000d7ddc,24,"Approximately 2,100 warheads.",1.529231071472168,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e37590dc6ce1900204e88,12,Uranium-238.,1.529231071472168,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e2d500b85d914000d7d0c,0,Density.,1.529231071472168,0.0,0.6666666666666666,0.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e366b0b85d914000d7d7a,10,Uranium-238.,1.529231071472168,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e36e30dc6ce1900204e7f,11,HiCap,1.529231071472168,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e36e30dc6ce1900204e81,11,"I couldn't find any information about ""HiCap"" in the provided text.",1.529231071472168,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e4eaf0dc6ce1900204f3f,33,Hydrogen.,1.529231071472168,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e37590dc6ce1900204e8b,12,Depleted uranium.,1.529231071472168,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e2d500b85d914000d7d09,0,Depleted uranium.,1.529231071472168,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e48100b85d914000d7de6,27,Uranium metal reacts with hydrogen to create uranium hydride.,1.529231071472168,0.0,0.19999999999999998,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e4e090dc6ce1900204f35,32,Six.,1.529231071472168,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e366b0b85d914000d7d77,10,Uranium-234.,1.529231071472168,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e366b0b85d914000d7d79,10,Neptunium-239.,1.529231071472168,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e33510dc6ce1900204e76,4,Control rods.,1.529231071472168,0.0,0.0,0.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e4eaf0dc6ce1900204f3b,33,Uranium does not react with noble gases.,1.529231071472168,0.0,0.4444444444444445,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e366b0b85d914000d7d78,10,0.71%,1.529231071472168,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e4eaf0dc6ce1900204f3d,33,Uranium oxide.,1.529231071472168,1.0,1.0,1.0,skewed
+squad-165,squad,expected_attention,0.2,0,570e47250dc6ce1900204f0a,26,Trapnellia violacea,1.529231071472168,0.0,0.0,0.0,skewed
+squad-165,squad,kvzip,0.1,0,570e4fe50b85d914000d7e07,35,Silk,3.8333516120910645,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e51b50b85d914000d7e24,36,About 3%.,3.8333516120910645,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e45fe0b85d914000d7ddc,24,"Approximately 2,000 warheads.",3.8333516120910645,0.0,0.0,0.0,skewed
+squad-165,squad,kvzip,0.1,0,570e37590dc6ce1900204e88,12,Uranium-238.,3.8333516120910645,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e2d500b85d914000d7d0c,0,High density.,3.8333516120910645,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e366b0b85d914000d7d7a,10,Uranium-239.,3.8333516120910645,0.0,0.0,0.0,skewed
+squad-165,squad,kvzip,0.1,0,570e36e30dc6ce1900204e7f,11,HiCap,3.8333516120910645,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e36e30dc6ce1900204e81,11,2012,3.8333516120910645,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e4eaf0dc6ce1900204f3f,33,Carbon.,3.8333516120910645,0.0,0.0,0.0,skewed
+squad-165,squad,kvzip,0.1,0,570e37590dc6ce1900204e8b,12,Uranium-238.,3.8333516120910645,0.0,0.0,0.0,skewed
+squad-165,squad,kvzip,0.1,0,570e2d500b85d914000d7d09,0,Depleted uranium (238U).,3.8333516120910645,0.0,0.5,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e48100b85d914000d7de6,27,Carbon.,3.8333516120910645,0.0,0.0,0.0,skewed
+squad-165,squad,kvzip,0.1,0,570e4e090dc6ce1900204f35,32,92.,3.8333516120910645,0.0,0.0,0.0,skewed
+squad-165,squad,kvzip,0.1,0,570e366b0b85d914000d7d77,10,Uranium-234.,3.8333516120910645,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e366b0b85d914000d7d79,10,U-233,3.8333516120910645,0.0,0.0,0.0,skewed
+squad-165,squad,kvzip,0.1,0,570e33510dc6ce1900204e76,4,Neutron poison.,3.8333516120910645,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e4eaf0dc6ce1900204f3b,33,Noble gases.,3.8333516120910645,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e366b0b85d914000d7d78,10,About 0.7% of the Earth's crust.,3.8333516120910645,0.0,0.0,0.0,skewed
+squad-165,squad,kvzip,0.1,0,570e4eaf0dc6ce1900204f3d,33,Uranium oxide.,3.8333516120910645,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.1,0,570e47250dc6ce1900204f0a,26,Trapelia involuta.,3.8333516120910645,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e4fe50b85d914000d7e07,35,Silk.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e51b50b85d914000d7e24,36,About 3%.,3.7657647132873535,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e45fe0b85d914000d7ddc,24,"Approximately 40,000.",3.7657647132873535,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e37590dc6ce1900204e88,12,Uranium-238.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e2d500b85d914000d7d0c,0,Its high density.,3.7657647132873535,0.0,0.8,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e366b0b85d914000d7d7a,10,Uranium-233.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e36e30dc6ce1900204e7f,11,HiCap,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e36e30dc6ce1900204e81,11,2012,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e4eaf0dc6ce1900204f3f,33,Cold water.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e37590dc6ce1900204e8b,12,Uranium-238.,3.7657647132873535,0.0,0.0,0.0,skewed
+squad-165,squad,kvzip,0.2,0,570e2d500b85d914000d7d09,0,Depleted uranium.,3.7657647132873535,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e48100b85d914000d7de6,27,Hydrogen.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e4e090dc6ce1900204f35,32,6.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e366b0b85d914000d7d77,10,Uranium-234.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e366b0b85d914000d7d79,10,Uranium-239.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e33510dc6ce1900204e76,4,Neutron poison.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e4eaf0dc6ce1900204f3b,33,Noble gases.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e366b0b85d914000d7d78,10,0.71% of natural uranium.,3.7657647132873535,0.0,0.4,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e4eaf0dc6ce1900204f3d,33,Uranium oxide.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,kvzip,0.2,0,570e47250dc6ce1900204f0a,26,Trapelia involuta.,3.7657647132873535,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,0,570e4fe50b85d914000d7e07,35,Uranium salts are a mordant of silk.,1.441864013671875,0.0,0.2857142857142857,1.0,skewed
+squad-165,squad,hapc,0.1,0,570e51b50b85d914000d7e24,36,About 3%.,1.441864013671875,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,hapc,0.1,0,570e45fe0b85d914000d7ddc,24,"Approximately 2,000 warheads.",1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,0,570e37590dc6ce1900204e88,12,Uranium-238.,1.441864013671875,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,0,570e2d500b85d914000d7d0c,0,High density.,1.441864013671875,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,0,570e366b0b85d914000d7d7a,10,Uranium-238.,1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,0,570e36e30dc6ce1900204e7f,11,Hi-Cap,1.441864013671875,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,0,570e36e30dc6ce1900204e81,11,"I couldn't find any information about a ""HiCap"" announcement.",1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,0,570e4eaf0dc6ce1900204f3f,33,Carbon dioxide.,1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,0,570e37590dc6ce1900204e8b,12,Uranium-238.,1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,0,570e2d500b85d914000d7d09,0,Uranium-238.,1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,0,570e48100b85d914000d7de6,27,Hydrogen gas.,1.441864013671875,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,hapc,0.1,0,570e4e090dc6ce1900204f35,32,92.,1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,0,570e366b0b85d914000d7d77,10,Uranium-234.,1.441864013671875,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,0,570e366b0b85d914000d7d79,10,239U,1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,0,570e33510dc6ce1900204e76,4,Control rods.,1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,0,570e4eaf0dc6ce1900204f3b,33,Noble gases.,1.441864013671875,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,0,570e366b0b85d914000d7d78,10,Less than 0.7%,1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,0,570e4eaf0dc6ce1900204f3d,33,Uranium oxide.,1.441864013671875,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,0,570e47250dc6ce1900204f0a,26,Cladonia rangiferina,1.441864013671875,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,0,570e4fe50b85d914000d7e07,35,Silk.,1.3565380573272705,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,0,570e51b50b85d914000d7e24,36,About 3%.,1.3565380573272705,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,hapc,0.2,0,570e45fe0b85d914000d7ddc,24,"Approximately 40,000.",1.3565380573272705,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,hapc,0.2,0,570e37590dc6ce1900204e88,12,Uranium-238.,1.3565380573272705,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,0,570e2d500b85d914000d7d0c,0,High density.,1.3565380573272705,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,0,570e366b0b85d914000d7d7a,10,Uranium-238.,1.3565380573272705,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,0,570e36e30dc6ce1900204e7f,11,HiCap,1.3565380573272705,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,0,570e36e30dc6ce1900204e81,11,"I couldn't find any information about ""HiCap"" in the document.",1.3565380573272705,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,0,570e4eaf0dc6ce1900204f3f,33,Water.,1.3565380573272705,0.0,0.6666666666666666,0.0,skewed
+squad-165,squad,hapc,0.2,0,570e37590dc6ce1900204e8b,12,Uranium-238.,1.3565380573272705,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,0,570e2d500b85d914000d7d09,0,Depleted uranium.,1.3565380573272705,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,hapc,0.2,0,570e48100b85d914000d7de6,27,Heat.,1.3565380573272705,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,0,570e4e090dc6ce1900204f35,32,Six.,1.3565380573272705,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,0,570e366b0b85d914000d7d77,10,Uranium-234.,1.3565380573272705,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,0,570e366b0b85d914000d7d79,10,239U,1.3565380573272705,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,0,570e33510dc6ce1900204e76,4,Neutron-absorbing materials.,1.3565380573272705,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,0,570e4eaf0dc6ce1900204f3b,33,Noble gases.,1.3565380573272705,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,0,570e366b0b85d914000d7d78,10,0.7%,1.3565380573272705,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,0,570e4eaf0dc6ce1900204f3d,33,Uranium metal in air is coated with uranium oxide.,1.3565380573272705,0.0,0.3636363636363636,1.0,skewed
+squad-165,squad,hapc,0.2,0,570e47250dc6ce1900204f0a,26,Cladonia rangiferina,1.3565380573272705,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,20,570e4fe50b85d914000d7e07,35,Vermilion.,1.3059113025665283,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,20,570e51b50b85d914000d7e24,36,About 3.8%.,1.3059113025665283,0.0,0.0,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e45fe0b85d914000d7ddc,24,"Approximately 2,000 warheads.",1.3059113025665283,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,20,570e37590dc6ce1900204e88,12,Uranium-238.,1.3059113025665283,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e2d500b85d914000d7d0c,0,High density.,1.3059113025665283,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e366b0b85d914000d7d7a,10,Uranium-238.,1.3059113025665283,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,20,570e36e30dc6ce1900204e7f,11,HiCap,1.3059113025665283,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e36e30dc6ce1900204e81,11,"I couldn't find any information about ""HiCap"" in the provided text.",1.3059113025665283,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,20,570e4eaf0dc6ce1900204f3f,33,Cold water.,1.3059113025665283,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e37590dc6ce1900204e8b,12,Depleted uranium.,1.3059113025665283,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e2d500b85d914000d7d09,0,Depleted uranium.,1.3059113025665283,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e48100b85d914000d7de6,27,Hydrogen.,1.3059113025665283,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e4e090dc6ce1900204f35,32,92.,1.3059113025665283,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,20,570e366b0b85d914000d7d77,10,Uranium-234.,1.3059113025665283,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e366b0b85d914000d7d79,10,U-236,1.3059113025665283,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,20,570e33510dc6ce1900204e76,4,Lead.,1.3059113025665283,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,20,570e4eaf0dc6ce1900204f3b,33,Noble gases.,1.3059113025665283,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e366b0b85d914000d7d78,10,0.72%,1.3059113025665283,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.1,20,570e4eaf0dc6ce1900204f3d,33,Uranium oxide.,1.3059113025665283,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.1,20,570e47250dc6ce1900204f0a,26,Cladonia rangiferina,1.3059113025665283,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,20,570e4fe50b85d914000d7e07,35,Vermilion.,1.3293447494506836,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,20,570e51b50b85d914000d7e24,36,About 3%,1.3293447494506836,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e45fe0b85d914000d7ddc,24,"Approximately 2,000 warheads.",1.3293447494506836,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,20,570e37590dc6ce1900204e88,12,Uranium-238.,1.3293447494506836,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e2d500b85d914000d7d0c,0,High density.,1.3293447494506836,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e366b0b85d914000d7d7a,10,Uranium-238.,1.3293447494506836,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,20,570e36e30dc6ce1900204e7f,11,HiCap,1.3293447494506836,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e36e30dc6ce1900204e81,11,"I couldn't find any information about ""HiCap"" in the provided text.",1.3293447494506836,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,20,570e4eaf0dc6ce1900204f3f,33,Cold water.,1.3293447494506836,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e37590dc6ce1900204e8b,12,Depleted uranium.,1.3293447494506836,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e2d500b85d914000d7d09,0,Depleted uranium.,1.3293447494506836,0.0,0.6666666666666666,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e48100b85d914000d7de6,27,Hydrogen.,1.3293447494506836,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e4e090dc6ce1900204f35,32,Six.,1.3293447494506836,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,20,570e366b0b85d914000d7d77,10,Uranium-234.,1.3293447494506836,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e366b0b85d914000d7d79,10,U-233.,1.3293447494506836,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,20,570e33510dc6ce1900204e76,4,Neutron-absorbing materials.,1.3293447494506836,0.0,0.0,0.0,skewed
+squad-165,squad,hapc,0.2,20,570e4eaf0dc6ce1900204f3b,33,Noble gases.,1.3293447494506836,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e366b0b85d914000d7d78,10,0.0071%,1.3293447494506836,0.0,0.0,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e4eaf0dc6ce1900204f3d,33,Uranium oxide.,1.3293447494506836,1.0,1.0,1.0,skewed
+squad-165,squad,hapc,0.2,20,570e47250dc6ce1900204f0a,26,Trapelia.,1.3293447494506836,0.0,0.6666666666666666,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a85fc111d821400f38bb7,42,U.S. Highway 27.,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a829934ae481900deab62,36,Over 100.,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a7b02111d821400f38b52,23,"Detroit, Michigan.",1.43760085105896,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,closed_book,0.0,0,572a85fc111d821400f38bba,42,Miami Avenue or Flagler Street.,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a7b02111d821400f38b55,23,1990.,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a8309111d821400f38b8a,37,Approximately 4.4 square kilometers.,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a7b02111d821400f38b56,23,24th.,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a74697a1753140016af9c,11,Downtown Miami.,1.43760085105896,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,closed_book,0.0,0,572a7b02111d821400f38b53,23,"Detroit, Michigan.",1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a8430111d821400f38b9c,39,"Over 100,000 daily users.",1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a85fc111d821400f38bb9,42,Grid system.,1.43760085105896,0.0,0.5,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a70a327b69114009ef5b6,3,"Winter Park, Florida.",1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a76c2fed8de19000d5c3f,15,8th largest.,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a813cbe1ee31400cb804f,33,"Among the top television markets in Florida, Miami ranks 4th.",1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a8658111d821400f38bc2,43,Rickenbacker Causeway.,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a76c2fed8de19000d5c3b,15,Approximately 70%.,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a71897a1753140016af77,5,I don't have information on the specific incident involving Quigg and an African-American,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a8395111d821400f38b92,38,Over 80 stations.,1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a813cbe1ee31400cb804e,33,"Miami, Florida.",1.43760085105896,0.0,0.0,0.0,skewed
+squad-279,squad,closed_book,0.0,0,572a8568f75d5e190021fb42,41,Tampa.,1.43760085105896,1.0,1.0,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a85fc111d821400f38bb7,42,U.S. Highway 41.,1.3789920806884766,0.0,0.0,0.0,skewed
+squad-279,squad,full_cache,1.0,0,572a829934ae481900deab62,36,Seventy international cities.,1.3789920806884766,0.0,0.5,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a7b02111d821400f38b52,23,"Detroit, Michigan.",1.3789920806884766,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a85fc111d821400f38bba,42,"""SE""",1.3789920806884766,0.0,0.0,0.0,skewed
+squad-279,squad,full_cache,1.0,0,572a7b02111d821400f38b55,23,2001.,1.3789920806884766,1.0,1.0,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a8309111d821400f38b8a,37,2 km2.,1.3789920806884766,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a7b02111d821400f38b56,23,Fifth-richest city.,1.3789920806884766,0.0,0.0,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a74697a1753140016af9c,11,Downtown with Coral Gables.,1.3789920806884766,0.0,0.4,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a7b02111d821400f38b53,23,"El Paso, Texas.",1.3789920806884766,0.0,0.8,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a8430111d821400f38b9c,39,"Over 150,000.",1.3789920806884766,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a85fc111d821400f38bb9,42,Miami Grid.,1.3789920806884766,1.0,1.0,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a70a327b69114009ef5b6,3,"Cleveland, Ohio.",1.3789920806884766,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a76c2fed8de19000d5c3f,15,Seventh largest.,1.3789920806884766,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a813cbe1ee31400cb804f,33,Second-largest.,1.3789920806884766,0.0,0.0,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a8658111d821400f38bc2,43,Broad Causeway.,1.3789920806884766,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a76c2fed8de19000d5c3b,15,Less than one-thirteenth.,1.3789920806884766,0.0,0.5,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a71897a1753140016af77,5,Bellboy.,1.3789920806884766,1.0,1.0,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a8395111d821400f38b92,38,23 stations.,1.3789920806884766,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a813cbe1ee31400cb804e,33,Doral.,1.3789920806884766,1.0,1.0,1.0,skewed
+squad-279,squad,full_cache,1.0,0,572a8568f75d5e190021fb42,41,Tampa.,1.3789920806884766,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a85fc111d821400f38bb7,42,Tamiami Highway.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a829934ae481900deab62,36,Over 100.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a7b02111d821400f38b52,23,Detroit.,1.4280357360839844,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a85fc111d821400f38bba,42,NW,1.4280357360839844,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a7b02111d821400f38b55,23,2001,1.4280357360839844,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a8309111d821400f38b8a,37,Approximately 1.5 square kilometers.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a7b02111d821400f38b56,23,Among the top 10.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a74697a1753140016af9c,11,Coral Way connects to Coral Gables via a bridge.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a7b02111d821400f38b53,23,Miami.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a8430111d821400f38b9c,39,"Over 100,000 daily commuters.",1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a85fc111d821400f38bb9,42,Miami Grid.,1.4280357360839844,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a70a327b69114009ef5b6,3,Not mentioned in the text.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a76c2fed8de19000d5c3f,15,24th largest metropolitan area.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a813cbe1ee31400cb804f,33,Second.,1.4280357360839844,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a8658111d821400f38bc2,43,Rickenbacker Causeway.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a76c2fed8de19000d5c3b,15,Approximately 70%.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a71897a1753140016af77,5,I couldn't find any information about an African-American man killed by Quigg.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a8395111d821400f38b92,38,Six.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a813cbe1ee31400cb804e,33,Downtown Miami.,1.4280357360839844,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.1,0,572a8568f75d5e190021fb42,41,Tampa.,1.4280357360839844,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a85fc111d821400f38bb7,42,Tamiami Highway.,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a829934ae481900deab62,36,Over 100.,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a7b02111d821400f38b52,23,Detroit.,1.298931360244751,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a85fc111d821400f38bba,42,NW,1.298931360244751,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a7b02111d821400f38b55,23,2001,1.298931360244751,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a8309111d821400f38b8a,37,Approximately 1.5 square kilometers.,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a7b02111d821400f38b56,23,Second,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a74697a1753140016af9c,11,Coral Way connects to Coral Gables.,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a7b02111d821400f38b53,23,Detroit.,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a8430111d821400f38b9c,39,"Over 200,000 daily commuters.",1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a85fc111d821400f38bb9,42,Miami Grid.,1.298931360244751,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a70a327b69114009ef5b6,3,Not mentioned in the text.,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a76c2fed8de19000d5c3f,15,42nd.,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a813cbe1ee31400cb804f,33,Second.,1.298931360244751,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a8658111d821400f38bc2,43,Rickenbacker Causeway.,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a76c2fed8de19000d5c3b,15,Less than 20%.,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a71897a1753140016af77,5,I couldn't find any information about an African-American man killed by Quigg in,1.298931360244751,0.0,0.0,0.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a8395111d821400f38b92,38,23 stations.,1.298931360244751,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a813cbe1ee31400cb804e,33,Doral.,1.298931360244751,1.0,1.0,1.0,skewed
+squad-279,squad,expected_attention,0.2,0,572a8568f75d5e190021fb42,41,Tampa.,1.298931360244751,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a85fc111d821400f38bb7,42,US Highway 41.,3.829029083251953,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.1,0,572a829934ae481900deab62,36,Over 70.,3.829029083251953,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.1,0,572a7b02111d821400f38b52,23,"Detroit, Michigan.",3.829029083251953,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a85fc111d821400f38bba,42,NW,3.829029083251953,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a7b02111d821400f38b55,23,2001.,3.829029083251953,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a8309111d821400f38b8a,37,Approximately 1.2 square kilometers.,3.829029083251953,0.0,0.0,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a7b02111d821400f38b56,23,Fifth-richest city in the United States.,3.829029083251953,0.0,0.0,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a74697a1753140016af9c,11,The Miami River.,3.829029083251953,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.1,0,572a7b02111d821400f38b53,23,"El Paso, Texas.",3.829029083251953,0.0,0.8,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a8430111d821400f38b9c,39,Over 35 million.,3.829029083251953,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.1,0,572a85fc111d821400f38bb9,42,Miami Grid,3.829029083251953,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a70a327b69114009ef5b6,3,"Cleveland, Ohio.",3.829029083251953,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a76c2fed8de19000d5c3f,15,8th.,3.829029083251953,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.1,0,572a813cbe1ee31400cb804f,33,Miami ranks second.,3.829029083251953,0.0,0.5,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a8658111d821400f38bc2,43,Broad Causeway.,3.829029083251953,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a76c2fed8de19000d5c3b,15,Approximately 25%.,3.829029083251953,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.1,0,572a71897a1753140016af77,5,Bellboy.,3.829029083251953,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a8395111d821400f38b92,38,23 stations.,3.829029083251953,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,kvzip,0.1,0,572a813cbe1ee31400cb804e,33,Herald Plaza.,3.829029083251953,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.1,0,572a8568f75d5e190021fb42,41,Tampa,3.829029083251953,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a85fc111d821400f38bb7,42,SW 8th St.,3.7408950328826904,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a829934ae481900deab62,36,Seventy.,3.7408950328826904,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a7b02111d821400f38b52,23,"Detroit, Michigan.",3.7408950328826904,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a85fc111d821400f38bba,42,NW,3.7408950328826904,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a7b02111d821400f38b55,23,2001.,3.7408950328826904,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a8309111d821400f38b8a,37,518 km².,3.7408950328826904,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.2,0,572a7b02111d821400f38b56,23,Fifth-richest city.,3.7408950328826904,0.0,0.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a74697a1753140016af9c,11,Coral Gables.,3.7408950328826904,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.2,0,572a7b02111d821400f38b53,23,"El Paso, Texas.",3.7408950328826904,0.0,0.8,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a8430111d821400f38b9c,39,"Over 150,000.",3.7408950328826904,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a85fc111d821400f38bb9,42,The Miami Grid.,3.7408950328826904,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a70a327b69114009ef5b6,3,Cleveland.,3.7408950328826904,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a76c2fed8de19000d5c3f,15,7th largest.,3.7408950328826904,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.2,0,572a813cbe1ee31400cb804f,33,Second,3.7408950328826904,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a8658111d821400f38bc2,43,Broad Causeway.,3.7408950328826904,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a76c2fed8de19000d5c3b,15,Less than one-third.,3.7408950328826904,0.0,0.0,0.0,skewed
+squad-279,squad,kvzip,0.2,0,572a71897a1753140016af77,5,Bellboy.,3.7408950328826904,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a8395111d821400f38b92,38,23 stations.,3.7408950328826904,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a813cbe1ee31400cb804e,33,Doral.,3.7408950328826904,1.0,1.0,1.0,skewed
+squad-279,squad,kvzip,0.2,0,572a8568f75d5e190021fb42,41,Tampa.,3.7408950328826904,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,0,572a85fc111d821400f38bb7,42,Tamiami Highway.,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a829934ae481900deab62,36,Over 100.,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a7b02111d821400f38b52,23,Detroit.,1.08921480178833,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,0,572a85fc111d821400f38bba,42,"""NW""",1.08921480178833,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,0,572a7b02111d821400f38b55,23,2001,1.08921480178833,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,0,572a8309111d821400f38b8a,37,Approximately 1.5 square kilometers.,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a7b02111d821400f38b56,23,Fifth.,1.08921480178833,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,0,572a74697a1753140016af9c,11,Coral Gables.,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a7b02111d821400f38b53,23,Detroit,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a8430111d821400f38b9c,39,"Over 150,000 daily commuters.",1.08921480178833,0.0,0.4,1.0,skewed
+squad-279,squad,hapc,0.1,0,572a85fc111d821400f38bb9,42,Numerical Grid,1.08921480178833,0.0,0.5,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a70a327b69114009ef5b6,3,Not mentioned in the document.,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a76c2fed8de19000d5c3f,15,42nd.,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a813cbe1ee31400cb804f,33,Second.,1.08921480178833,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,0,572a8658111d821400f38bc2,43,Tamiami.,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a76c2fed8de19000d5c3b,15,Approximately 40%,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a71897a1753140016af77,5,Bellhop.,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a8395111d821400f38b92,38,23,1.08921480178833,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,0,572a813cbe1ee31400cb804e,33,Hialeah Gardens.,1.08921480178833,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,0,572a8568f75d5e190021fb42,41,Tampa.,1.08921480178833,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,0,572a85fc111d821400f38bb7,42,Tamiami Highway.,1.047900915145874,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a829934ae481900deab62,36,Over 100.,1.047900915145874,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a7b02111d821400f38b52,23,Detroit.,1.047900915145874,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,0,572a85fc111d821400f38bba,42,"""SE""",1.047900915145874,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a7b02111d821400f38b55,23,2001,1.047900915145874,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,0,572a8309111d821400f38b8a,37,Approximately 1.5 square kilometers.,1.047900915145874,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a7b02111d821400f38b56,23,Fifth,1.047900915145874,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,0,572a74697a1753140016af9c,11,Coral Gables.,1.047900915145874,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a7b02111d821400f38b53,23,Miami,1.047900915145874,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a8430111d821400f38b9c,39,"Over 150,000.",1.047900915145874,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,hapc,0.2,0,572a85fc111d821400f38bb9,42,Numerical Grid,1.047900915145874,0.0,0.5,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a70a327b69114009ef5b6,3,"Cleveland, Ohio.",1.047900915145874,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,hapc,0.2,0,572a76c2fed8de19000d5c3f,15,42nd.,1.047900915145874,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a813cbe1ee31400cb804f,33,Second,1.047900915145874,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,0,572a8658111d821400f38bc2,43,Tamiami.,1.047900915145874,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a76c2fed8de19000d5c3b,15,Less than 1%.,1.047900915145874,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a71897a1753140016af77,5,Bellboy.,1.047900915145874,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,0,572a8395111d821400f38b92,38,23,1.047900915145874,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,0,572a813cbe1ee31400cb804e,33,Herald Plaza.,1.047900915145874,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,0,572a8568f75d5e190021fb42,41,Tampa.,1.047900915145874,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,20,572a85fc111d821400f38bb7,42,Tamiami Highway.,1.0894770622253418,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,20,572a829934ae481900deab62,36,Over 70.,1.0894770622253418,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,20,572a7b02111d821400f38b52,23,Detroit.,1.0894770622253418,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,20,572a85fc111d821400f38bba,42,"""NW""",1.0894770622253418,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,20,572a7b02111d821400f38b55,23,2001,1.0894770622253418,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,20,572a8309111d821400f38b8a,37,Approximately 1.5 square kilometers.,1.0894770622253418,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,20,572a7b02111d821400f38b56,23,Fifth,1.0894770622253418,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,20,572a74697a1753140016af9c,11,Coral Way connects to Coral Gables via a bridge.,1.0894770622253418,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,20,572a7b02111d821400f38b53,23,Miami,1.0894770622253418,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,20,572a8430111d821400f38b9c,39,"Over 150,000 daily commuters.",1.0894770622253418,0.0,0.4,1.0,skewed
+squad-279,squad,hapc,0.1,20,572a85fc111d821400f38bb9,42,Miami Grid,1.0894770622253418,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,20,572a70a327b69114009ef5b6,3,"Cleveland, Ohio",1.0894770622253418,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,hapc,0.1,20,572a76c2fed8de19000d5c3f,15,42nd.,1.0894770622253418,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,20,572a813cbe1ee31400cb804f,33,Second,1.0894770622253418,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,20,572a8658111d821400f38bc2,43,Tamiami.,1.0894770622253418,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,20,572a76c2fed8de19000d5c3b,15,Less than one-third.,1.0894770622253418,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,20,572a71897a1753140016af77,5,Police officer,1.0894770622253418,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,20,572a8395111d821400f38b92,38,23,1.0894770622253418,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.1,20,572a813cbe1ee31400cb804e,33,Herald Park.,1.0894770622253418,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.1,20,572a8568f75d5e190021fb42,41,Tampa.,1.0894770622253418,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a85fc111d821400f38bb7,42,Tamiami Highway.,1.0599238872528076,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,20,572a829934ae481900deab62,36,Seventy.,1.0599238872528076,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a7b02111d821400f38b52,23,Detroit.,1.0599238872528076,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a85fc111d821400f38bba,42,"""SE""",1.0599238872528076,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,20,572a7b02111d821400f38b55,23,2001,1.0599238872528076,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a8309111d821400f38b8a,37,Approximately 1.5 square kilometers.,1.0599238872528076,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,20,572a7b02111d821400f38b56,23,Fifth-richest,1.0599238872528076,0.0,0.0,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a74697a1753140016af9c,11,Coral Gables.,1.0599238872528076,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,20,572a7b02111d821400f38b53,23,"El Paso, Texas.",1.0599238872528076,0.0,0.8,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a8430111d821400f38b9c,39,"Over 150,000.",1.0599238872528076,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a85fc111d821400f38bb9,42,Miami Grid,1.0599238872528076,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a70a327b69114009ef5b6,3,"Cleveland, Ohio",1.0599238872528076,0.0,0.6666666666666666,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a76c2fed8de19000d5c3f,15,42nd.,1.0599238872528076,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,20,572a813cbe1ee31400cb804f,33,Second,1.0599238872528076,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a8658111d821400f38bc2,43,Tamiami.,1.0599238872528076,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,20,572a76c2fed8de19000d5c3b,15,Less than one-third.,1.0599238872528076,0.0,0.0,0.0,skewed
+squad-279,squad,hapc,0.2,20,572a71897a1753140016af77,5,Bellboy,1.0599238872528076,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a8395111d821400f38b92,38,23,1.0599238872528076,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a813cbe1ee31400cb804e,33,Doral.,1.0599238872528076,1.0,1.0,1.0,skewed
+squad-279,squad,hapc,0.2,20,572a8568f75d5e190021fb42,41,Tampa.,1.0599238872528076,1.0,1.0,1.0,skewed

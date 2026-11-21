@@ -1,0 +1,39 @@
+{
+  "model": "/blue/eee6778/spriyadarshani/models/Llama-3.1-8B-Instruct",
+  "device": "cuda",
+  "dataset": "squad",
+  "stream": "shuffled",
+  "split": "eval",
+  "n_docs": 30,
+  "n_future": 20,
+  "checkpoints": [
+    0,
+    20
+  ],
+  "keeps": [
+    0.1,
+    0.2
+  ],
+  "agnostic": [
+    "streaming_llm",
+    "expected_attention",
+    "kvzip"
+  ],
+  "history_methods": [
+    "first_query",
+    "snapkv_last_n",
+    "hapc",
+    "hapc_no_prior",
+    "hapc_no_decay"
+  ],
+  "params": "results/d3/tune_acc/chosen_params.json",
+  "lam": 0.95,
+  "n0": 20,
+  "prior_transform": "softmax",
+  "blend": "rank",
+  "no_oracles": false,
+  "max_new_tokens": 16,
+  "data_dir": "data/raw",
+  "synthetic_sentences": 3000,
+  "out": "results/d3/llama8b"
+}
