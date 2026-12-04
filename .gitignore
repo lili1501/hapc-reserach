@@ -25,3 +25,11 @@ __pycache__/
 .DS_Store
 
 *.zip
+logs/
+*.tgz
+*_report*.txt
+*.out
+__pycache__/
+
+results/
+*.zip

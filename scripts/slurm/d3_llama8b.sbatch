@@ -11,7 +11,7 @@
 #SBATCH --array=0-2
 #SBATCH --output=results/logs/%x_%A_%a.out
 set -eo pipefail
-export MODEL=/blue/eee6778/spriyadarshani/models/Llama-3.1-8B-Instruct
+export MODEL=/orange/parisa.rashidi/spriyadarshani/models/llama31_8b_instruct
 source scripts/slurm/env.sh
 export TQDM_MININTERVAL=30 HF_HUB_DISABLE_PROGRESS_BARS=1
 ORDERS=(skewed shuffled ordered)

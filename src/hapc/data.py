@@ -41,6 +41,9 @@ class Question:
     gold: Optional[int] = None  # QuALITY: 0-based index of the correct option
     region: Optional[int] = None  # paragraph (SQuAD) or topic (synthetic) the question is about
     evidence: list[tuple[int, int]] = field(default_factory=list)  # char spans in Document.text holding the answer
+    prefix: Optional[str] = None  # RULER: answer prefix the model completes (question text is then used as-is)
+    max_new_tokens: Optional[int] = None  # RULER: generation length for this question
+    match_all: bool = False  # RULER: correct only if EVERY gold answer appears in the prediction
 
 
 @dataclass

@@ -156,13 +156,21 @@ def retained_mass(mask: np.ndarray, attn: np.ndarray) -> float:
     return float(np.mean(np.sum(a * mask, axis=-1)))
 
 
-def prior_budgets(prior_raw: np.ndarray, keep: float, n_sink: int = 4) -> np.ndarray:
-    """How many tokens each (layer, head) keeps when the budget is shared GLOBALLY by the prior's scores.
+def prior_budgets(prior_raw: np.ndarray, keep: float, n_sink: int = 4, mode: str = "global",
+                  alpha_safeguard: float = 0.20) -> np.ndarray:
+    """How many tokens each (layer, head) keeps under the base method's own allocation.
 
-    Mirrors KVzip's allocation (kvpress KVzipPress.compress_post, layerwise=False): sinks get the top score,
-    then the int(numel * (1 - keep)) lowest-scoring (layer, head, token) entries are dropped across the whole cache.
+    mode="global": KVzip's allocation (kvpress KVzipPress.compress_post, layerwise=False): sinks get the top
+      score, then the int(numel * (1 - keep)) lowest-scoring (layer, head, token) entries are dropped across the
+      whole cache.
+    mode="adakv": AdaKV's allocation (kvpress AdaKVPress): every layer keeps the same share; inside a layer the
+      heads compete for it, after each head's top alpha_safeguard * n_kept tokens are protected.
     Returns an int array (layers, kv_heads).
     """
+    if mode == "adakv":
+        return _adakv_budgets(protect(prior_raw, n_sink), keep, alpha_safeguard)
+    if mode != "global":
+        raise ValueError(f"unknown prior allocation {mode!r}")
     s = protect(prior_raw, n_sink)
     flat = s.reshape(-1)
     n_drop = int(flat.size * (1.0 - keep))
@@ -170,6 +178,26 @@ def prior_budgets(prior_raw: np.ndarray, keep: float, n_sink: int = 4) -> np.nda
     if n_drop > 0:
         keep_flat[np.argpartition(flat, n_drop - 1)[:n_drop]] = False
     return keep_flat.reshape(s.shape).sum(axis=-1)
+
+
+def _adakv_budgets(s: np.ndarray, keep: float, alpha: float) -> np.ndarray:
+    n_layers, n_heads, n_tok = s.shape
+    ratio = 1.0 - keep   # same arithmetic as kvpress compute_n_kept(k_len, compression_ratio)
+    n_kept = 0 if ratio >= 1.0 else max(1, int(n_tok * (1 - ratio)))
+    n_safe = (max(1, int(n_kept * alpha)) if n_kept > 0 else 0) if alpha > 0 else 0
+    out = np.zeros((n_layers, n_heads), dtype=int)
+    for li in range(n_layers):
+        x = s[li].astype(np.float64).copy()
+        if n_safe > 0:
+            top = np.argpartition(-x, n_safe - 1, axis=-1)[:, :n_safe]
+            np.put_along_axis(x, top, np.inf, axis=-1)
+        flat = x.reshape(-1)
+        n_drop = n_heads * (n_tok - n_kept)
+        keep_flat = np.ones(flat.size, dtype=bool)
+        if n_drop > 0:
+            keep_flat[np.argpartition(flat, n_drop - 1)[:n_drop]] = False
+        out[li] = keep_flat.reshape(n_heads, n_tok).sum(axis=-1)
+    return out
 
 
 def mask_with_budgets(scores: np.ndarray, budgets: np.ndarray, n_sink: int = 4) -> np.ndarray:

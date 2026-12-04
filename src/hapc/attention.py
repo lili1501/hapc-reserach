@@ -18,6 +18,16 @@ from transformers.models.llama.modeling_llama import repeat_kv, rotate_half
 
 from kvpress.utils import get_prerope_query_states
 
+from .gemma import compressible_layers, language_model
+
+
+def scaled_logits(module, qk: torch.Tensor) -> torch.Tensor:
+    """q.k divided by the attention scale. Llama/Mistral: exactly the original `/ sqrt(head_dim)` (bit-identical
+    to all earlier runs). Gemma-3 sets its own scale (query_pre_attn_scalar ** -0.5), so use module.scaling."""
+    if hasattr(module, "is_sliding"):
+        return qk * module.scaling
+    return qk / math.sqrt(module.head_dim)
+
 
 @contextmanager
 def _attention_hooks(model, context_len: int, store: dict, last_n: int | None = None):
@@ -36,7 +46,7 @@ def _attention_hooks(model, context_len: int, store: dict, last_n: int | None = 
         cos, sin = kwargs["position_embeddings"]
         q = q * cos.unsqueeze(1) + rotate_half(q) * sin.unsqueeze(1)
         k = repeat_kv(keys, groups)
-        logits = torch.matmul(q, k.transpose(2, 3)) / math.sqrt(module.head_dim)
+        logits = scaled_logits(module, torch.matmul(q, k.transpose(2, 3)))
         k_len = k.shape[2]
         # question token t may see the whole context and question tokens <= t
         mask = torch.full((q_len, k_len), float("-inf"), device=logits.device)
@@ -50,8 +60,8 @@ def _attention_hooks(model, context_len: int, store: dict, last_n: int | None = 
         store[module.layer_idx] = attn[0].detach().cpu()
         return output
 
-    lm = model.model.language_model if hasattr(model.model, "language_model") else model.model
-    handles = [layer.self_attn.register_forward_hook(hook, with_kwargs=True) for layer in lm.layers]
+    layers = language_model(model).layers   # Gemma-3: full-attention layers only (sliding layers are not compressed)
+    handles = [layers[i].self_attn.register_forward_hook(hook, with_kwargs=True) for i in compressible_layers(model)]
     try:
         yield
     finally:

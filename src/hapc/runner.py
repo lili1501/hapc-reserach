@@ -13,6 +13,7 @@ phase), then the cache is compressed. The cost of that collection is timed.
 from __future__ import annotations
 
 import time
+from pathlib import Path
 from dataclasses import dataclass, field
 from typing import Optional
 
@@ -22,9 +23,13 @@ from transformers import DynamicCache, pipeline
 
 import kvpress  # noqa: F401  (registers the "kv-press-text-generation" pipeline)
 from kvpress import ExpectedAttentionPress, KVzipPress, SnapKVPress, StreamingLLMPress
+import kvpress as _kvp
 
+from .alloc import (headkv_budgets, AllocConfig, alloc_budgets_from_history, alloc_budgets_from_profile, budget_stats,
+                    history_budget_shares)
 from .attention import answer_attention, question_attention
 from .data import Document, Question
+from .gemma import KVzipAnyPress, compressible_layers, make_cache, text_config
 from .metrics import contains_answer, exact_match, f1, parse_choice
 from .presses import CapturePress, KVzipCapturePress, MaskPress, PrecomputedScorePress
 from .scoring import (HistoryScorer, keep_mask, mask_with_budgets, prior_budgets, protect, retained_mass,
@@ -43,6 +48,8 @@ def format_context(doc: Optional[Document]) -> str:
 
 
 def format_question(q: Question) -> str:
+    if q.prefix is not None:   # RULER: its own instruction + answer prefix
+        return q.text
     if q.options is not None:
         opts = "\n".join(f"{i + 1}. {o}" for i, o in enumerate(q.options))
         return f"Question: {q.text}\n{opts}\nAnswer with the number of the correct option only."
@@ -53,6 +60,9 @@ def grade(q: Question, prediction: str) -> dict:
     if q.options is not None:
         choice = parse_choice(prediction, len(q.options))
         return {"correct": float(choice == q.gold)}
+    if q.match_all:   # RULER multi-answer tasks: every gold string must appear
+        return {"em": exact_match(prediction, q.answers), "f1": f1(prediction, q.answers),
+                "correct": float(all(contains_answer(prediction, [a]) for a in q.answers))}
     return {
         "em": exact_match(prediction, q.answers),
         "f1": f1(prediction, q.answers),
@@ -63,10 +73,39 @@ def grade(q: Question, prediction: str) -> dict:
 # --------------------------------------------------------------------------- pipeline
 
 
+# The corrected pre-tokenizer pattern transformers applies with fix_mistral_regex=True (copied from transformers 5.x).
+MISTRAL_FIXED_REGEX = (r"[^\r\n\p{L}\p{N}]?[\p{Lu}\p{Lt}\p{Lm}\p{Lo}\p{M}]*[\p{Ll}\p{Lm}\p{Lo}\p{M}]+|"
+                       r"[^\r\n\p{L}\p{N}]?[\p{Lu}\p{Lt}\p{Lm}\p{Lo}\p{M}]+[\p{Ll}\p{Lm}\p{Lo}\p{M}]*|"
+                       r"\p{N}| ?[^\s\p{L}\p{N}]+[\r\n/]*|\s*[\r\n]+|\s+(?!\S)|\s+")
+
+
+def fix_mistral_regex(tok) -> str:
+    """Same change as transformers' fix_mistral_regex=True: replace the first Split pre-tokenizer's pattern."""
+    import json as _json
+    import tokenizers
+    js = _json.loads(tok.backend_tokenizer.to_str())
+    pt = js.get("pre_tokenizer") or {}
+    if pt.get("type") == "Sequence" and pt.get("pretokenizers") and pt["pretokenizers"][0].get("type") == "Split":
+        old = pt["pretokenizers"][0]["pattern"].get("Regex")
+        if old == MISTRAL_FIXED_REGEX:
+            return "regex already correct"
+        pt["pretokenizers"][0] = {"type": "Split", "pattern": {"Regex": MISTRAL_FIXED_REGEX},
+                                  "behavior": "Isolated", "invert": False}
+        tok._tokenizer = tokenizers.Tokenizer.from_str(_json.dumps(js))
+        return "Mistral pre-tokenizer regex fixed (same pattern as transformers' fix_mistral_regex=True)"
+    return f"NOT patched: unexpected pre-tokenizer {pt.get('type')!r}"
+
+
 def load_pipeline(model_name: str, device: str = "cuda", dtype=torch.bfloat16, attn_impl: str = "sdpa"):
+    tok = None
+    if (Path(model_name) / "tekken.json").exists():   # Mistral "tekken" tokenizers (e.g. Mistral-NeMo) ship a
+        from transformers import AutoTokenizer           # wrong pre-tokenizer regex; transformers asks for a fix
+        tok = AutoTokenizer.from_pretrained(model_name)  # (its fix_mistral_regex flag crashes in this version)
+        print("tokenizer: " + fix_mistral_regex(tok), flush=True)
     return pipeline(
         "kv-press-text-generation",
         model=model_name,
+        tokenizer=tok,
         device=device,
         model_kwargs={"dtype": dtype, "attn_implementation": attn_impl},
     )
@@ -74,7 +113,7 @@ def load_pipeline(model_name: str, device: str = "cuda", dtype=torch.bfloat16, a
 
 def kv_bytes_per_token(model) -> int:
     """Bytes one context token occupies in the KV cache (K and V, all layers and KV heads)."""
-    cfg = model.config
+    cfg = text_config(model)
     head_dim = getattr(cfg, "head_dim", None) or cfg.hidden_size // cfg.num_attention_heads
     itemsize = torch.finfo(model.dtype).bits // 8
     return 2 * cfg.num_hidden_layers * cfg.num_key_value_heads * head_dim * itemsize
@@ -86,16 +125,54 @@ def _sync():
 
 
 def answer(pipe, context: str, questions: list[Question], press=None, max_new_tokens: int = 16) -> list[str]:
-    out = pipe(context, questions=[format_question(q) for q in questions], press=press, max_new_tokens=max_new_tokens)
+    prefixes = {q.prefix for q in questions}
+    if len(prefixes) > 1:   # different answer prefixes: answer one question at a time
+        return [answer(pipe, context, [q], press, max_new_tokens)[0] for q in questions]
+    mnt = max([q.max_new_tokens or max_new_tokens for q in questions] or [max_new_tokens])
+    kw = {"answer_prefix": next(iter(prefixes))} if None not in prefixes else {}
+    out = pipe(context, questions=[format_question(q) for q in questions], press=press, max_new_tokens=mnt,
+               cache=make_cache(pipe.model), **kw)
     return out["answers"]
 
 
 QUERY_AGNOSTIC = {
     "streaming_llm": lambda r: StreamingLLMPress(compression_ratio=r),
     "expected_attention": lambda r: ExpectedAttentionPress(compression_ratio=r),
-    "kvzip": lambda r: KVzipPress(compression_ratio=r),
+    "kvzip": lambda r: KVzipAnyPress(compression_ratio=r),   # = KVPress KVzipPress; also runs on Gemma-3
     "snapkv_context_end": lambda r: SnapKVPress(compression_ratio=r),  # window = end of context, no question
+    # --- week-1 baselines from KVPress 0.5.5 (all compress the context before any question is seen) ---
+    "adakv_expected_attention": lambda r: _kvp.AdaKVPress(press=_kvp.ExpectedAttentionPress(compression_ratio=r)),
+    "criticalkv_ada": lambda r: _kvp.CriticalAdaKVPress(press=_kvp.ExpectedAttentionPress(compression_ratio=r)),
+    "pyramidkv_context_end": lambda r: _kvp.PyramidKVPress(compression_ratio=r),
+    "keydiff": lambda r: _kvp.KeyDiffPress(compression_ratio=r),
+    "knorm": lambda r: _kvp.KnormPress(compression_ratio=r),
+    "tova": lambda r: _kvp.TOVAPress(compression_ratio=r),
+    "compactor": lambda r: _kvp.CompactorPress(compression_ratio=r),
+    # need model-specific weights / patterns (Llama-3.1-8B, Mistral); skipped automatically otherwise
+    "kvzap": lambda r: _kvp.KVzapPress(compression_ratio=r, model_type="mlp"),
+    "fastkvzip": lambda r: _kvp.FastKVzipPress(compression_ratio=r),
+    "duo_attention": lambda r: _kvp.DuoAttentionPress(head_compression_ratio=r),
 }
+
+# Presses that load per-model weights look them up by model.config.name_or_path. With a local model folder
+# the name does not match, so we temporarily set the Hugging Face name these presses expect.
+DUO_NAMES = {  # names used in KVPress's DuoAttention PATTERNS_DICT
+    "meta-llama/Llama-3.1-8B-Instruct": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "meta-llama/Meta-Llama-3.1-8B-Instruct": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "mistralai/Mistral-7B-Instruct-v0.3": "mistralai/Mistral-7B-Instruct-v0.3",
+    "mistralai/Mistral-7B-Instruct-v0.2": "mistralai/Mistral-7B-Instruct-v0.2",
+}
+
+
+def press_model_name(method: str, hf_name: str | None, local_name: str) -> str:
+    if not hf_name:
+        return local_name
+    if method == "duo_attention":
+        return DUO_NAMES.get(hf_name, hf_name)
+    if method == "kvzap":
+        return hf_name          # -> nvidia/KVzap-mlp-<last part of the name>
+    return local_name           # fastkvzip and the rest work from the local folder
+
 
 HISTORY_METHODS = ("first_query", "snapkv_last_n", "hapc", "hapc_no_prior", "hapc_no_decay")
 
@@ -137,7 +214,7 @@ def kvzip_scores(pipe, context_ids) -> tuple[np.ndarray, float]:
     _sync()
     t0 = time.perf_counter()
     with press(pipe.model):
-        pipe.model.model(input_ids=context_ids, past_key_values=DynamicCache())
+        pipe.model.model(input_ids=context_ids, past_key_values=make_cache(pipe.model))
     _sync()
     if press.captured is None:
         raise RuntimeError("KVzip did not produce scores")
@@ -152,7 +229,7 @@ def prepare_document(pipe, doc: Document, prior_transform: str = "shift", prior:
     context = format_context(doc)
     enc = pipe.preprocess(context, [""], answer_prefix="", max_context_length=10**9)
     context_ids = enc["context_ids"].to(pipe.model.device)
-    cache = DynamicCache()
+    cache = make_cache(pipe.model)
     cap = CapturePress(inner=ExpectedAttentionPress(compression_ratio=0.5))
     _sync()
     t0 = time.perf_counter()
@@ -233,16 +310,43 @@ def evidence_mask(state: DocState, q: Question) -> Optional[np.ndarray]:
     return m if m.any() else None
 
 
+def answer_removed_mask(state: DocState, doc: Document, q: Question) -> Optional[np.ndarray]:
+    """Context tokens to hide for the leak control: the question's gold evidence AND every occurrence of any
+    gold answer string anywhere in the document (case-insensitive). None if nothing can be located."""
+    if not state.token_offsets:
+        return None
+    spans = list(q.evidence or [])
+    low = doc.text.lower()
+    for a in q.answers:
+        a = a.strip().lower()
+        if not a:
+            continue
+        i = low.find(a)
+        while i >= 0:
+            spans.append((i, i + len(a)))
+            i = low.find(a, i + 1)
+    if not spans:
+        return None
+    n = state.context_ids.shape[1]
+    m = np.zeros(n, dtype=bool)
+    for a, b in spans:
+        ga, gb = state.doc_start + a, state.doc_start + b
+        for i, (s, e) in enumerate(state.token_offsets):
+            if e > ga and s < gb:
+                m[i] = True
+    return m if m.any() else None
+
+
 def history_scores(method: str, history_attn: list, prior: np.ndarray, lam: float = 0.9, window: int = 8,
                    n0: float = 10.0, blend: str = "linear") -> np.ndarray:
     """Scores for every history-based method after len(history_attn) requests."""
-    if method == "prior":
+    if method in ("prior", "alloc_only"):   # alloc_only: KVzip's tokens; only the budgets use history
         return prior
     if method == "first_query":  # reuse the first request's attention (KVzip's failure case)
         return history_attn[0] if history_attn else prior
     if method == "snapkv_last_n":  # mean attention of the last N requests (professor's baseline)
         sc = HistoryScorer("window", window=window)
-    elif method == "hapc":
+    elif method in ("hapc", "tokens_only"):   # tokens_only: HAPC's token scores, the base method's own budgets
         sc = HistoryScorer("decay", lam=lam, prior=prior, n0=n0, blend=blend)
     elif method == "hapc_no_prior":
         sc = HistoryScorer("decay", lam=lam)
@@ -255,9 +359,23 @@ def history_scores(method: str, history_attn: list, prior: np.ndarray, lam: floa
     return sc.score() if (history_attn or sc.prior is not None) else prior
 
 
+from .probes import PROBE_SETS, SELF_PROMPT, parse_generated_questions  # noqa: E402
+
+GENERIC_QUESTIONS = PROBE_SETS["generic"]   # kept for older code and tests
+
+# Beyond-RAG baseline prompts (Corallo et al., 2025): zero-shot = task description; few-shot = task description +
+# generic QA pairs (their Figure 2 style; generic so no test question leaks into compression).
+_BR_TASK = "Answer factual questions about this document."
+BEYOND_RAG_PROMPTS = {
+    "beyondrag_zs": _BR_TASK,
+    "beyondrag_fs": _BR_TASK + "\nExamples:\nQ: What is the capital of France?\nA: Paris.\n"
+                    "Q: What is the chemical symbol for gold?\nA: Au.\nQ: In which year did World War II end?\nA: 1945.",
+}
+
+
 def needs_history(method: str) -> bool:
     method = split_signal(method)[0]
-    return method in ("first_query", "snapkv_last_n", "hapc_no_prior")
+    return method in ("first_query", "snapkv_last_n", "hapc_no_prior", "alloc_only", "tokens_only")
 
 
 # --------------------------------------------------------------------------- main loop
@@ -284,6 +402,23 @@ def run_document(
     max_new_tokens: int = 16,
     prior: str = "expected_attention",
     allocation: str = "uniform",
+    alloc_beta: float = 0.5,
+    alloc_n0: float = 5.0,
+    alloc_mode: str = "mass",
+    alloc_floor: float = 0.0,
+    hf_name: str | None = None,
+    alloc_source: str = "history",
+    head_profile: dict | None = None,
+    pseudo_history: str | None = None,
+    log_shares: bool = False,
+    oracle_alloc: bool = False,
+    diagnose: bool = False,
+    leak_control: bool = False,
+    head_scores: Optional[np.ndarray] = None,
+    headkv_pools: tuple = (0.2, 0.5, 0.8),
+    taskpress: bool = False,
+    beyondrag: bool = False,
+    prior_alloc: str = "global",
 ) -> tuple[list[dict], dict]:
     """All methods on one document.
 
@@ -307,19 +442,64 @@ def run_document(
     t = time.time()
     record("full_cache", 1.0, 0, answer(pipe, format_context(doc), future, None, max_new_tokens), time.time() - t)
 
+    skipped_methods, actual_compression = {}, {}
+    local_name = pipe.model.config.name_or_path
     for m in agnostic_methods:
         for keep in keep_ratios:
             t = time.time()
-            preds = answer(pipe, format_context(doc), future, QUERY_AGNOSTIC[m](1 - keep), max_new_tokens)
+            pipe.model.config.name_or_path = press_model_name(m, hf_name, local_name)
+            try:
+                press = QUERY_AGNOSTIC[m](1 - keep)
+                preds = answer(pipe, format_context(doc), future, press, max_new_tokens)
+                try:   # DuoAttention sets its real compression ratio itself; log it for every press
+                    actual_compression.setdefault(m, {})[str(keep)] = float(press.compression_ratio)
+                except Exception:
+                    pass
+            except Exception as e:   # e.g. no trained KVzap weights / DuoAttention pattern for this model
+                skipped_methods[m] = f"{type(e).__name__}: {str(e)[:200]}"
+                print(f"  [skip] {m}: {skipped_methods[m]}", flush=True)
+                break
+            finally:
+                pipe.model.config.name_or_path = local_name
             record(m, keep, 0, preds, time.time() - t)
 
     state = prepare_document(pipe, doc, prior_transform, prior)
+    leak_info = None
+    if leak_control:   # full cache, but the evidence and every copy of the answer are hidden from all heads
+        t, n_hidden = time.time(), []
+        for q in future:
+            hide = answer_removed_mask(state, doc, q)
+            if hide is None:
+                continue
+            mask = np.ones(state.prior.shape, dtype=bool)
+            mask[:, :, hide] = False
+            p = answer(pipe, state.context, [q], MaskPress(keep_mask=torch.from_numpy(mask)), max_new_tokens)[0]
+            n_hidden.append(int(hide.sum()))
+            rows.append({"doc": doc.doc_id, "source": doc.source, "method": "context_removed", "keep": 1.0,
+                         "n_history": 0, "qid": q.qid, "region": q.region, "prediction": p,
+                         "seconds": time.time() - t, **grade(q, p)})
+        leak_info = {"n_questions": len(n_hidden), "mean_hidden_tokens": float(np.mean(n_hidden)) if n_hidden else 0.0}
     max_n = min(max(checkpoints), len(history))
     hist_attn, attn_secs = [], []
-    for q in history[:max_n]:
-        a, sec = attention_of(pipe, state, q, timed=True)
-        hist_attn.append(a)
-        attn_secs.append(sec)
+    probe_texts, probe_parsed = None, None
+    if pseudo_history:   # probe questions instead of real past questions (real history is not used)
+        k = max(checkpoints)
+        if pseudo_history == "self":    # the model writes its own questions about the document
+            gen = pipe(state.context, questions=[SELF_PROMPT.format(k=k)], press=None,
+                       max_new_tokens=32 * k + 32)["answers"][0]
+            probe_texts, probe_parsed = parse_generated_questions(gen, k)
+        else:
+            probe_texts = PROBE_SETS[pseudo_history][:k]
+        for i, t in enumerate(probe_texts):
+            a, sec = attention_of(pipe, state, Question(qid=f"probe{i}", text=t, answers=[], region=-1, evidence=[]),
+                                  timed=True)
+            hist_attn.append(a)
+            attn_secs.append(sec)
+    else:
+        for q in history[:max_n]:
+            a, sec = attention_of(pipe, state, q, timed=True)
+            hist_attn.append(a)
+            attn_secs.append(sec)
     signals = {""}
     signals |= {split_signal(m)[1] for m in history_methods}
     hist_by_signal = {"": hist_attn}
@@ -336,21 +516,93 @@ def run_document(
                 ans_secs.append(sec)
             hist_by_signal[suf] = lst
 
+    base_budgets = {keep: prior_budgets(state.prior_raw, keep, n_sink, prior_alloc) for keep in keep_ratios} \
+        if allocation in ("prior", "hapc") else {}
+    alloc_cfg = AllocConfig(beta_max=alloc_beta, n0_alloc=alloc_n0, mode=alloc_mode, sinks=n_sink, floor=alloc_floor)
+    alloc_log = []
+    diag = []
+    hist_shares = {}
     for m in history_methods:
-        for n in [c for c in checkpoints if c <= len(history)]:
+        for n in [c for c in checkpoints if c <= len(hist_attn)]:
             if n == 0 and needs_history(m):
                 continue
             base, suf = split_signal(m)
             sc = history_scores(base, hist_by_signal[suf][:n], state.prior, lam, window, n0, blend)
             for keep in keep_ratios:
-                if allocation == "prior":  # per-head budgets from the prior's global ranking (KVzip-style)
-                    mask = mask_with_budgets(sc, prior_budgets(state.prior_raw, keep, n_sink), n_sink)
+                if allocation in ("prior", "hapc"):  # per-head budgets from the prior's global ranking (KVzip-style)
+                    budgets = base_budgets[keep]
+                    if allocation == "hapc" and base != "tokens_only":   # HAPC-Alloc: history also moves budgets
+                        if log_shares and m == "hapc" and n == max(c for c in checkpoints if c <= len(hist_attn)):
+                            hist_shares[str(keep)] = history_budget_shares(
+                                base_budgets[keep], hist_by_signal[suf][:n], lam, alloc_cfg).tolist()
+                            kb = np.asarray(base_budgets[keep], dtype=np.float64)
+                            hist_shares[f"kvzip_{keep}"] = (kb / max(kb.sum(), 1)).tolist()
+                        if alloc_source == "profile":    # ablation: fixed head profile from tuning documents
+                            budgets, beta = alloc_budgets_from_profile(budgets, head_profile[keep], n, alloc_cfg,
+                                                                       state.prior_raw.shape[-1])
+                        else:
+                            budgets, beta = alloc_budgets_from_history(budgets, hist_by_signal[suf][:n], lam, alloc_cfg)
+                        moved = float(abs(budgets - base_budgets[keep]).sum() / 2 / max(budgets.sum(), 1))
+                        alloc_log.append({"method": m, "n_history": n, "keep": keep, "beta": beta,
+                                          "moved_share": moved, "same_total": bool(budgets.sum() == base_budgets[keep].sum()),
+                                          **budget_stats(budgets, base_budgets[keep], n_sink)})
+                    mask = mask_with_budgets(sc, budgets, n_sink)
+                    if diagnose:
+                        for q in future:
+                            ev = evidence_mask(state, q)
+                            if ev is not None:
+                                diag.append({"qid": q.qid, "method": m, "n_history": n, "keep": keep,
+                                             "evidence_tokens": int(ev.sum()),
+                                             "retention": float(mask[:, :, ev].mean()),
+                                             "retention_any_head": float(mask[:, :, ev].any(axis=(0, 1)).mean())})
                     press = MaskPress(keep_mask=torch.from_numpy(mask))
                 else:                      # same share of tokens in every head
                     press = PrecomputedScorePress(compression_ratio=1 - keep, scores=torch.from_numpy(protect(sc, n_sink)))
                 t = time.time()
                 preds = answer(pipe, state.context, future, press, max_new_tokens)
                 record(m, keep, n, preds, time.time() - t)
+
+    headkv_log = []
+    if head_scores is not None:   # HeadKV baseline: budgets from retrieval-head scores, tokens from the prior (KVzip)
+        if head_scores.shape != state.prior_raw.shape[:2]:
+            raise ValueError(f"head scores {head_scores.shape} do not match the cache {state.prior_raw.shape[:2]}")
+        n_tok = state.prior_raw.shape[-1]
+        for keep in keep_ratios:
+            kv_b = prior_budgets(state.prior_raw, keep, n_sink)
+            for pool in headkv_pools:
+                b = headkv_budgets(head_scores, int(kv_b.sum()), n_tok, pool, n_sink)
+                headkv_log.append({"pool": pool, "keep": keep,
+                                   "moved_share": float(abs(b - kv_b).sum() / 2 / max(b.sum(), 1)),
+                                   **budget_stats(b, kv_b, n_sink)})
+                press = MaskPress(keep_mask=torch.from_numpy(mask_with_budgets(state.prior, b, n_sink)))
+                t = time.time()
+                record(f"headkv_p{pool}", keep, 0, answer(pipe, state.context, future, press, max_new_tokens),
+                       time.time() - t)
+    taskpress_info = None
+    if taskpress:   # TaskPress-style: one task guide's attention x value outlier size, equal budget per head
+        guide = PROBE_SETS["task"][0]
+        g, g_sec = attention_of(pipe, state, Question(qid="guide", text=guide, answers=[], region=-1, evidence=[]),
+                                timed=True)
+        vmax = np.stack([state.cache.layers[i].values[0, :, : g.shape[-1]].abs().amax(-1).float().cpu().numpy()
+                         for i in compressible_layers(pipe.model)])   # (compressible layers, kv_heads, ctx)
+        tp = g * (vmax / np.maximum(vmax.mean(-1, keepdims=True), 1e-12))
+        taskpress_info = {"guide": guide, "guide_seconds": g_sec}
+        for keep in keep_ratios:
+            press = PrecomputedScorePress(compression_ratio=1 - keep, scores=torch.from_numpy(protect(tp, n_sink)))
+            t = time.time()
+            record("taskpress", keep, 0, answer(pipe, state.context, future, press, max_new_tokens), time.time() - t)
+
+    beyondrag_info = None
+    if beyondrag:   # Beyond-RAG style (Corallo et al. 2025): task prompt (+ few-shot QA) as the query, top tokens
+        beyondrag_info = {}
+        for name, prompt in BEYOND_RAG_PROMPTS.items():
+            g, g_sec = attention_of(pipe, state, Question(qid=name, text=prompt, answers=[], region=-1, evidence=[],
+                                                          prefix=""), timed=True)
+            beyondrag_info[name] = g_sec
+            for keep in keep_ratios:
+                press = PrecomputedScorePress(compression_ratio=1 - keep, scores=torch.from_numpy(protect(g, n_sink)))
+                t = time.time()
+                record(name, keep, 0, answer(pipe, state.context, future, press, max_new_tokens), time.time() - t)
 
     if oracle:  # each future question compresses with its OWN attention (not deployable)
         own = [attention_of(pipe, state, q) for q in future]
@@ -371,12 +623,50 @@ def run_document(
                 preds += answer(pipe, state.context, [q], press, max_new_tokens)
             record("evidence_oracle", keep, 0, preds, time.time() - t)
 
+    if oracle_alloc:  # oracles under KVzip's per-head budgets (the uniform-budget oracles above lose ~40 pts)
+        ob = base_budgets or {keep: prior_budgets(state.prior_raw, keep, n_sink, prior_alloc) for keep in keep_ratios}
+        evs = [evidence_mask(state, q) for q in future]
+        own = [attention_of(pipe, state, q) for q in future]
+        own = [o[0] if isinstance(o, tuple) else o for o in own]
+        for keep in keep_ratios:
+            for name in ("evidence_oracle_alloc", "attention_oracle_alloc"):
+                preds, t = [], time.time()
+                for q, ev, a in zip(future, evs, own):
+                    if name == "evidence_oracle_alloc":
+                        sc = state.prior + (2.0 * ev[None, None, :] if ev is not None else 0.0)
+                    else:
+                        sc = a
+                    mask = mask_with_budgets(sc, ob[keep], n_sink)
+                    if diagnose and ev is not None:
+                        diag.append({"qid": q.qid, "method": name, "n_history": 0, "keep": keep,
+                                     "evidence_tokens": int(ev.sum()), "retention": float(mask[:, :, ev].mean()),
+                                     "retention_any_head": float(mask[:, :, ev].any(axis=(0, 1)).mean())})
+                    preds += answer(pipe, state.context, [q], MaskPress(keep_mask=torch.from_numpy(mask)),
+                                    max_new_tokens)
+                record(name, keep, 0, preds, time.time() - t)
+
     meta = {
         "doc": doc.doc_id, "context_tokens": int(state.context_ids.shape[1]),
         "history_qids": [q.qid for q in history], "history_regions": [q.region for q in history],
         "future_qids": [q.qid for q in future], "prefill_seconds": state.prefill_seconds,
         "attn_seconds": attn_secs, "kv_bytes_per_token": kv_bytes_per_token(pipe.model),
         "prior": state.prior_name, "prior_seconds": state.prior_seconds, "allocation": allocation,
+        "alloc": {"beta_max": alloc_beta, "n0_alloc": alloc_n0, "mode": alloc_mode, "floor": alloc_floor,
+                  "log": alloc_log}
+        if allocation == "hapc" else None,
+        "diag": diag if diagnose else None,
+        "hist_shares": hist_shares or None,
+        "alloc_source": alloc_source if allocation == "hapc" else None,
+        "pseudo_history": pseudo_history,
+        "probe_questions": probe_texts,
+        "probe_parsed": probe_parsed,
+        "skipped_methods": skipped_methods or None,
+        "leak_control": leak_info,
+        "headkv": headkv_log or None,
+        "taskpress": taskpress_info,
+        "beyondrag_seconds": beyondrag_info,
+        "prior_alloc": prior_alloc,
+        "actual_compression": actual_compression or None,
         "answer_attn_seconds": ans_secs, "history_answer_seconds": gen_seconds, "history_answers": hist_answers,
     }
     return rows, meta
